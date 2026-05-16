@@ -1,0 +1,4 @@
+factor,judges_effect,fan_effect,differential,interpretation
+Age (per year),-0.0018115052805968274,-0.018090097670341566,0.016278592389744738,Positive = older celebrities favored
+Percentage Voting,-0.02758071850258108,-0.352875748437048,0.3252950299344669,Effect of percentage vs rank-based voting
+Pro Dancer Experience,-0.000929115830513955,-0.005959345504293499,0.005030229673779544,Effect of pro dancer prior seasons

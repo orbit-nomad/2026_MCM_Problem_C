@@ -1,0 +1,9 @@
+week,n_contestants,judge_rank,fan_rank,percent_rank,rank_method_rank,lbg_rank,in_danger_zone,lbg_eliminated,at_risk_percent,at_risk_rank,at_risk_lbg
+1,10,5.0,5.0,5.0,5.0,5.0,False,False,False,False,False
+2,9,4.0,4.0,4.0,4.0,4.0,False,False,False,False,False
+3,8,7.0,6.0,7.0,6.0,7.0,True,False,False,False,False
+4,7,5.0,5.0,5.0,5.0,5.0,False,False,False,False,False
+5,6,5.0,5.0,5.0,5.0,5.0,True,False,False,False,False
+6,5,4.0,4.0,4.0,4.0,4.0,True,False,False,False,False
+7,4,4.0,3.0,4.0,3.0,4.0,True,True,True,False,True
+8,3,3.0,3.0,3.0,3.0,3.0,True,True,True,True,True

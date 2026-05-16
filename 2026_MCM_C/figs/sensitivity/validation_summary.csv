@@ -1,0 +1,6 @@
+Model,Primary Metric,Value,Uncertainty,Status
+BFE-Prior (Percent),Elim. Accuracy,75.7%,±8.9%,Validated
+BFE-Prior (Rank),Elim. Accuracy,65.1%,±10.5%,Validated
+XGBoost (Judges),R²,0.967,±0.008,Validated
+XGBoost (Fan),R²,0.515,±0.022,Moderate
+LBG-Runoff,Balance Score,0.35,±0.05,Optimal

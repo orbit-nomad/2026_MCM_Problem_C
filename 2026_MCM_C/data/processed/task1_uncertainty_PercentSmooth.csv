@@ -1,0 +1,2000 @@
+season,week,celebrity_name,f_min,f_max,f_width,model
+3,1,Emmitt Smith,0.0,1.0,1.0,PercentSmooth
+3,1,Harry Hamlin,0.0,1.0,1.0,PercentSmooth
+3,1,Jerry Springer,0.0,1.0,1.0,PercentSmooth
+3,1,Joey Lawrence,0.0,1.0,1.0,PercentSmooth
+3,1,Mario Lopez,0.0,1.0,1.0,PercentSmooth
+3,1,Monique Coleman,0.0,1.0,1.0,PercentSmooth
+3,1,Sara Evans,0.0,1.0,1.0,PercentSmooth
+3,1,Shanna Moakler,0.0,1.0,1.0,PercentSmooth
+3,1,Tucker Carlson,0.0,0.12521440823327612,0.12521440823327612,PercentSmooth
+3,1,Vivica A. Fox,0.0,1.0,1.0,PercentSmooth
+3,1,Willa Ford,0.0,1.0,1.0,PercentSmooth
+3,2,Emmitt Smith,0.0,0.9739144943928695,0.9739144943928695,PercentSmooth
+3,2,Harry Hamlin,0.004347463358304402,0.9782619577511739,0.9739144943928695,PercentSmooth
+3,2,Jerry Springer,0.01304311553221741,0.9869576099250869,0.9739144943928695,PercentSmooth
+3,2,Joey Lawrence,0.0,0.9739144943928695,0.9739144943928695,PercentSmooth
+3,2,Mario Lopez,0.004347463358304402,0.9782619577511739,0.9739144943928695,PercentSmooth
+3,2,Monique Coleman,0.0,0.9739144943928695,0.9739144943928695,PercentSmooth
+3,2,Sara Evans,0.004347463358304402,0.9782619577511739,0.9739144943928695,PercentSmooth
+3,2,Shanna Moakler,0.0,0.1043481525427434,0.1043481525427434,PercentSmooth
+3,2,Vivica A. Fox,0.0,0.9739144943928695,0.9739144943928695,PercentSmooth
+3,2,Willa Ford,0.0,0.9739144943928695,0.9739144943928695,PercentSmooth
+3,3,Emmitt Smith,0.0144927536231884,0.9951690821256038,0.9806763285024155,PercentSmooth
+3,3,Harry Hamlin,0.0,0.11594202898550728,0.11594202898550728,PercentSmooth
+3,3,Jerry Springer,0.004830917874396101,0.9855072463768116,0.9806763285024156,PercentSmooth
+3,3,Joey Lawrence,0.0,0.9806763285024156,0.9806763285024156,PercentSmooth
+3,3,Mario Lopez,0.0,0.9806763285024156,0.9806763285024156,PercentSmooth
+3,3,Monique Coleman,0.0,0.9806763285024156,0.9806763285024156,PercentSmooth
+3,3,Sara Evans,0.0,0.9806763285024156,0.9806763285024156,PercentSmooth
+3,3,Vivica A. Fox,0.0,0.9806763285024156,0.9806763285024156,PercentSmooth
+3,3,Willa Ford,0.0,0.9806763285024156,0.9806763285024156,PercentSmooth
+3,4,Emmitt Smith,0.0,0.9696996089839305,0.9696996089839305,PercentSmooth
+3,4,Jerry Springer,0.010099690457529708,0.9797992994414602,0.9696996089839305,PercentSmooth
+3,4,Joey Lawrence,0.0,0.9696996089839305,0.9696996089839305,PercentSmooth
+3,4,Mario Lopez,0.0,0.9696996089839305,0.9696996089839305,PercentSmooth
+3,4,Monique Coleman,0.0,0.9696996089839305,0.9696996089839305,PercentSmooth
+3,4,Sara Evans,0.020200700558539817,0.9899003095424703,0.9696996089839305,PercentSmooth
+3,4,Vivica A. Fox,0.0,0.1287890334759241,0.1287890334759241,PercentSmooth
+3,4,Willa Ford,0.0,0.9696996089839305,0.9696996089839305,PercentSmooth
+3,5,Emmitt Smith,0.0,0.9724705316090618,0.9724705316090618,PercentSmooth
+3,5,Jerry Springer,0.01652716513469559,0.9889976967437574,0.9724705316090618,PercentSmooth
+3,5,Joey Lawrence,0.011002303256242593,0.9834728348653045,0.9724705316090618,PercentSmooth
+3,5,Mario Lopez,0.0,0.9724705316090618,0.9724705316090618,PercentSmooth
+3,5,Monique Coleman,0.0,0.9724705316090618,0.9724705316090618,PercentSmooth
+3,5,Sara Evans,0.0,0.175914286881308,0.175914286881308,PercentSmooth
+3,5,Willa Ford,0.0,0.16210213218517538,0.16210213218517538,PercentSmooth
+3,6,Emmitt Smith,0.0,1.0,1.0,PercentSmooth
+3,6,Jerry Springer,0.0,1.0,1.0,PercentSmooth
+3,6,Joey Lawrence,0.0,1.0,1.0,PercentSmooth
+3,6,Mario Lopez,0.0,1.0,1.0,PercentSmooth
+3,6,Monique Coleman,0.0,1.0,1.0,PercentSmooth
+3,7,Emmitt Smith,0.0,1.0,1.0,PercentSmooth
+3,7,Jerry Springer,0.0,0.22962962962962968,0.22962962962962968,PercentSmooth
+3,7,Joey Lawrence,0.0,1.0,1.0,PercentSmooth
+3,7,Mario Lopez,0.0,1.0,1.0,PercentSmooth
+3,7,Monique Coleman,0.0,1.0,1.0,PercentSmooth
+3,8,Emmitt Smith,0.0,1.0,1.0,PercentSmooth
+3,8,Joey Lawrence,0.0,1.0,1.0,PercentSmooth
+3,8,Mario Lopez,0.0,1.0,1.0,PercentSmooth
+3,8,Monique Coleman,0.0,0.25688073394495414,0.25688073394495414,PercentSmooth
+3,9,Emmitt Smith,0.0,1.0,1.0,PercentSmooth
+3,9,Joey Lawrence,0.0,1.0,1.0,PercentSmooth
+3,9,Mario Lopez,0.0,1.0,1.0,PercentSmooth
+3,10,Emmitt Smith,0.0,1.0,1.0,PercentSmooth
+3,10,Joey Lawrence,0.0,1.0,1.0,PercentSmooth
+3,10,Mario Lopez,0.0,1.0,1.0,PercentSmooth
+4,1,Apolo Anton Ohno,0.0,1.0,1.0,PercentSmooth
+4,1,Billy Ray Cyrus,0.0,1.0,1.0,PercentSmooth
+4,1,Clyde Drexler,0.0,1.0,1.0,PercentSmooth
+4,1,Heather Mills,0.0,1.0,1.0,PercentSmooth
+4,1,Ian Ziering,0.0,1.0,1.0,PercentSmooth
+4,1,Joey Fatone,0.0,1.0,1.0,PercentSmooth
+4,1,John Ratzenberger,0.0,1.0,1.0,PercentSmooth
+4,1,Laila Ali,0.0,1.0,1.0,PercentSmooth
+4,1,Leeza Gibbons,0.0,1.0,1.0,PercentSmooth
+4,1,Paulina Porizkova,0.0,1.0,1.0,PercentSmooth
+4,1,Shandi Finnessey,0.0,1.0,1.0,PercentSmooth
+4,2,Apolo Anton Ohno,0.0,0.9837787602877421,0.9837787602877421,PercentSmooth
+4,2,Billy Ray Cyrus,0.0,0.9837787602877421,0.9837787602877421,PercentSmooth
+4,2,Clyde Drexler,0.012192252509190116,0.9959710127969322,0.9837787602877421,PercentSmooth
+4,2,Heather Mills,0.0,0.9837787602877421,0.9837787602877421,PercentSmooth
+4,2,Ian Ziering,0.0,0.9837787602877421,0.9837787602877421,PercentSmooth
+4,2,Joey Fatone,0.0,0.9837787602877421,0.9837787602877421,PercentSmooth
+4,2,John Ratzenberger,0.0,0.9837787602877421,0.9837787602877421,PercentSmooth
+4,2,Laila Ali,0.0,0.9837787602877421,0.9837787602877421,PercentSmooth
+4,2,Leeza Gibbons,0.0,0.9837787602877421,0.9837787602877421,PercentSmooth
+4,2,Paulina Porizkova,0.0,0.09615175560389025,0.09615175560389025,PercentSmooth
+4,2,Shandi Finnessey,0.004028987203067721,0.9878077474908099,0.9837787602877421,PercentSmooth
+4,3,Apolo Anton Ohno,0.0,0.9724916900755944,0.9724916900755944,PercentSmooth
+4,3,Billy Ray Cyrus,0.0,0.9724916900755944,0.9724916900755944,PercentSmooth
+4,3,Clyde Drexler,0.022928466888808275,0.9954201569644027,0.9724916900755944,PercentSmooth
+4,3,Heather Mills,0.0,0.9724916900755944,0.9724916900755944,PercentSmooth
+4,3,Ian Ziering,0.0,0.9724916900755944,0.9724916900755944,PercentSmooth
+4,3,Joey Fatone,0.0,0.9724916900755944,0.9724916900755944,PercentSmooth
+4,3,John Ratzenberger,0.004579843035597278,0.9770715331111918,0.9724916900755944,PercentSmooth
+4,3,Laila Ali,0.0,0.9724916900755944,0.9724916900755944,PercentSmooth
+4,3,Leeza Gibbons,0.0,0.9724916900755944,0.9724916900755944,PercentSmooth
+4,3,Shandi Finnessey,0.0,0.10367630640557715,0.10367630640557715,PercentSmooth
+4,4,Apolo Anton Ohno,0.0,0.9947368421052631,0.9947368421052631,PercentSmooth
+4,4,Billy Ray Cyrus,0.0,0.9947368421052631,0.9947368421052631,PercentSmooth
+4,4,Clyde Drexler,0.005263157894736803,1.0,0.9947368421052631,PercentSmooth
+4,4,Heather Mills,0.0,0.9947368421052631,0.9947368421052631,PercentSmooth
+4,4,Ian Ziering,0.0,0.9947368421052631,0.9947368421052631,PercentSmooth
+4,4,Joey Fatone,0.0,0.9947368421052631,0.9947368421052631,PercentSmooth
+4,4,John Ratzenberger,0.0,0.9947368421052631,0.9947368421052631,PercentSmooth
+4,4,Laila Ali,0.0,0.9947368421052631,0.9947368421052631,PercentSmooth
+4,4,Leeza Gibbons,0.0,0.13801169590643278,0.13801169590643278,PercentSmooth
+4,5,Apolo Anton Ohno,0.0,1.0,1.0,PercentSmooth
+4,5,Billy Ray Cyrus,0.0,1.0,1.0,PercentSmooth
+4,5,Clyde Drexler,0.0,0.1761363636363636,0.1761363636363636,PercentSmooth
+4,5,Heather Mills,0.0,1.0,1.0,PercentSmooth
+4,5,Ian Ziering,0.0,1.0,1.0,PercentSmooth
+4,5,Joey Fatone,0.0,1.0,1.0,PercentSmooth
+4,5,John Ratzenberger,0.0,1.0,1.0,PercentSmooth
+4,5,Laila Ali,0.0,1.0,1.0,PercentSmooth
+4,6,Apolo Anton Ohno,0.0,0.9647058823529411,0.9647058823529411,PercentSmooth
+4,6,Billy Ray Cyrus,0.011764705882352983,0.9764705882352941,0.9647058823529411,PercentSmooth
+4,6,Heather Mills,0.0,0.15042016806722686,0.15042016806722686,PercentSmooth
+4,6,Ian Ziering,0.0,0.9647058823529411,0.9647058823529411,PercentSmooth
+4,6,Joey Fatone,0.0,0.9647058823529411,0.9647058823529411,PercentSmooth
+4,6,John Ratzenberger,0.023529411764705882,0.988235294117647,0.9647058823529411,PercentSmooth
+4,6,Laila Ali,0.0,0.9647058823529411,0.9647058823529411,PercentSmooth
+4,7,Apolo Anton Ohno,0.0,0.9779328378234583,0.9779328378234583,PercentSmooth
+4,7,Billy Ray Cyrus,0.02206716217654172,1.0,0.9779328378234583,PercentSmooth
+4,7,Ian Ziering,0.0,0.9779328378234583,0.9779328378234583,PercentSmooth
+4,7,Joey Fatone,0.0,0.9779328378234583,0.9779328378234583,PercentSmooth
+4,7,John Ratzenberger,0.0,0.18819106496075677,0.18819106496075677,PercentSmooth
+4,7,Laila Ali,0.0,0.9779328378234583,0.9779328378234583,PercentSmooth
+4,8,Apolo Anton Ohno,0.0,1.0,1.0,PercentSmooth
+4,8,Billy Ray Cyrus,0.0,0.248605577689243,0.248605577689243,PercentSmooth
+4,8,Ian Ziering,0.0,1.0,1.0,PercentSmooth
+4,8,Joey Fatone,0.0,1.0,1.0,PercentSmooth
+4,8,Laila Ali,0.0,1.0,1.0,PercentSmooth
+4,9,Apolo Anton Ohno,0.0,1.0,1.0,PercentSmooth
+4,9,Ian Ziering,0.0,0.25527426160337563,0.25527426160337563,PercentSmooth
+4,9,Joey Fatone,0.0,1.0,1.0,PercentSmooth
+4,9,Laila Ali,0.0,1.0,1.0,PercentSmooth
+4,10,Apolo Anton Ohno,0.0,1.0,1.0,PercentSmooth
+4,10,Joey Fatone,0.0,1.0,1.0,PercentSmooth
+4,10,Laila Ali,0.0,1.0,1.0,PercentSmooth
+5,1,Albert Reed,0.0,1.0,1.0,PercentSmooth
+5,1,Cameron Mathison,0.0,1.0,1.0,PercentSmooth
+5,1,Floyd Mayweather Jr. ,0.0,1.0,1.0,PercentSmooth
+5,1,Helio Castroneves,0.0,1.0,1.0,PercentSmooth
+5,1,Jane Seymour,0.0,1.0,1.0,PercentSmooth
+5,1,Jennie Garth,0.0,1.0,1.0,PercentSmooth
+5,1,Josie Maran,0.0,0.10440985732814519,0.10440985732814519,PercentSmooth
+5,1,Marie Osmond,0.0,1.0,1.0,PercentSmooth
+5,1,Mark Cuban,0.0,1.0,1.0,PercentSmooth
+5,1,Mel B,0.0,1.0,1.0,PercentSmooth
+5,1,Sabrina Bryan,0.0,1.0,1.0,PercentSmooth
+5,1,Wayne Newton,0.0,1.0,1.0,PercentSmooth
+5,2,Albert Reed,0.0,0.09416773742991717,0.09416773742991717,PercentSmooth
+5,2,Cameron Mathison,0.0,0.9634715433542211,0.9634715433542211,PercentSmooth
+5,2,Floyd Mayweather Jr. ,0.0,0.9634715433542211,0.9634715433542211,PercentSmooth
+5,2,Helio Castroneves,0.0,0.9634715433542211,0.9634715433542211,PercentSmooth
+5,2,Jane Seymour,0.0,0.9634715433542211,0.9634715433542211,PercentSmooth
+5,2,Jennie Garth,0.0,0.9634715433542211,0.9634715433542211,PercentSmooth
+5,2,Marie Osmond,0.0,0.9634715433542211,0.9634715433542211,PercentSmooth
+5,2,Mark Cuban,0.011961707314486049,0.9754332506687072,0.9634715433542211,PercentSmooth
+5,2,Mel B,0.0,0.9634715433542211,0.9634715433542211,PercentSmooth
+5,2,Sabrina Bryan,0.0,0.9634715433542211,0.9634715433542211,PercentSmooth
+5,2,Wayne Newton,0.024566749331292756,0.9880382926855139,0.9634715433542211,PercentSmooth
+5,3,Cameron Mathison,0.0,1.0,1.0,PercentSmooth
+5,3,Floyd Mayweather Jr. ,0.0,1.0,1.0,PercentSmooth
+5,3,Helio Castroneves,0.0,1.0,1.0,PercentSmooth
+5,3,Jane Seymour,0.0,1.0,1.0,PercentSmooth
+5,3,Jennie Garth,0.0,1.0,1.0,PercentSmooth
+5,3,Marie Osmond,0.0,1.0,1.0,PercentSmooth
+5,3,Mark Cuban,0.0,1.0,1.0,PercentSmooth
+5,3,Mel B,0.0,1.0,1.0,PercentSmooth
+5,3,Sabrina Bryan,0.0,1.0,1.0,PercentSmooth
+5,3,Wayne Newton,0.0,0.12468619246861928,0.12468619246861928,PercentSmooth
+5,4,Cameron Mathison,0.0,0.9957264957264957,0.9957264957264957,PercentSmooth
+5,4,Floyd Mayweather Jr. ,0.0,0.12393162393162399,0.12393162393162399,PercentSmooth
+5,4,Helio Castroneves,0.0,0.9957264957264957,0.9957264957264957,PercentSmooth
+5,4,Jane Seymour,0.0,0.9957264957264957,0.9957264957264957,PercentSmooth
+5,4,Jennie Garth,0.0,0.9957264957264957,0.9957264957264957,PercentSmooth
+5,4,Marie Osmond,0.0,0.9957264957264957,0.9957264957264957,PercentSmooth
+5,4,Mark Cuban,0.004273504273504203,1.0,0.9957264957264957,PercentSmooth
+5,4,Mel B,0.0,0.9957264957264957,0.9957264957264957,PercentSmooth
+5,4,Sabrina Bryan,0.0,0.9957264957264957,0.9957264957264957,PercentSmooth
+5,5,Cameron Mathison,0.0,1.0,1.0,PercentSmooth
+5,5,Helio Castroneves,0.0,1.0,1.0,PercentSmooth
+5,5,Jane Seymour,0.0,1.0,1.0,PercentSmooth
+5,5,Jennie Garth,0.0,1.0,1.0,PercentSmooth
+5,5,Marie Osmond,0.0,1.0,1.0,PercentSmooth
+5,5,Mark Cuban,0.0,0.14447236180904527,0.14447236180904527,PercentSmooth
+5,5,Mel B,0.0,1.0,1.0,PercentSmooth
+5,5,Sabrina Bryan,0.0,1.0,1.0,PercentSmooth
+5,6,Cameron Mathison,0.0,0.9722222222222221,0.9722222222222221,PercentSmooth
+5,6,Helio Castroneves,0.0,0.9722222222222221,0.9722222222222221,PercentSmooth
+5,6,Jane Seymour,0.01666666666666669,0.9888888888888888,0.9722222222222221,PercentSmooth
+5,6,Jennie Garth,0.0,0.9722222222222221,0.9722222222222221,PercentSmooth
+5,6,Marie Osmond,0.011111111111111183,0.9833333333333333,0.9722222222222221,PercentSmooth
+5,6,Mel B,0.0,0.9722222222222221,0.9722222222222221,PercentSmooth
+5,6,Sabrina Bryan,0.0,0.1468253968253968,0.1468253968253968,PercentSmooth
+5,7,Cameron Mathison,0.0,1.0,1.0,PercentSmooth
+5,7,Helio Castroneves,0.0,1.0,1.0,PercentSmooth
+5,7,Jane Seymour,0.0,0.17307692307692304,0.17307692307692304,PercentSmooth
+5,7,Jennie Garth,0.0,1.0,1.0,PercentSmooth
+5,7,Marie Osmond,0.0,1.0,1.0,PercentSmooth
+5,7,Mel B,0.0,1.0,1.0,PercentSmooth
+5,8,Cameron Mathison,0.0,0.20608365019011401,0.20608365019011401,PercentSmooth
+5,8,Helio Castroneves,0.0,0.988593155893536,0.988593155893536,PercentSmooth
+5,8,Jennie Garth,0.0038022813688212975,0.9923954372623573,0.988593155893536,PercentSmooth
+5,8,Marie Osmond,0.007604562737642595,0.9961977186311787,0.9885931558935361,PercentSmooth
+5,8,Mel B,0.0,0.9885931558935361,0.9885931558935361,PercentSmooth
+5,9,Helio Castroneves,0.0,0.9914529914529915,0.9914529914529915,PercentSmooth
+5,9,Jennie Garth,0.0,0.25213675213675213,0.25213675213675213,PercentSmooth
+5,9,Marie Osmond,0.008547008547008489,1.0,0.9914529914529915,PercentSmooth
+5,9,Mel B,0.0,0.9914529914529915,0.9914529914529915,PercentSmooth
+5,10,Helio Castroneves,0.0,1.0,1.0,PercentSmooth
+5,10,Marie Osmond,0.0,1.0,1.0,PercentSmooth
+5,10,Mel B,0.0,1.0,1.0,PercentSmooth
+6,1,Adam Carolla,0.0,1.0,1.0,PercentSmooth
+6,1,Cristian de la Fuente,0.0,1.0,1.0,PercentSmooth
+6,1,Jason Taylor,0.0,1.0,1.0,PercentSmooth
+6,1,Kristi Yamaguchi,0.0,1.0,1.0,PercentSmooth
+6,1,Mario,0.0,1.0,1.0,PercentSmooth
+6,1,Marissa Jaret Winokur,0.0,1.0,1.0,PercentSmooth
+6,1,Marlee Matlin,0.0,1.0,1.0,PercentSmooth
+6,1,Monica Seles,0.0,1.0,1.0,PercentSmooth
+6,1,Penn Jillette,0.0,1.0,1.0,PercentSmooth
+6,1,Priscilla Presley,0.0,1.0,1.0,PercentSmooth
+6,1,Shannon Elizabeth,0.0,1.0,1.0,PercentSmooth
+6,1,Steve Guttenberg,0.0,1.0,1.0,PercentSmooth
+6,2,Adam Carolla,0.0,0.9961089494163425,0.9961089494163425,PercentSmooth
+6,2,Cristian de la Fuente,0.0,0.9961089494163425,0.9961089494163425,PercentSmooth
+6,2,Jason Taylor,0.0,0.9961089494163425,0.9961089494163425,PercentSmooth
+6,2,Kristi Yamaguchi,0.0,0.9961089494163425,0.9961089494163425,PercentSmooth
+6,2,Mario,0.0,0.9961089494163425,0.9961089494163425,PercentSmooth
+6,2,Marissa Jaret Winokur,0.0,0.9961089494163425,0.9961089494163425,PercentSmooth
+6,2,Marlee Matlin,0.0,0.9961089494163425,0.9961089494163425,PercentSmooth
+6,2,Monica Seles,0.0,0.11743898125221076,0.11743898125221076,PercentSmooth
+6,2,Penn Jillette,0.0,0.11036434382737888,0.11036434382737888,PercentSmooth
+6,2,Priscilla Presley,0.0,0.9961089494163425,0.9961089494163425,PercentSmooth
+6,2,Shannon Elizabeth,0.0,0.9961089494163425,0.9961089494163425,PercentSmooth
+6,2,Steve Guttenberg,0.0038910505836575043,1.0,0.9961089494163425,PercentSmooth
+6,3,Adam Carolla,0.0,0.9912280868522598,0.9912280868522598,PercentSmooth
+6,3,Cristian de la Fuente,0.0,0.9912280868522598,0.9912280868522598,PercentSmooth
+6,3,Jason Taylor,0.0,0.9912280868522598,0.9912280868522598,PercentSmooth
+6,3,Kristi Yamaguchi,0.0,0.9912280868522598,0.9912280868522598,PercentSmooth
+6,3,Mario,-8.338410601661148e-09,0.9912280785138492,0.9912280868522598,PercentSmooth
+6,3,Marissa Jaret Winokur,0.008771921486150802,1.0,0.9912280785138492,PercentSmooth
+6,3,Marlee Matlin,0.0,0.9912280868522598,0.9912280868522598,PercentSmooth
+6,3,Priscilla Presley,0.0,0.9912280868522598,0.9912280868522598,PercentSmooth
+6,3,Shannon Elizabeth,0.0,0.9912280868522598,0.9912280868522598,PercentSmooth
+6,3,Steve Guttenberg,0.0,0.1078947443466748,0.1078947443466748,PercentSmooth
+6,4,Adam Carolla,0.0,0.13777777777777775,0.13777777777777775,PercentSmooth
+6,4,Cristian de la Fuente,0.0,1.0,1.0,PercentSmooth
+6,4,Jason Taylor,0.0,1.0,1.0,PercentSmooth
+6,4,Kristi Yamaguchi,0.0,1.0,1.0,PercentSmooth
+6,4,Mario,0.0,1.0,1.0,PercentSmooth
+6,4,Marissa Jaret Winokur,0.0,1.0,1.0,PercentSmooth
+6,4,Marlee Matlin,0.0,1.0,1.0,PercentSmooth
+6,4,Priscilla Presley,0.0,1.0,1.0,PercentSmooth
+6,4,Shannon Elizabeth,0.0,1.0,1.0,PercentSmooth
+6,5,Cristian de la Fuente,0.0,1.0,1.0,PercentSmooth
+6,5,Jason Taylor,0.0,1.0,1.0,PercentSmooth
+6,5,Kristi Yamaguchi,0.0,1.0,1.0,PercentSmooth
+6,5,Mario,0.0,1.0,1.0,PercentSmooth
+6,5,Marissa Jaret Winokur,0.0,1.0,1.0,PercentSmooth
+6,5,Marlee Matlin,0.0,1.0,1.0,PercentSmooth
+6,5,Priscilla Presley,0.0,0.14285714285714293,0.14285714285714293,PercentSmooth
+6,5,Shannon Elizabeth,0.0,1.0,1.0,PercentSmooth
+6,6,Cristian de la Fuente,0.0,1.0,1.0,PercentSmooth
+6,6,Jason Taylor,0.0,1.0,1.0,PercentSmooth
+6,6,Kristi Yamaguchi,0.0,1.0,1.0,PercentSmooth
+6,6,Mario,0.0,1.0,1.0,PercentSmooth
+6,6,Marissa Jaret Winokur,0.0,1.0,1.0,PercentSmooth
+6,6,Marlee Matlin,0.0,0.16904761904761906,0.16904761904761906,PercentSmooth
+6,6,Shannon Elizabeth,0.0,1.0,1.0,PercentSmooth
+6,7,Cristian de la Fuente,0.016181228693562012,1.0,0.983818771306438,PercentSmooth
+6,7,Jason Taylor,0.0,0.983818771306438,0.983818771306438,PercentSmooth
+6,7,Kristi Yamaguchi,0.0,0.983818771306438,0.983818771306438,PercentSmooth
+6,7,Mario,0.0,0.983818771306438,0.983818771306438,PercentSmooth
+6,7,Marissa Jaret Winokur,0.0,0.983818771306438,0.983818771306438,PercentSmooth
+6,7,Shannon Elizabeth,0.0,0.1682847905439302,0.1682847905439302,PercentSmooth
+6,8,Cristian de la Fuente,0.0,0.9850187265917603,0.9850187265917603,PercentSmooth
+6,8,Jason Taylor,0.0037453183520598787,0.9887640449438202,0.9850187265917603,PercentSmooth
+6,8,Kristi Yamaguchi,0.0,0.9850187265917603,0.9850187265917603,PercentSmooth
+6,8,Mario,0.0,0.20149812734082398,0.20149812734082398,PercentSmooth
+6,8,Marissa Jaret Winokur,0.011235955056179775,0.9962546816479401,0.9850187265917603,PercentSmooth
+6,9,Cristian de la Fuente,0.0,1.0,1.0,PercentSmooth
+6,9,Jason Taylor,0.0,1.0,1.0,PercentSmooth
+6,9,Kristi Yamaguchi,0.0,1.0,1.0,PercentSmooth
+6,9,Marissa Jaret Winokur,0.0,0.26363636363636367,0.26363636363636367,PercentSmooth
+6,10,Cristian de la Fuente,0.0,1.0,1.0,PercentSmooth
+6,10,Jason Taylor,0.0,1.0,1.0,PercentSmooth
+6,10,Kristi Yamaguchi,0.0,1.0,1.0,PercentSmooth
+7,1,Brooke Burke,0.0,0.9861111111111986,0.9861111111111986,PercentSmooth
+7,1,Cloris Leachman,0.009920634920605777,0.9960317460318044,0.9861111111111986,PercentSmooth
+7,1,Cody Linley,0.0,0.9861111111111986,0.9861111111111986,PercentSmooth
+7,1,Jeffrey Ross,0.0,0.11292989417992096,0.11292989417992096,PercentSmooth
+7,1,Kim Kardashian,-2.921940516177128e-14,0.9861111111111694,0.9861111111111986,PercentSmooth
+7,1,Lance Bass,0.0,0.9861111111111986,0.9861111111111986,PercentSmooth
+7,1,Maurice Greene,0.0,0.9861111111111986,0.9861111111111986,PercentSmooth
+7,1,Misty May-Treanor,0.0,0.9861111111111986,0.9861111111111986,PercentSmooth
+7,1,Rocco DiSpirito,0.003968253968224776,0.9900793650794234,0.9861111111111986,PercentSmooth
+7,1,Susan Lucci,0.0,0.9861111111111986,0.9861111111111986,PercentSmooth
+7,1,Ted McGinley,0.0,0.08928571428574107,0.08928571428574107,PercentSmooth
+7,1,Toni Braxton,0.0,0.9861111111111986,0.9861111111111986,PercentSmooth
+7,1,Warren Sapp,0.0,0.9861111111111986,0.9861111111111986,PercentSmooth
+7,2,Brooke Burke,0.0,0.9366516303257721,0.9366516303257721,PercentSmooth
+7,2,Cloris Leachman,0.02714930961312706,0.9638009399388993,0.9366516303257721,PercentSmooth
+7,2,Cody Linley,0.0,0.9366516303257723,0.9366516303257723,PercentSmooth
+7,2,Kim Kardashian,0.0,0.11357467112194126,0.11357467112194126,PercentSmooth
+7,2,Lance Bass,0.0045248752239868545,0.9411765055497591,0.9366516303257723,PercentSmooth
+7,2,Maurice Greene,0.009049762101814851,0.9457013924275871,0.9366516303257723,PercentSmooth
+7,2,Misty May-Treanor,0.0,0.09728507836176031,0.09728507836176031,PercentSmooth
+7,2,Rocco DiSpirito,0.02262442273529905,0.9592760530610713,0.9366516303257723,PercentSmooth
+7,2,Susan Lucci,0.0,0.9366516303257723,0.9366516303257723,PercentSmooth
+7,2,Toni Braxton,0.0,0.9366516303257723,0.9366516303257723,PercentSmooth
+7,2,Warren Sapp,0.0,0.9366516303257723,0.9366516303257723,PercentSmooth
+7,3,Brooke Burke,0.0,1.0,1.0,PercentSmooth
+7,3,Cloris Leachman,0.0,1.0,1.0,PercentSmooth
+7,3,Cody Linley,0.0,1.0,1.0,PercentSmooth
+7,3,Lance Bass,0.0,1.0,1.0,PercentSmooth
+7,3,Maurice Greene,0.0,1.0,1.0,PercentSmooth
+7,3,Rocco DiSpirito,0.0,1.0,1.0,PercentSmooth
+7,3,Susan Lucci,0.0,1.0,1.0,PercentSmooth
+7,3,Toni Braxton,0.0,1.0,1.0,PercentSmooth
+7,3,Warren Sapp,0.0,1.0,1.0,PercentSmooth
+7,4,Brooke Burke,0.0,1.0,1.0,PercentSmooth
+7,4,Cloris Leachman,0.0,1.0,1.0,PercentSmooth
+7,4,Cody Linley,0.0,1.0,1.0,PercentSmooth
+7,4,Lance Bass,0.0,1.0,1.0,PercentSmooth
+7,4,Maurice Greene,0.0,1.0,1.0,PercentSmooth
+7,4,Rocco DiSpirito,0.0,0.13355227148333196,0.13355227148333196,PercentSmooth
+7,4,Susan Lucci,0.0,1.0,1.0,PercentSmooth
+7,4,Toni Braxton,0.0,1.0,1.0,PercentSmooth
+7,4,Warren Sapp,0.0,1.0,1.0,PercentSmooth
+7,5,Brooke Burke,0.0,0.9897436262107924,0.9897436262107924,PercentSmooth
+7,5,Cloris Leachman,0.005128192972470936,0.9948718191832633,0.9897436262107924,PercentSmooth
+7,5,Cody Linley,0.0,0.9897436262107924,0.9897436262107924,PercentSmooth
+7,5,Lance Bass,0.005128192972470936,0.9948718191832633,0.9897436262107924,PercentSmooth
+7,5,Maurice Greene,0.0,0.9897436262107924,0.9897436262107924,PercentSmooth
+7,5,Susan Lucci,-1.2155734160093602e-08,0.9897436140550582,0.9897436262107924,PercentSmooth
+7,5,Toni Braxton,0.0,0.13717949781575456,0.13717949781575456,PercentSmooth
+7,5,Warren Sapp,0.0,0.9897436262107924,0.9897436262107924,PercentSmooth
+7,6,Brooke Burke,0.0,1.0,1.0,PercentSmooth
+7,6,Cloris Leachman,0.0,0.19196428571431073,0.19196428571431073,PercentSmooth
+7,6,Cody Linley,0.0,1.0,1.0,PercentSmooth
+7,6,Lance Bass,0.0,1.0,1.0,PercentSmooth
+7,6,Maurice Greene,0.0,1.0,1.0,PercentSmooth
+7,6,Susan Lucci,0.0,1.0,1.0,PercentSmooth
+7,6,Warren Sapp,0.0,1.0,1.0,PercentSmooth
+7,7,Brooke Burke,0.0,0.9659863945578816,0.9659863945578816,PercentSmooth
+7,7,Cody Linley,0.013605442176841488,0.979591836734723,0.9659863945578816,PercentSmooth
+7,7,Lance Bass,0.0,0.9659863945578816,0.9659863945578816,PercentSmooth
+7,7,Maurice Greene,0.0,0.9659863945578816,0.9659863945578816,PercentSmooth
+7,7,Susan Lucci,0.0,0.17006802721090872,0.17006802721090872,PercentSmooth
+7,7,Warren Sapp,0.020408163265276898,0.9863945578231585,0.9659863945578816,PercentSmooth
+7,8,Brooke Burke,0.0,1.0,1.0,PercentSmooth
+7,8,Cody Linley,-2.921940339019846e-14,1.0,1.0000000000000293,PercentSmooth
+7,8,Lance Bass,0.0,1.0,1.0,PercentSmooth
+7,8,Maurice Greene,0.0,0.21176470588237636,0.21176470588237636,PercentSmooth
+7,8,Warren Sapp,0.0,1.0000000000000293,1.0000000000000293,PercentSmooth
+7,9,Brooke Burke,0.0,1.0,1.0,PercentSmooth
+7,9,Cody Linley,0.0,0.27114427860698703,0.27114427860698703,PercentSmooth
+7,9,Lance Bass,0.0,1.0,1.0,PercentSmooth
+7,9,Warren Sapp,0.0,1.0,1.0,PercentSmooth
+7,10,Brooke Burke,0.0,1.0,1.0,PercentSmooth
+7,10,Lance Bass,0.0,1.0,1.0,PercentSmooth
+7,10,Warren Sapp,0.0,1.0,1.0,PercentSmooth
+8,1,Belinda Carlisle,0.0,1.0,1.0,PercentSmooth
+8,1,Chuck Wicks,0.0,1.0,1.0,PercentSmooth
+8,1,David Alan Grier,0.0,1.0,1.0,PercentSmooth
+8,1,Denise Richards,0.0,1.0,1.0,PercentSmooth
+8,1,Gilles Marini,0.0,1.0,1.0,PercentSmooth
+8,1,Holly Madison,0.0,1.0,1.0,PercentSmooth
+8,1,Lawrence Taylor,0.0,1.0,1.0,PercentSmooth
+8,1,Lil' Kim,0.0,1.0,1.0,PercentSmooth
+8,1,Melissa Rycroft,0.0,1.0,1.0,PercentSmooth
+8,1,Shawn Johnson,0.0,1.0,1.0,PercentSmooth
+8,1,Steve Wozniak,0.0,1.0,1.0,PercentSmooth
+8,1,Steve-O,0.0,1.0,1.0,PercentSmooth
+8,1,Ty Murray,0.0,1.0,1.0,PercentSmooth
+8,2,Belinda Carlisle,0.0,0.08592174571267948,0.08592174571267948,PercentSmooth
+8,2,Chuck Wicks,0.0,0.9773588811133781,0.9773588811133781,PercentSmooth
+8,2,David Alan Grier,0.0037734547232135466,0.9811323358365917,0.9773588811133781,PercentSmooth
+8,2,Denise Richards,0.0,0.9773588811133781,0.9773588811133781,PercentSmooth
+8,2,Gilles Marini,0.0,0.9773588811133781,0.9773588811133781,PercentSmooth
+8,2,Holly Madison,0.0,0.9773588811133781,0.9773588811133781,PercentSmooth
+8,2,Lawrence Taylor,0.0,0.9773588811133781,0.9773588811133781,PercentSmooth
+8,2,Lil' Kim,0.0,0.9773588811133781,0.9773588811133781,PercentSmooth
+8,2,Melissa Rycroft,0.0,0.9773588811133781,0.9773588811133781,PercentSmooth
+8,2,Shawn Johnson,0.0,0.9773588811133781,0.9773588811133781,PercentSmooth
+8,2,Steve Wozniak,0.0037734547232135466,0.9811323358365917,0.9773588811133781,PercentSmooth
+8,2,Steve-O,0.015094209440194746,0.9924530905535729,0.9773588811133781,PercentSmooth
+8,2,Ty Murray,0.0,0.9773588811133781,0.9773588811133781,PercentSmooth
+8,3,Chuck Wicks,0.0,0.9742110146332549,0.9742110146332549,PercentSmooth
+8,3,David Alan Grier,0.0,0.9742110146332549,0.9742110146332549,PercentSmooth
+8,3,Denise Richards,0.0,0.10448582265179045,0.10448582265179045,PercentSmooth
+8,3,Gilles Marini,0.0,0.9742110146332549,0.9742110146332549,PercentSmooth
+8,3,Holly Madison,0.0,0.9742110146332549,0.9742110146332549,PercentSmooth
+8,3,Lawrence Taylor,0.0,0.9742110146332549,0.9742110146332549,PercentSmooth
+8,3,Lil' Kim,0.0,0.9742110146332549,0.9742110146332549,PercentSmooth
+8,3,Melissa Rycroft,0.0,0.9742110146332549,0.9742110146332549,PercentSmooth
+8,3,Shawn Johnson,0.0,0.9742110146332549,0.9742110146332549,PercentSmooth
+8,3,Steve Wozniak,0.02273701236841192,0.9969480270016668,0.9742110146332549,PercentSmooth
+8,3,Steve-O,0.003051972998333123,0.977262987631588,0.9742110146332549,PercentSmooth
+8,3,Ty Murray,0.0,0.9742110146332549,0.9742110146332549,PercentSmooth
+8,4,Chuck Wicks,0.0,0.9958677685950413,0.9958677685950413,PercentSmooth
+8,4,David Alan Grier,0.0,0.9958677685950413,0.9958677685950413,PercentSmooth
+8,4,Gilles Marini,0.0,0.9958677685950413,0.9958677685950413,PercentSmooth
+8,4,Holly Madison,0.0,0.12892561983471074,0.12892561983471074,PercentSmooth
+8,4,Lawrence Taylor,0.0,0.9958677685950413,0.9958677685950413,PercentSmooth
+8,4,Lil' Kim,0.0,0.9958677685950413,0.9958677685950413,PercentSmooth
+8,4,Melissa Rycroft,0.0,0.9958677685950413,0.9958677685950413,PercentSmooth
+8,4,Shawn Johnson,0.0,0.9958677685950413,0.9958677685950413,PercentSmooth
+8,4,Steve Wozniak,0.0,0.14380165289256203,0.14380165289256203,PercentSmooth
+8,4,Steve-O,0.0041322314049587056,1.0,0.9958677685950413,PercentSmooth
+8,4,Ty Murray,0.0,0.9958677685950413,0.9958677685950413,PercentSmooth
+8,5,Chuck Wicks,0.0,0.967136226699979,0.967136226699979,PercentSmooth
+8,5,David Alan Grier,0.0,0.11759944635907665,0.11759944635907665,PercentSmooth
+8,5,Gilles Marini,0.0,0.967136226699979,0.967136226699979,PercentSmooth
+8,5,Lawrence Taylor,0.009367289512705435,0.9765035162126844,0.967136226699979,PercentSmooth
+8,5,Lil' Kim,0.0,0.9671362266999789,0.9671362266999789,PercentSmooth
+8,5,Melissa Rycroft,0.0,0.9671362266999789,0.9671362266999789,PercentSmooth
+8,5,Shawn Johnson,0.0,0.9671362266999789,0.9671362266999789,PercentSmooth
+8,5,Steve-O,0.01889109903651494,0.9860273257364939,0.9671362266999789,PercentSmooth
+8,5,Ty Murray,0.004605384750800634,0.9717416114507795,0.9671362266999789,PercentSmooth
+8,6,Chuck Wicks,0.0,1.0,1.0,PercentSmooth
+8,6,Gilles Marini,0.0,1.0,1.0,PercentSmooth
+8,6,Lawrence Taylor,0.0,1.0,1.0,PercentSmooth
+8,6,Lil' Kim,0.0,1.0,1.0,PercentSmooth
+8,6,Melissa Rycroft,0.0,1.0,1.0,PercentSmooth
+8,6,Shawn Johnson,0.0,1.0,1.0,PercentSmooth
+8,6,Steve-O,0.0,0.16397849462365588,0.16397849462365588,PercentSmooth
+8,6,Ty Murray,0.0,1.0,1.0,PercentSmooth
+8,7,Chuck Wicks,0.0,1.0,1.0,PercentSmooth
+8,7,Gilles Marini,0.0,1.0,1.0,PercentSmooth
+8,7,Lawrence Taylor,0.0,0.1703296703296704,0.1703296703296704,PercentSmooth
+8,7,Lil' Kim,0.0,1.0,1.0,PercentSmooth
+8,7,Melissa Rycroft,0.0,1.0,1.0,PercentSmooth
+8,7,Shawn Johnson,0.0,1.0,1.0,PercentSmooth
+8,7,Ty Murray,0.0,1.0,1.0,PercentSmooth
+8,8,Chuck Wicks,0.0,0.16987179487179488,0.16987179487179488,PercentSmooth
+8,8,Gilles Marini,0.0,0.983974358974359,0.983974358974359,PercentSmooth
+8,8,Lil' Kim,0.0,0.983974358974359,0.983974358974359,PercentSmooth
+8,8,Melissa Rycroft,0.016025641025640996,1.0,0.983974358974359,PercentSmooth
+8,8,Shawn Johnson,0.0,0.983974358974359,0.983974358974359,PercentSmooth
+8,8,Ty Murray,0.0,0.983974358974359,0.983974358974359,PercentSmooth
+8,9,Gilles Marini,0.0,0.9775281355761022,0.9775281355761022,PercentSmooth
+8,9,Lil' Kim,0.0,0.2052434822436533,0.2052434822436533,PercentSmooth
+8,9,Melissa Rycroft,0.0,0.9775281355761022,0.9775281355761022,PercentSmooth
+8,9,Shawn Johnson,0.0,0.9775281355761022,0.9775281355761022,PercentSmooth
+8,9,Ty Murray,0.022471864423897814,1.0,0.9775281355761022,PercentSmooth
+8,10,Gilles Marini,0.0,1.0,1.0,PercentSmooth
+8,10,Melissa Rycroft,0.0,1.0,1.0,PercentSmooth
+8,10,Shawn Johnson,0.0,1.0,1.0,PercentSmooth
+8,10,Ty Murray,0.0,0.2808219178082192,0.2808219178082192,PercentSmooth
+8,11,Gilles Marini,0.0,1.0,1.0,PercentSmooth
+8,11,Melissa Rycroft,0.0,1.0,1.0,PercentSmooth
+8,11,Shawn Johnson,0.0,1.0,1.0,PercentSmooth
+9,1,Aaron Carter,0.0,1.0,1.0,PercentSmooth
+9,1,Ashley Hamilton,0.0,0.08341550114487767,0.08341550114487767,PercentSmooth
+9,1,Chuck Liddell,0.0,1.0,1.0,PercentSmooth
+9,1,Debi Mazar,0.0,1.0,1.0,PercentSmooth
+9,1,Donny Osmond,0.0,1.0,1.0,PercentSmooth
+9,1,Joanna Krupa,0.0,1.0,1.0,PercentSmooth
+9,1,Kathy Ireland,0.0,1.0,1.0,PercentSmooth
+9,1,Kelly Osbourne,0.0,1.0,1.0,PercentSmooth
+9,1,Louie Vito,0.0,1.0,1.0,PercentSmooth
+9,1,Macy Gray,0.0,0.08341550114487767,0.08341550114487767,PercentSmooth
+9,1,Mark Dacascos,0.0,1.0,1.0,PercentSmooth
+9,1,Melissa Joan Hart,0.0,1.0,1.0,PercentSmooth
+9,1,Michael Irvin,0.0,1.0,1.0,PercentSmooth
+9,1,Mya,0.0,1.0,1.0,PercentSmooth
+9,1,Natalie Coughlin,0.0,1.0,1.0,PercentSmooth
+9,1,Tom DeLay,0.0,1.0,1.0,PercentSmooth
+9,2,Aaron Carter,0.0,1.0,1.0,PercentSmooth
+9,2,Chuck Liddell,0.0,1.0,1.0,PercentSmooth
+9,2,Debi Mazar,0.0,1.0,1.0,PercentSmooth
+9,2,Donny Osmond,0.0,1.0,1.0,PercentSmooth
+9,2,Joanna Krupa,0.0,1.0,1.0,PercentSmooth
+9,2,Kathy Ireland,0.0,0.08163265306126985,0.08163265306126985,PercentSmooth
+9,2,Kelly Osbourne,0.0,1.0000000000000488,1.0000000000000488,PercentSmooth
+9,2,Louie Vito,0.0,1.0000000000000488,1.0000000000000488,PercentSmooth
+9,2,Mark Dacascos,0.0,1.0000000000000488,1.0000000000000488,PercentSmooth
+9,2,Melissa Joan Hart,0.0,1.0000000000000488,1.0000000000000488,PercentSmooth
+9,2,Michael Irvin,0.0,1.0000000000000488,1.0000000000000488,PercentSmooth
+9,2,Mya,0.0,1.0000000000000488,1.0000000000000488,PercentSmooth
+9,2,Natalie Coughlin,0.0,1.0000000000000488,1.0000000000000488,PercentSmooth
+9,2,Tom DeLay,-4.8833113958304315e-14,1.0,1.0000000000000488,PercentSmooth
+9,3,Aaron Carter,0.0,0.9883720930233535,0.9883720930233535,PercentSmooth
+9,3,Chuck Liddell,-4.883311497152193e-14,0.9883720930233046,0.9883720930233535,PercentSmooth
+9,3,Debi Mazar,0.0,0.09593023255818434,0.09593023255818434,PercentSmooth
+9,3,Donny Osmond,0.0,0.9883720930233535,0.9883720930233535,PercentSmooth
+9,3,Joanna Krupa,0.0,0.9883720930233535,0.9883720930233535,PercentSmooth
+9,3,Kelly Osbourne,0.0,0.9883720930233535,0.9883720930233535,PercentSmooth
+9,3,Louie Vito,0.0,0.9883720930233535,0.9883720930233535,PercentSmooth
+9,3,Mark Dacascos,0.0,0.9883720930233535,0.9883720930233535,PercentSmooth
+9,3,Melissa Joan Hart,0.0,0.9883720930233535,0.9883720930233535,PercentSmooth
+9,3,Michael Irvin,0.011627906976695374,1.0,0.9883720930233046,PercentSmooth
+9,3,Mya,0.0,0.9883720930233535,0.9883720930233535,PercentSmooth
+9,3,Natalie Coughlin,0.0,0.9883720930233535,0.9883720930233535,PercentSmooth
+9,3,Tom DeLay,0.0,0.10303617571063911,0.10303617571063911,PercentSmooth
+9,4,Aaron Carter,0.0,0.9917355371901804,0.9917355371901804,PercentSmooth
+9,4,Chuck Liddell,0.0,0.11157024793392868,0.11157024793392868,PercentSmooth
+9,4,Donny Osmond,0.0,0.9917355371901804,0.9917355371901804,PercentSmooth
+9,4,Joanna Krupa,0.0,0.9917355371901804,0.9917355371901804,PercentSmooth
+9,4,Kelly Osbourne,0.0,0.9917355371901804,0.9917355371901804,PercentSmooth
+9,4,Louie Vito,0.004132231404909858,0.9958677685950902,0.9917355371901804,PercentSmooth
+9,4,Mark Dacascos,0.0,0.9917355371901804,0.9917355371901804,PercentSmooth
+9,4,Melissa Joan Hart,0.0,0.9917355371901804,0.9917355371901804,PercentSmooth
+9,4,Michael Irvin,0.004132231404909858,0.9958677685950902,0.9917355371901804,PercentSmooth
+9,4,Mya,0.0,0.9917355371901804,0.9917355371901804,PercentSmooth
+9,4,Natalie Coughlin,0.0,0.9917355371901804,0.9917355371901804,PercentSmooth
+9,5,Aaron Carter,0.0,0.995867768595139,0.995867768595139,PercentSmooth
+9,5,Donny Osmond,0.0,0.995867768595139,0.995867768595139,PercentSmooth
+9,5,Joanna Krupa,0.0,0.995867768595139,0.995867768595139,PercentSmooth
+9,5,Kelly Osbourne,0.0,0.995867768595139,0.995867768595139,PercentSmooth
+9,5,Louie Vito,-4.883311393376576e-14,0.9958677685950902,0.995867768595139,PercentSmooth
+9,5,Mark Dacascos,0.0,0.995867768595139,0.995867768595139,PercentSmooth
+9,5,Melissa Joan Hart,0.0,0.995867768595139,0.995867768595139,PercentSmooth
+9,5,Michael Irvin,0.004132231404909858,1.0,0.9958677685950902,PercentSmooth
+9,5,Mya,0.0,0.995867768595139,0.995867768595139,PercentSmooth
+9,5,Natalie Coughlin,0.0,0.10909090909095302,0.10909090909095302,PercentSmooth
+9,6,Aaron Carter,0.0,0.9923068992700012,0.9923068992700012,PercentSmooth
+9,6,Donny Osmond,0.0,0.9923068992700012,0.9923068992700012,PercentSmooth
+9,6,Joanna Krupa,0.0,0.9923068992700012,0.9923068992700012,PercentSmooth
+9,6,Kelly Osbourne,0.0,0.9923068992700012,0.9923068992700012,PercentSmooth
+9,6,Louie Vito,0.0,0.1461535372324061,0.1461535372324061,PercentSmooth
+9,6,Mark Dacascos,0.0,0.9923068992700012,0.9923068992700012,PercentSmooth
+9,6,Melissa Joan Hart,0.0,0.14615387377203257,0.14615387377203257,PercentSmooth
+9,6,Michael Irvin,0.007693100729998833,1.0,0.9923068992700012,PercentSmooth
+9,6,Mya,0.0,0.9923068992700012,0.9923068992700012,PercentSmooth
+9,7,Aaron Carter,0.0,1.0,1.0,PercentSmooth
+9,7,Donny Osmond,0.0,1.0,1.0,PercentSmooth
+9,7,Joanna Krupa,0.0,1.0,1.0,PercentSmooth
+9,7,Kelly Osbourne,0.0,1.0,1.0,PercentSmooth
+9,7,Mark Dacascos,0.0,0.18850902184239582,0.18850902184239582,PercentSmooth
+9,7,Michael Irvin,0.0,0.17901234567905294,0.17901234567905294,PercentSmooth
+9,7,Mya,0.0,1.0,1.0,PercentSmooth
+9,8,Aaron Carter,0.0,0.2091603053435505,0.2091603053435505,PercentSmooth
+9,8,Donny Osmond,-4.8833114315231405e-14,1.0,1.0000000000000488,PercentSmooth
+9,8,Joanna Krupa,0.0,1.0,1.0,PercentSmooth
+9,8,Kelly Osbourne,0.0,1.0,1.0,PercentSmooth
+9,8,Mya,0.0,1.0,1.0,PercentSmooth
+9,9,Donny Osmond,0.02187570019767059,0.9906230927669303,0.9687473925692597,PercentSmooth
+9,9,Joanna Krupa,0.0,0.24687412987985807,0.24687412987985807,PercentSmooth
+9,9,Kelly Osbourne,0.009376907233069765,0.9781242998023294,0.9687473925692597,PercentSmooth
+9,9,Mya,0.0,0.9687473925692597,0.9687473925692597,PercentSmooth
+9,10,Donny Osmond,0.0,1.0,1.0,PercentSmooth
+9,10,Kelly Osbourne,0.0,1.0,1.0,PercentSmooth
+9,10,Mya,0.0,1.0,1.0,PercentSmooth
+10,1,Aiden Turner,0.0,1.0,1.0,PercentSmooth
+10,1,Buzz Aldrin,0.0,1.0,1.0,PercentSmooth
+10,1,Chad Ochocinco,0.0,1.0,1.0,PercentSmooth
+10,1,Erin Andrews,0.0,1.0,1.0,PercentSmooth
+10,1,Evan Lysacek,0.0,1.0,1.0,PercentSmooth
+10,1,Jake Pavelka,0.0,1.0,1.0,PercentSmooth
+10,1,Kate Gosselin,0.0,1.0,1.0,PercentSmooth
+10,1,Nicole Scherzinger,0.0,1.0,1.0,PercentSmooth
+10,1,Niecy Nash,0.0,1.0,1.0,PercentSmooth
+10,1,Pamela Anderson,0.0,1.0,1.0,PercentSmooth
+10,1,Shannen Doherty,0.0,1.0,1.0,PercentSmooth
+10,2,Aiden Turner,0.003100955156582562,0.9270607708938887,0.9239598157373061,PercentSmooth
+10,2,Buzz Aldrin,0.034919136974764356,0.9588789527120705,0.9239598157373061,PercentSmooth
+10,2,Chad Ochocinco,0.01673731879294616,0.9406971345302523,0.9239598157373061,PercentSmooth
+10,2,Erin Andrews,0.0,0.9239598157373061,0.9239598157373061,PercentSmooth
+10,2,Evan Lysacek,0.0,0.9239598157373061,0.9239598157373061,PercentSmooth
+10,2,Jake Pavelka,0.0,0.9239598157373061,0.9239598157373061,PercentSmooth
+10,2,Kate Gosselin,0.021282773338400764,0.9452425890757069,0.9239598157373061,PercentSmooth
+10,2,Nicole Scherzinger,0.0,0.9239598157373061,0.9239598157373061,PercentSmooth
+10,2,Niecy Nash,0.0,0.9239598157373061,0.9239598157373061,PercentSmooth
+10,2,Pamela Anderson,0.0,0.9239598157373061,0.9239598157373061,PercentSmooth
+10,2,Shannen Doherty,0.0,0.09222227217170181,0.09222227217170181,PercentSmooth
+10,3,Aiden Turner,0.0,1.0,1.0,PercentSmooth
+10,3,Buzz Aldrin,0.0,0.13596059113303416,0.13596059113303416,PercentSmooth
+10,3,Chad Ochocinco,0.0,1.0,1.0,PercentSmooth
+10,3,Erin Andrews,0.0,1.0,1.0,PercentSmooth
+10,3,Evan Lysacek,0.0,1.0,1.0,PercentSmooth
+10,3,Jake Pavelka,0.0,1.0,1.0,PercentSmooth
+10,3,Kate Gosselin,0.0,1.0,1.0,PercentSmooth
+10,3,Nicole Scherzinger,0.0,1.0,1.0,PercentSmooth
+10,3,Niecy Nash,0.0,1.0,1.0,PercentSmooth
+10,3,Pamela Anderson,0.0,1.0,1.0,PercentSmooth
+10,4,Aiden Turner,0.0,0.1332734413975169,0.1332734413975169,PercentSmooth
+10,4,Chad Ochocinco,0.0,0.9973045892271931,0.9973045892271931,PercentSmooth
+10,4,Erin Andrews,0.0,0.9973045892271931,0.9973045892271931,PercentSmooth
+10,4,Evan Lysacek,0.0,0.9973045892271931,0.9973045892271931,PercentSmooth
+10,4,Jake Pavelka,0.0,0.9973045892271931,0.9973045892271931,PercentSmooth
+10,4,Kate Gosselin,0.0026954107728068897,1.0,0.9973045892271931,PercentSmooth
+10,4,Nicole Scherzinger,0.0,0.9973045892271931,0.9973045892271931,PercentSmooth
+10,4,Niecy Nash,0.0,0.9973045892271931,0.9973045892271931,PercentSmooth
+10,4,Pamela Anderson,0.0,0.9973045892271931,0.9973045892271931,PercentSmooth
+10,5,Chad Ochocinco,0.0,1.0,1.0,PercentSmooth
+10,5,Erin Andrews,0.0,1.0,1.0,PercentSmooth
+10,5,Evan Lysacek,0.0,1.0,1.0,PercentSmooth
+10,5,Jake Pavelka,0.0,1.0,1.0,PercentSmooth
+10,5,Kate Gosselin,0.0,0.16329479768788963,0.16329479768788963,PercentSmooth
+10,5,Nicole Scherzinger,0.0,1.0,1.0,PercentSmooth
+10,5,Niecy Nash,0.0,1.0,1.0,PercentSmooth
+10,5,Pamela Anderson,0.0,1.0,1.0,PercentSmooth
+10,6,Chad Ochocinco,0.0,1.0,1.0,PercentSmooth
+10,6,Erin Andrews,0.0,1.0,1.0,PercentSmooth
+10,6,Evan Lysacek,0.0,1.0,1.0,PercentSmooth
+10,6,Jake Pavelka,0.0,0.1660971386712373,0.1660971386712373,PercentSmooth
+10,6,Nicole Scherzinger,0.0,1.0,1.0,PercentSmooth
+10,6,Niecy Nash,0.0,1.0,1.0,PercentSmooth
+10,6,Pamela Anderson,0.0,1.0,1.0,PercentSmooth
+10,7,Chad Ochocinco,0.0,0.9935691318328623,0.9935691318328623,PercentSmooth
+10,7,Erin Andrews,-3.24631566304679e-14,0.9935691318328299,0.9935691318328623,PercentSmooth
+10,7,Evan Lysacek,0.0,0.9935691318328623,0.9935691318328623,PercentSmooth
+10,7,Nicole Scherzinger,0.0,0.9935691318328623,0.9935691318328623,PercentSmooth
+10,7,Niecy Nash,0.006430868167170129,1.0,0.9935691318328299,PercentSmooth
+10,7,Pamela Anderson,0.0,0.16934619506969473,0.16934619506969473,PercentSmooth
+10,8,Chad Ochocinco,0.0,1.0,1.0,PercentSmooth
+10,8,Erin Andrews,0.0,1.0,1.0,PercentSmooth
+10,8,Evan Lysacek,0.0,1.0,1.0,PercentSmooth
+10,8,Nicole Scherzinger,0.0,1.0,1.0,PercentSmooth
+10,8,Niecy Nash,0.0,0.2300395256917256,0.2300395256917256,PercentSmooth
+10,9,Chad Ochocinco,0.0,0.26991150442480316,0.26991150442480316,PercentSmooth
+10,9,Erin Andrews,0.0,1.0,1.0,PercentSmooth
+10,9,Evan Lysacek,0.0,1.0,1.0,PercentSmooth
+10,9,Nicole Scherzinger,0.0,1.0,1.0,PercentSmooth
+10,10,Erin Andrews,0.0,1.0,1.0,PercentSmooth
+10,10,Evan Lysacek,0.0,1.0,1.0,PercentSmooth
+10,10,Nicole Scherzinger,0.0,1.0,1.0,PercentSmooth
+11,1,Audrina Patridge,0.0,1.0,1.0,PercentSmooth
+11,1,Brandy,0.0,1.0,1.0,PercentSmooth
+11,1,Bristol Palin,0.0,1.0,1.0,PercentSmooth
+11,1,David Hasselhoff,0.0,0.10058737151254275,0.10058737151254275,PercentSmooth
+11,1,Florence Henderson,0.0,1.0000000000000666,1.0000000000000666,PercentSmooth
+11,1,Jennifer Grey,0.0,1.0000000000000666,1.0000000000000666,PercentSmooth
+11,1,Kurt Warner,0.0,1.0000000000000666,1.0000000000000666,PercentSmooth
+11,1,Kyle Massey,0.0,1.0000000000000666,1.0000000000000666,PercentSmooth
+11,1,Margaret Cho,-6.670917856440828e-14,1.0,1.0000000000000666,PercentSmooth
+11,1,Michael Bolton,0.0,1.0000000000000666,1.0000000000000666,PercentSmooth
+11,1,Rick Fox,0.0,1.0000000000000666,1.0000000000000666,PercentSmooth
+11,1,The Situation,0.0,1.0000000000000666,1.0000000000000666,PercentSmooth
+11,2,Audrina Patridge,0.0,1.0,1.0,PercentSmooth
+11,2,Brandy,0.0,1.0,1.0,PercentSmooth
+11,2,Bristol Palin,0.0,1.0,1.0,PercentSmooth
+11,2,Florence Henderson,0.0,1.0,1.0,PercentSmooth
+11,2,Jennifer Grey,0.0,1.0,1.0,PercentSmooth
+11,2,Kurt Warner,0.0,1.0,1.0,PercentSmooth
+11,2,Kyle Massey,0.0,1.0,1.0,PercentSmooth
+11,2,Margaret Cho,0.0,1.0,1.0,PercentSmooth
+11,2,Michael Bolton,0.0,0.12751953928430582,0.12751953928430582,PercentSmooth
+11,2,Rick Fox,0.0,1.0,1.0,PercentSmooth
+11,2,The Situation,0.0,1.0,1.0,PercentSmooth
+11,3,Audrina Patridge,0.0,1.0,1.0,PercentSmooth
+11,3,Brandy,0.0,1.0,1.0,PercentSmooth
+11,3,Bristol Palin,0.0,1.0,1.0,PercentSmooth
+11,3,Florence Henderson,0.0,1.0,1.0,PercentSmooth
+11,3,Jennifer Grey,0.0,1.0,1.0,PercentSmooth
+11,3,Kurt Warner,0.0,1.0,1.0,PercentSmooth
+11,3,Kyle Massey,0.0,1.0,1.0,PercentSmooth
+11,3,Margaret Cho,0.0,0.11855203619915511,0.11855203619915511,PercentSmooth
+11,3,Rick Fox,0.0,1.0,1.0,PercentSmooth
+11,3,The Situation,0.0,1.0,1.0,PercentSmooth
+11,4,Audrina Patridge,0.0,1.0,1.0,PercentSmooth
+11,4,Brandy,0.0,1.0,1.0,PercentSmooth
+11,4,Bristol Palin,0.0,1.0,1.0,PercentSmooth
+11,4,Florence Henderson,0.0,1.0,1.0,PercentSmooth
+11,4,Jennifer Grey,0.0,1.0,1.0,PercentSmooth
+11,4,Kurt Warner,0.0,1.0,1.0,PercentSmooth
+11,4,Kyle Massey,0.0,1.0,1.0,PercentSmooth
+11,4,Rick Fox,0.0,1.0,1.0,PercentSmooth
+11,4,The Situation,0.0,0.14400993171948823,0.14400993171948823,PercentSmooth
+11,5,Audrina Patridge,0.0,0.9780219780221115,0.9780219780221115,PercentSmooth
+11,5,Brandy,0.0,0.9780219780221115,0.9780219780221115,PercentSmooth
+11,5,Bristol Palin,0.016483516483449687,0.9945054945055612,0.9780219780221115,PercentSmooth
+11,5,Florence Henderson,0.0,0.13461538461544303,0.13461538461544303,PercentSmooth
+11,5,Jennifer Grey,0.0,0.9780219780221115,0.9780219780221115,PercentSmooth
+11,5,Kurt Warner,0.0,0.9780219780221115,0.9780219780221115,PercentSmooth
+11,5,Kyle Massey,0.005494505494438779,0.9835164835165503,0.9780219780221115,PercentSmooth
+11,5,Rick Fox,0.0,0.9780219780221115,0.9780219780221115,PercentSmooth
+11,6,Audrina Patridge,0.0,0.131422091084218,0.131422091084218,PercentSmooth
+11,6,Brandy,0.0,0.9002842280657695,0.9002842280657695,PercentSmooth
+11,6,Bristol Palin,0.018977547256773693,0.9192617753225432,0.9002842280657695,PercentSmooth
+11,6,Jennifer Grey,0.0141456468590429,0.9144298749248123,0.9002842280657695,PercentSmooth
+11,6,Kurt Warner,0.04796266942868441,0.9482468974944539,0.9002842280657695,PercentSmooth
+11,6,Kyle Massey,0.009315195741575407,0.9095994238073448,0.9002842280657695,PercentSmooth
+11,6,Rick Fox,0.009314712648154196,0.9095989407139237,0.9002842280657695,PercentSmooth
+11,7,Brandy,0.0,0.985611525509537,0.985611525509537,PercentSmooth
+11,7,Bristol Palin,0.009592318780003701,0.9952038442895407,0.985611525509537,PercentSmooth
+11,7,Jennifer Grey,0.0,0.985611525509537,0.985611525509537,PercentSmooth
+11,7,Kurt Warner,0.0,0.985611525509537,0.985611525509537,PercentSmooth
+11,7,Kyle Massey,0.004796155710459282,0.9904076812199963,0.985611525509537,PercentSmooth
+11,7,Rick Fox,0.0,0.16786571356662364,0.16786571356662364,PercentSmooth
+11,8,Brandy,0.0,0.9962264150944063,0.9962264150944063,PercentSmooth
+11,8,Bristol Palin,0.003773584905593695,1.0,0.9962264150944063,PercentSmooth
+11,8,Jennifer Grey,0.0,0.9962264150944063,0.9962264150944063,PercentSmooth
+11,8,Kurt Warner,0.0,0.21886792452835518,0.21886792452835518,PercentSmooth
+11,8,Kyle Massey,0.0,0.9962264150944063,0.9962264150944063,PercentSmooth
+11,9,Brandy,0.0,0.25000000000005007,0.25000000000005007,PercentSmooth
+11,9,Bristol Palin,0.017543859649056096,1.0,0.9824561403509439,PercentSmooth
+11,9,Jennifer Grey,0.0,0.9824561403509439,0.9824561403509439,PercentSmooth
+11,9,Kyle Massey,0.0,0.9824561403509439,0.9824561403509439,PercentSmooth
+11,10,Bristol Palin,0.0,1.0,1.0,PercentSmooth
+11,10,Jennifer Grey,0.0,1.0,1.0,PercentSmooth
+11,10,Kyle Massey,0.0,1.0,1.0,PercentSmooth
+12,1,Chelsea Kane,0.0,1.0,1.0,PercentSmooth
+12,1,Chris Jericho,0.0,1.0,1.0,PercentSmooth
+12,1,Hines Ward,0.0,1.0,1.0,PercentSmooth
+12,1,Kendra Wilkinson,0.0,1.0,1.0,PercentSmooth
+12,1,Kirstie Alley,0.0,1.0,1.0,PercentSmooth
+12,1,Mike Catherwood,0.0,1.0,1.0,PercentSmooth
+12,1,Petra Nemcova,0.0,1.0,1.0,PercentSmooth
+12,1,Ralph Macchio,0.0,1.0,1.0,PercentSmooth
+12,1,Romeo,0.0,1.0,1.0,PercentSmooth
+12,1,Sugar Ray Leonard,0.0,1.0,1.0,PercentSmooth
+12,1,Wendy Williams,0.0,1.0,1.0,PercentSmooth
+12,2,Chelsea Kane,0.0,1.0,1.0,PercentSmooth
+12,2,Chris Jericho,0.0,1.0,1.0,PercentSmooth
+12,2,Hines Ward,0.0,1.0,1.0,PercentSmooth
+12,2,Kendra Wilkinson,0.0,1.0,1.0,PercentSmooth
+12,2,Kirstie Alley,0.0,1.0,1.0,PercentSmooth
+12,2,Mike Catherwood,0.0,0.10311447811447809,0.10311447811447809,PercentSmooth
+12,2,Petra Nemcova,0.0,1.0,1.0,PercentSmooth
+12,2,Ralph Macchio,0.0,1.0,1.0,PercentSmooth
+12,2,Romeo,0.0,1.0,1.0,PercentSmooth
+12,2,Sugar Ray Leonard,0.0,1.0,1.0,PercentSmooth
+12,2,Wendy Williams,0.0,1.0,1.0,PercentSmooth
+12,3,Chelsea Kane,0.0,1.0,1.0,PercentSmooth
+12,3,Chris Jericho,0.0,1.0,1.0,PercentSmooth
+12,3,Hines Ward,0.0,1.0,1.0,PercentSmooth
+12,3,Kendra Wilkinson,0.0,1.0,1.0,PercentSmooth
+12,3,Kirstie Alley,0.0,1.0,1.0,PercentSmooth
+12,3,Petra Nemcova,0.0,1.0,1.0,PercentSmooth
+12,3,Ralph Macchio,0.0,1.0,1.0,PercentSmooth
+12,3,Romeo,0.0,1.0,1.0,PercentSmooth
+12,3,Sugar Ray Leonard,0.0,1.0,1.0,PercentSmooth
+12,3,Wendy Williams,0.0,0.12990654205607477,0.12990654205607477,PercentSmooth
+12,4,Chelsea Kane,0.0,0.9855446135272042,0.9855446135272042,PercentSmooth
+12,4,Chris Jericho,0.0,0.9855446135272042,0.9855446135272042,PercentSmooth
+12,4,Hines Ward,0.0,0.9855446135272042,0.9855446135272042,PercentSmooth
+12,4,Kendra Wilkinson,0.014455386472795801,1.0,0.9855446135272042,PercentSmooth
+12,4,Kirstie Alley,0.0,0.9855446135272042,0.9855446135272042,PercentSmooth
+12,4,Petra Nemcova,0.0,0.9855446135272042,0.9855446135272042,PercentSmooth
+12,4,Ralph Macchio,0.0,0.9855446135272042,0.9855446135272042,PercentSmooth
+12,4,Romeo,0.0,0.9855446135272042,0.9855446135272042,PercentSmooth
+12,4,Sugar Ray Leonard,0.0,0.12037622604791393,0.12037622604791393,PercentSmooth
+12,5,Chelsea Kane,0.0,1.0,1.0,PercentSmooth
+12,5,Chris Jericho,0.0,1.0,1.0,PercentSmooth
+12,5,Hines Ward,0.0,1.0,1.0,PercentSmooth
+12,5,Kendra Wilkinson,0.0,1.0,1.0,PercentSmooth
+12,5,Kirstie Alley,0.0,1.0,1.0,PercentSmooth
+12,5,Petra Nemcova,0.0,0.13659793814432986,0.13659793814432986,PercentSmooth
+12,5,Ralph Macchio,0.0,1.0,1.0,PercentSmooth
+12,5,Romeo,0.0,1.0,1.0,PercentSmooth
+12,6,Chelsea Kane,0.0,1.0,1.0,PercentSmooth
+12,6,Chris Jericho,0.0,0.16349206349206344,0.16349206349206344,PercentSmooth
+12,6,Hines Ward,0.0,1.0,1.0,PercentSmooth
+12,6,Kendra Wilkinson,0.0,1.0,1.0,PercentSmooth
+12,6,Kirstie Alley,0.0,1.0,1.0,PercentSmooth
+12,6,Ralph Macchio,0.0,1.0,1.0,PercentSmooth
+12,6,Romeo,0.0,1.0,1.0,PercentSmooth
+12,7,Chelsea Kane,0.0,0.9946949614372151,0.9946949614372151,PercentSmooth
+12,7,Hines Ward,0.0,0.9946949614372151,0.9946949614372151,PercentSmooth
+12,7,Kendra Wilkinson,0.0,0.17152962031590424,0.17152962031590424,PercentSmooth
+12,7,Kirstie Alley,0.002652519281392382,0.9973474807186076,0.9946949614372151,PercentSmooth
+12,7,Ralph Macchio,0.0,0.9946949614372151,0.9946949614372151,PercentSmooth
+12,7,Romeo,0.002652519281392382,0.9973474807186076,0.9946949614372151,PercentSmooth
+12,8,Chelsea Kane,0.0,0.9769230769230769,0.9769230769230769,PercentSmooth
+12,8,Hines Ward,0.0,0.9769230769230769,0.9769230769230769,PercentSmooth
+12,8,Kirstie Alley,0.0,0.9769230769230769,0.9769230769230769,PercentSmooth
+12,8,Ralph Macchio,0.023076923076923106,1.0,0.9769230769230769,PercentSmooth
+12,8,Romeo,0.0,0.19999999999999996,0.19999999999999996,PercentSmooth
+12,9,Chelsea Kane,0.0,1.0,1.0,PercentSmooth
+12,9,Hines Ward,0.0,1.0,1.0,PercentSmooth
+12,9,Kirstie Alley,0.0,1.0,1.0,PercentSmooth
+12,9,Ralph Macchio,0.0,0.29574468085106387,0.29574468085106387,PercentSmooth
+12,10,Chelsea Kane,0.0,1.0,1.0,PercentSmooth
+12,10,Hines Ward,0.0,1.0,1.0,PercentSmooth
+12,10,Kirstie Alley,0.0,1.0,1.0,PercentSmooth
+13,1,Carson Kressley,0.0,1.0,1.0,PercentSmooth
+13,1,Chaz Bono,0.0,1.0,1.0,PercentSmooth
+13,1,Chynna Phillips,0.0,1.0,1.0,PercentSmooth
+13,1,David Arquette,0.0,1.0,1.0,PercentSmooth
+13,1,Elisabetta Canalis,0.0,1.0,1.0,PercentSmooth
+13,1,Hope Solo,0.0,1.0,1.0,PercentSmooth
+13,1,J.R. Martinez,0.0,1.0,1.0,PercentSmooth
+13,1,Kristin Cavallari,0.0,1.0,1.0,PercentSmooth
+13,1,Metta World Peace (Ron),0.0,0.10215053763440862,0.10215053763440862,PercentSmooth
+13,1,Nancy Grace,0.0,1.0,1.0,PercentSmooth
+13,1,Ricki Lake,0.0,1.0,1.0,PercentSmooth
+13,1,Rob Kardashian,0.0,1.0,1.0,PercentSmooth
+13,2,Carson Kressley,0.013452914798206303,0.959641255605381,0.9461883408071747,PercentSmooth
+13,2,Chaz Bono,0.0179372197309417,0.9641255605381165,0.9461883408071747,PercentSmooth
+13,2,Chynna Phillips,0.0,0.9461883408071747,0.9461883408071747,PercentSmooth
+13,2,David Arquette,0.013452914798206303,0.959641255605381,0.9461883408071747,PercentSmooth
+13,2,Elisabetta Canalis,0.0,0.08764777823073786,0.08764777823073786,PercentSmooth
+13,2,Hope Solo,0.008968609865470906,0.9551569506726456,0.9461883408071747,PercentSmooth
+13,2,J.R. Martinez,0.0,0.9461883408071747,0.9461883408071747,PercentSmooth
+13,2,Kristin Cavallari,0.0,0.9461883408071747,0.9461883408071747,PercentSmooth
+13,2,Nancy Grace,0.0,0.9461883408071747,0.9461883408071747,PercentSmooth
+13,2,Ricki Lake,0.0,0.9461883408071747,0.9461883408071747,PercentSmooth
+13,2,Rob Kardashian,0.0,0.9461883408071747,0.9461883408071747,PercentSmooth
+13,3,Carson Kressley,0.004219409282700398,0.9620253164556962,0.9578059071729959,PercentSmooth
+13,3,Chaz Bono,0.0253164556962025,0.9831223628691983,0.9578059071729959,PercentSmooth
+13,3,Chynna Phillips,0.0,0.9578059071729959,0.9578059071729959,PercentSmooth
+13,3,David Arquette,0.0,0.9578059071729959,0.9578059071729959,PercentSmooth
+13,3,Hope Solo,0.0,0.9578059071729959,0.9578059071729959,PercentSmooth
+13,3,J.R. Martinez,0.0,0.9578059071729959,0.9578059071729959,PercentSmooth
+13,3,Kristin Cavallari,0.0,0.09873417721518984,0.09873417721518984,PercentSmooth
+13,3,Nancy Grace,0.012658227848101292,0.9704641350210972,0.9578059071729959,PercentSmooth
+13,3,Ricki Lake,0.0,0.9578059071729959,0.9578059071729959,PercentSmooth
+13,3,Rob Kardashian,0.0,0.9578059071729959,0.9578059071729959,PercentSmooth
+13,4,Carson Kressley,0.004784422708615104,1.0,0.9952155772913849,PercentSmooth
+13,4,Chaz Bono,0.0,0.9952155772913849,0.9952155772913849,PercentSmooth
+13,4,Chynna Phillips,0.0,0.1217439900219008,0.1217439900219008,PercentSmooth
+13,4,David Arquette,0.0,0.9952155772913849,0.9952155772913849,PercentSmooth
+13,4,Hope Solo,0.0,0.9952155772913849,0.9952155772913849,PercentSmooth
+13,4,J.R. Martinez,0.0,0.9952155772913849,0.9952155772913849,PercentSmooth
+13,4,Nancy Grace,0.0,0.9952155772913849,0.9952155772913849,PercentSmooth
+13,4,Ricki Lake,0.0,0.9952155772913849,0.9952155772913849,PercentSmooth
+13,4,Rob Kardashian,0.0,0.9952155772913849,0.9952155772913849,PercentSmooth
+13,5,Carson Kressley,0.0,0.14893617021276595,0.14893617021276595,PercentSmooth
+13,5,Chaz Bono,0.0,1.0,1.0,PercentSmooth
+13,5,David Arquette,0.0,1.0,1.0,PercentSmooth
+13,5,Hope Solo,0.0,1.0,1.0,PercentSmooth
+13,5,J.R. Martinez,0.0,1.0,1.0,PercentSmooth
+13,5,Nancy Grace,0.0,1.0,1.0,PercentSmooth
+13,5,Ricki Lake,0.0,1.0,1.0,PercentSmooth
+13,5,Rob Kardashian,0.0,1.0,1.0,PercentSmooth
+13,6,Chaz Bono,0.0,0.1712564543889845,0.1712564543889845,PercentSmooth
+13,6,David Arquette,0.0,1.0,1.0,PercentSmooth
+13,6,Hope Solo,0.0,1.0,1.0,PercentSmooth
+13,6,J.R. Martinez,0.0,1.0,1.0,PercentSmooth
+13,6,Nancy Grace,0.0,1.0,1.0,PercentSmooth
+13,6,Ricki Lake,0.0,1.0,1.0,PercentSmooth
+13,6,Rob Kardashian,0.0,1.0,1.0,PercentSmooth
+13,7,David Arquette,0.0,0.17292377841414427,0.17292377841414427,PercentSmooth
+13,7,Hope Solo,0.0,0.9897610938239356,0.9897610938239356,PercentSmooth
+13,7,J.R. Martinez,0.0,0.9897610938239356,0.9897610938239356,PercentSmooth
+13,7,Nancy Grace,0.01023890617606435,1.0,0.9897610938239356,PercentSmooth
+13,7,Ricki Lake,0.0,0.9897610938239356,0.9897610938239356,PercentSmooth
+13,7,Rob Kardashian,0.0,0.9897610938239356,0.9897610938239356,PercentSmooth
+13,8,Hope Solo,0.0,1.0,1.0,PercentSmooth
+13,8,J.R. Martinez,0.0,1.0,1.0,PercentSmooth
+13,8,Nancy Grace,0.0,0.23011583011583017,0.23011583011583017,PercentSmooth
+13,8,Ricki Lake,0.0,1.0,1.0,PercentSmooth
+13,8,Rob Kardashian,0.0,1.0,1.0,PercentSmooth
+13,9,Hope Solo,0.0,0.2932497605475129,0.2932497605475129,PercentSmooth
+13,9,J.R. Martinez,0.0,1.0,1.0,PercentSmooth
+13,9,Ricki Lake,0.0,1.0,1.0,PercentSmooth
+13,9,Rob Kardashian,0.0,1.0,1.0,PercentSmooth
+13,10,J.R. Martinez,0.0,1.0,1.0,PercentSmooth
+13,10,Ricki Lake,0.0,1.0,1.0,PercentSmooth
+13,10,Rob Kardashian,0.0,1.0,1.0,PercentSmooth
+14,1,Donald Driver,0.0,1.0,1.0,PercentSmooth
+14,1,Gavin DeGraw,0.0,1.0,1.0,PercentSmooth
+14,1,Gladys Knight,0.0,1.0,1.0,PercentSmooth
+14,1,Jack Wagner,0.0,1.0,1.0,PercentSmooth
+14,1,Jaleel White,0.0,1.0,1.0,PercentSmooth
+14,1,Katherine Jenkins,0.0,1.0,1.0,PercentSmooth
+14,1,Maria Menounos,0.0,1.0,1.0,PercentSmooth
+14,1,Martina Navratilova,0.0,1.0,1.0,PercentSmooth
+14,1,Melissa Gilbert,0.0,1.0,1.0,PercentSmooth
+14,1,Roshon Fegan,0.0,1.0,1.0,PercentSmooth
+14,1,Sherri Shepherd,0.0,1.0,1.0,PercentSmooth
+14,1,William Levy,0.0,1.0,1.0,PercentSmooth
+14,2,Donald Driver,0.0,1.0,1.0,PercentSmooth
+14,2,Gavin DeGraw,0.0,1.0,1.0,PercentSmooth
+14,2,Gladys Knight,0.0,1.0,1.0,PercentSmooth
+14,2,Jack Wagner,0.0,1.0,1.0,PercentSmooth
+14,2,Jaleel White,0.0,1.0,1.0,PercentSmooth
+14,2,Katherine Jenkins,0.0,1.0,1.0,PercentSmooth
+14,2,Maria Menounos,0.0,1.0,1.0,PercentSmooth
+14,2,Martina Navratilova,0.0,0.1034696406443618,0.1034696406443618,PercentSmooth
+14,2,Melissa Gilbert,0.0,1.0,1.0,PercentSmooth
+14,2,Roshon Fegan,0.0,1.0,1.0,PercentSmooth
+14,2,Sherri Shepherd,0.0,1.0,1.0,PercentSmooth
+14,2,William Levy,0.0,1.0,1.0,PercentSmooth
+14,3,Donald Driver,0.0,1.0,1.0,PercentSmooth
+14,3,Gavin DeGraw,0.0,1.0,1.0,PercentSmooth
+14,3,Gladys Knight,0.0,1.0,1.0,PercentSmooth
+14,3,Jack Wagner,0.0,0.0962290499622837,0.0962290499622837,PercentSmooth
+14,3,Jaleel White,0.0,1.0,1.0,PercentSmooth
+14,3,Katherine Jenkins,0.0,1.0,1.0,PercentSmooth
+14,3,Maria Menounos,0.0,1.0,1.0,PercentSmooth
+14,3,Melissa Gilbert,0.0,1.0,1.0,PercentSmooth
+14,3,Roshon Fegan,0.0,1.0,1.0,PercentSmooth
+14,3,Sherri Shepherd,0.0,1.0,1.0,PercentSmooth
+14,3,William Levy,0.0,1.0,1.0,PercentSmooth
+14,4,Donald Driver,0.0,0.9957081545064378,0.9957081545064378,PercentSmooth
+14,4,Gavin DeGraw,0.0,0.9957081545064378,0.9957081545064378,PercentSmooth
+14,4,Gladys Knight,0.0042918454935622075,1.0,0.9957081545064378,PercentSmooth
+14,4,Jaleel White,0.0,0.9957081545064378,0.9957081545064378,PercentSmooth
+14,4,Katherine Jenkins,0.0,0.9957081545064378,0.9957081545064378,PercentSmooth
+14,4,Maria Menounos,0.0,0.9957081545064378,0.9957081545064378,PercentSmooth
+14,4,Melissa Gilbert,0.0,0.9957081545064378,0.9957081545064378,PercentSmooth
+14,4,Roshon Fegan,0.0,0.9957081545064378,0.9957081545064378,PercentSmooth
+14,4,Sherri Shepherd,0.0,0.10987124463519315,0.10987124463519315,PercentSmooth
+14,4,William Levy,0.0,0.9957081545064378,0.9957081545064378,PercentSmooth
+14,5,Donald Driver,0.0,1.0,1.0,PercentSmooth
+14,5,Gavin DeGraw,0.0,0.13740079365079366,0.13740079365079366,PercentSmooth
+14,5,Gladys Knight,0.0,1.0,1.0,PercentSmooth
+14,5,Jaleel White,0.0,1.0,1.0,PercentSmooth
+14,5,Katherine Jenkins,0.0,1.0,1.0,PercentSmooth
+14,5,Maria Menounos,0.0,1.0,1.0,PercentSmooth
+14,5,Melissa Gilbert,0.0,1.0,1.0,PercentSmooth
+14,5,Roshon Fegan,0.0,1.0,1.0,PercentSmooth
+14,5,William Levy,0.0,1.0,1.0,PercentSmooth
+14,6,Donald Driver,0.0,1.0,1.0,PercentSmooth
+14,6,Gladys Knight,0.0,0.15697649179668316,0.15697649179668316,PercentSmooth
+14,6,Jaleel White,0.0,1.0,1.0,PercentSmooth
+14,6,Katherine Jenkins,0.0,1.0,1.0,PercentSmooth
+14,6,Maria Menounos,0.0,1.0,1.0,PercentSmooth
+14,6,Melissa Gilbert,0.0,1.0,1.0,PercentSmooth
+14,6,Roshon Fegan,0.0,1.0,1.0,PercentSmooth
+14,6,William Levy,0.0,1.0,1.0,PercentSmooth
+14,7,Donald Driver,0.0,0.9891008174386922,0.9891008174386922,PercentSmooth
+14,7,Jaleel White,0.0,0.14674970805761,0.14674970805761,PercentSmooth
+14,7,Katherine Jenkins,0.0,0.9891008174386922,0.9891008174386922,PercentSmooth
+14,7,Maria Menounos,0.0,0.9891008174386922,0.9891008174386922,PercentSmooth
+14,7,Melissa Gilbert,0.010899182561307896,1.0,0.9891008174386922,PercentSmooth
+14,7,Roshon Fegan,0.0,0.9891008174386922,0.9891008174386922,PercentSmooth
+14,7,William Levy,0.0,0.9891008174386922,0.9891008174386922,PercentSmooth
+14,8,Donald Driver,0.0029057612968892304,0.9880722694551513,0.985166508158262,PercentSmooth
+14,8,Katherine Jenkins,0.0029057612968892304,0.9880722694551513,0.985166508158262,PercentSmooth
+14,8,Maria Menounos,0.00902196924795952,0.9941884774062215,0.985166508158262,PercentSmooth
+14,8,Melissa Gilbert,0.0,0.20990780686462926,0.20990780686462926,PercentSmooth
+14,8,Roshon Fegan,0.0,0.1976753909624886,0.1976753909624886,PercentSmooth
+14,8,William Levy,0.0,0.985166508158262,0.985166508158262,PercentSmooth
+14,9,Donald Driver,0.008695652173913104,0.9826086956521738,0.9739130434782607,PercentSmooth
+14,9,Katherine Jenkins,0.013043478260869601,0.9869565217391303,0.9739130434782607,PercentSmooth
+14,9,Maria Menounos,0.0,0.24347826086956514,0.24347826086956514,PercentSmooth
+14,9,William Levy,0.004347826086956608,0.9782608695652173,0.9739130434782607,PercentSmooth
+14,10,Donald Driver,0.0,1.0,1.0,PercentSmooth
+14,10,Katherine Jenkins,0.0,1.0,1.0,PercentSmooth
+14,10,William Levy,0.0,1.0,1.0,PercentSmooth
+15,1,Apolo Anton Ohno,0.0,1.0,1.0,PercentSmooth
+15,1,Bristol Palin,0.0,1.0,1.0,PercentSmooth
+15,1,Drew Lachey,0.0,1.0,1.0,PercentSmooth
+15,1,Emmitt Smith,0.0,1.0,1.0,PercentSmooth
+15,1,Gilles Marini,0.0,1.0,1.0,PercentSmooth
+15,1,Helio Castroneves,0.0,1.0,1.0,PercentSmooth
+15,1,Joey Fatone,0.0,1.0,1.0,PercentSmooth
+15,1,Kelly Monaco,0.0,1.0,1.0,PercentSmooth
+15,1,Kirstie Alley,0.0,1.0,1.0,PercentSmooth
+15,1,Melissa Rycroft,0.0,1.0,1.0,PercentSmooth
+15,1,Pamela Anderson,0.0,0.09236333286974457,0.09236333286974457,PercentSmooth
+15,1,Sabrina Bryan,0.0,1.0,1.0,PercentSmooth
+15,1,Shawn Johnson,0.0,1.0,1.0,PercentSmooth
+15,2,Apolo Anton Ohno,0.0,0.9766103567104938,0.9766103567104938,PercentSmooth
+15,2,Bristol Palin,0.016250654043361987,0.9928610107538558,0.9766103567104938,PercentSmooth
+15,2,Drew Lachey,0.0,0.9766103567104938,0.9766103567104938,PercentSmooth
+15,2,Emmitt Smith,0.0,0.9766103567104938,0.9766103567104938,PercentSmooth
+15,2,Gilles Marini,0.0,0.9766103567104938,0.9766103567104938,PercentSmooth
+15,2,Helio Castroneves,0.0,0.9766103567104938,0.9766103567104938,PercentSmooth
+15,2,Joey Fatone,0.0,0.08519414683706308,0.08519414683706308,PercentSmooth
+15,2,Kelly Monaco,0.0017579004201735873,0.9783682571306673,0.9766103567104938,PercentSmooth
+15,2,Kirstie Alley,0.005381088825970691,0.9819914455364644,0.9766103567104938,PercentSmooth
+15,2,Melissa Rycroft,0.0,0.9766103567104938,0.9766103567104938,PercentSmooth
+15,2,Sabrina Bryan,0.0,0.9766103567104938,0.9766103567104938,PercentSmooth
+15,2,Shawn Johnson,0.0,0.9766103567104938,0.9766103567104938,PercentSmooth
+15,3,Apolo Anton Ohno,0.0,0.9820971756995566,0.9820971756995566,PercentSmooth
+15,3,Bristol Palin,0.01076377116969219,0.9928609468692488,0.9820971756995566,PercentSmooth
+15,3,Drew Lachey,0.0,0.10452123904080213,0.10452123904080213,PercentSmooth
+15,3,Emmitt Smith,0.0017709654142964923,0.983868141113853,0.9820971756995566,PercentSmooth
+15,3,Gilles Marini,0.0,0.9820971756995566,0.9820971756995566,PercentSmooth
+15,3,Helio Castroneves,0.0,0.0996651239328885,0.0996651239328885,PercentSmooth
+15,3,Kelly Monaco,0.0,0.9820971756995566,0.9820971756995566,PercentSmooth
+15,3,Kirstie Alley,0.005368087716454799,0.9874652634160114,0.9820971756995566,PercentSmooth
+15,3,Melissa Rycroft,0.0,0.9820971756995566,0.9820971756995566,PercentSmooth
+15,3,Sabrina Bryan,0.0,0.9820971756995566,0.9820971756995566,PercentSmooth
+15,3,Shawn Johnson,0.0,0.9820971756995566,0.9820971756995566,PercentSmooth
+15,4,Apolo Anton Ohno,0.0,0.9937791601867146,0.9937791601867146,PercentSmooth
+15,4,Bristol Palin,0.0,0.12268878520830492,0.12268878520830492,PercentSmooth
+15,4,Emmitt Smith,0.0,0.9937791601867146,0.9937791601867146,PercentSmooth
+15,4,Gilles Marini,0.0,0.9937791601867146,0.9937791601867146,PercentSmooth
+15,4,Kelly Monaco,0.0,0.9937791601867146,0.9937791601867146,PercentSmooth
+15,4,Kirstie Alley,0.006220839813285339,1.0,0.9937791601867146,PercentSmooth
+15,4,Melissa Rycroft,0.0,0.9937791601867146,0.9937791601867146,PercentSmooth
+15,4,Sabrina Bryan,0.0,0.9937791601867146,0.9937791601867146,PercentSmooth
+15,4,Shawn Johnson,0.0,0.9937791601867146,0.9937791601867146,PercentSmooth
+15,5,Apolo Anton Ohno,0.0,1.0,1.0,PercentSmooth
+15,5,Emmitt Smith,0.0,1.0,1.0,PercentSmooth
+15,5,Gilles Marini,0.0,1.0,1.0,PercentSmooth
+15,5,Kelly Monaco,0.0,1.0,1.0,PercentSmooth
+15,5,Kirstie Alley,0.0,1.0,1.0,PercentSmooth
+15,5,Melissa Rycroft,0.0,1.0,1.0,PercentSmooth
+15,5,Sabrina Bryan,0.0,1.0,1.0,PercentSmooth
+15,5,Shawn Johnson,0.0,1.0,1.0,PercentSmooth
+15,6,Apolo Anton Ohno,0.0,0.9380531425847632,0.9380531425847632,PercentSmooth
+15,6,Emmitt Smith,0.015486718123778357,0.9535398607085416,0.9380531425847632,PercentSmooth
+15,6,Gilles Marini,0.011061939362716445,0.9491150819474797,0.9380531425847632,PercentSmooth
+15,6,Kelly Monaco,0.01327432874324745,0.9513274713280107,0.9380531425847632,PercentSmooth
+15,6,Kirstie Alley,0.011061939362716445,0.9491150819474797,0.9380531425847632,PercentSmooth
+15,6,Melissa Rycroft,0.002212381840592565,0.9402655244253558,0.9380531425847632,PercentSmooth
+15,6,Sabrina Bryan,0.0,0.11725664376558771,0.11725664376558771,PercentSmooth
+15,6,Shawn Johnson,0.008849549982185454,0.9469026925669487,0.9380531425847632,PercentSmooth
+15,7,Apolo Anton Ohno,0.0,1.0,1.0,PercentSmooth
+15,7,Emmitt Smith,0.0,1.0,1.0,PercentSmooth
+15,7,Gilles Marini,0.0,1.0,1.0,PercentSmooth
+15,7,Kelly Monaco,0.0,1.0,1.0,PercentSmooth
+15,7,Kirstie Alley,0.0,1.0,1.0,PercentSmooth
+15,7,Melissa Rycroft,0.0,1.0,1.0,PercentSmooth
+15,7,Shawn Johnson,0.0,1.0,1.0,PercentSmooth
+15,8,Apolo Anton Ohno,-1.7494919887735795e-08,0.9868972119218057,0.9868972294167255,PercentSmooth
+15,8,Emmitt Smith,0.0011155129164564098,0.988012742333182,0.9868972294167256,PercentSmooth
+15,8,Gilles Marini,0.0,0.16508697376262998,0.16508697376262998,PercentSmooth
+15,8,Kelly Monaco,0.004739104954489801,0.9916363343712155,0.9868972294167256,PercentSmooth
+15,8,Kirstie Alley,0.0,0.1808844667715378,0.1808844667715378,PercentSmooth
+15,8,Melissa Rycroft,0.0,0.9868972294167256,0.9868972294167256,PercentSmooth
+15,8,Shawn Johnson,0.007248170207248092,0.9941453996239737,0.9868972294167256,PercentSmooth
+15,9,Apolo Anton Ohno,0.0,0.2492122323665189,0.2492122323665189,PercentSmooth
+15,9,Emmitt Smith,0.0,0.2577813995349597,0.2577813995349597,PercentSmooth
+15,9,Kelly Monaco,0.010638320506975432,1.0,0.9893616794930246,PercentSmooth
+15,9,Melissa Rycroft,0.0,0.9893616794930246,0.9893616794930246,PercentSmooth
+15,9,Shawn Johnson,0.0,0.9893616794930246,0.9893616794930246,PercentSmooth
+15,10,Kelly Monaco,0.0,1.0,1.0,PercentSmooth
+15,10,Melissa Rycroft,0.0,1.0,1.0,PercentSmooth
+15,10,Shawn Johnson,0.0,1.0,1.0,PercentSmooth
+16,1,Alexandra Raisman,0.0,1.0,1.0,PercentSmooth
+16,1,Andy Dick,0.0,1.0,1.0,PercentSmooth
+16,1,D. L. Hughley,0.0,1.0,1.0,PercentSmooth
+16,1,Dorothy Hamill,0.0,1.0,1.0,PercentSmooth
+16,1,Ingo Rademacher,0.0,1.0,1.0,PercentSmooth
+16,1,Jacoby Jones,0.0,1.0,1.0,PercentSmooth
+16,1,Kellie Pickler,0.0,1.0,1.0,PercentSmooth
+16,1,Lisa Vanderpump,0.0,1.0,1.0,PercentSmooth
+16,1,Sean Lowe,0.0,1.0,1.0,PercentSmooth
+16,1,Victor Ortiz,0.0,1.0,1.0,PercentSmooth
+16,1,Wynonna Judd,0.0,1.0,1.0,PercentSmooth
+16,1,Zendaya,0.0,1.0,1.0,PercentSmooth
+16,2,Alexandra Raisman,0.0,1.0,1.0,PercentSmooth
+16,2,Andy Dick,0.0,1.0,1.0,PercentSmooth
+16,2,D. L. Hughley,0.0,1.0,1.0,PercentSmooth
+16,2,Dorothy Hamill,0.0,0.10519125683063046,0.10519125683063046,PercentSmooth
+16,2,Ingo Rademacher,0.0,1.0,1.0,PercentSmooth
+16,2,Jacoby Jones,0.0,1.0,1.0,PercentSmooth
+16,2,Kellie Pickler,0.0,1.0,1.0,PercentSmooth
+16,2,Lisa Vanderpump,0.0,1.0,1.0,PercentSmooth
+16,2,Sean Lowe,0.0,1.0,1.0,PercentSmooth
+16,2,Victor Ortiz,0.0,1.0,1.0,PercentSmooth
+16,2,Wynonna Judd,0.0,1.0,1.0,PercentSmooth
+16,2,Zendaya,0.0,1.0,1.0,PercentSmooth
+16,3,Alexandra Raisman,0.0,1.0,1.0,PercentSmooth
+16,3,Andy Dick,0.0,1.0,1.0,PercentSmooth
+16,3,D. L. Hughley,0.0,1.0,1.0,PercentSmooth
+16,3,Ingo Rademacher,0.0,1.0,1.0,PercentSmooth
+16,3,Jacoby Jones,0.0,1.0,1.0,PercentSmooth
+16,3,Kellie Pickler,0.0,1.0,1.0,PercentSmooth
+16,3,Lisa Vanderpump,0.0,1.0,1.0,PercentSmooth
+16,3,Sean Lowe,0.0,1.0,1.0,PercentSmooth
+16,3,Victor Ortiz,0.0,1.0,1.0,PercentSmooth
+16,3,Wynonna Judd,0.0,0.11798828593753707,0.11798828593753707,PercentSmooth
+16,3,Zendaya,0.0,1.0,1.0,PercentSmooth
+16,4,Alexandra Raisman,0.0,1.0,1.0,PercentSmooth
+16,4,Andy Dick,0.0,1.0,1.0,PercentSmooth
+16,4,D. L. Hughley,0.0,1.0,1.0,PercentSmooth
+16,4,Ingo Rademacher,0.0,1.0,1.0,PercentSmooth
+16,4,Jacoby Jones,0.0,1.0,1.0,PercentSmooth
+16,4,Kellie Pickler,0.0,1.0,1.0,PercentSmooth
+16,4,Lisa Vanderpump,0.0,0.11964285714288597,0.11964285714288597,PercentSmooth
+16,4,Sean Lowe,0.0,1.000000000000032,1.000000000000032,PercentSmooth
+16,4,Victor Ortiz,-3.204742248925722e-14,1.0,1.000000000000032,PercentSmooth
+16,4,Zendaya,0.0,1.000000000000032,1.000000000000032,PercentSmooth
+16,5,Alexandra Raisman,0.0,1.0,1.0,PercentSmooth
+16,5,Andy Dick,-3.204728961993576e-14,1.0,1.000000000000032,PercentSmooth
+16,5,D. L. Hughley,0.0,0.13609782030837503,0.13609782030837503,PercentSmooth
+16,5,Ingo Rademacher,0.0,1.000000000000032,1.000000000000032,PercentSmooth
+16,5,Jacoby Jones,0.0,1.000000000000032,1.000000000000032,PercentSmooth
+16,5,Kellie Pickler,0.0,1.000000000000032,1.000000000000032,PercentSmooth
+16,5,Sean Lowe,0.0,1.000000000000032,1.000000000000032,PercentSmooth
+16,5,Victor Ortiz,0.0,1.000000000000032,1.000000000000032,PercentSmooth
+16,5,Zendaya,0.0,1.000000000000032,1.000000000000032,PercentSmooth
+16,6,Alexandra Raisman,0.0,1.0,1.0,PercentSmooth
+16,6,Andy Dick,0.0,1.0,1.0,PercentSmooth
+16,6,Ingo Rademacher,0.0,1.0,1.0,PercentSmooth
+16,6,Jacoby Jones,0.0,1.0,1.0,PercentSmooth
+16,6,Kellie Pickler,0.0,1.0,1.0,PercentSmooth
+16,6,Sean Lowe,0.0,1.0,1.0,PercentSmooth
+16,6,Victor Ortiz,0.0,0.14389920424405991,0.14389920424405991,PercentSmooth
+16,6,Zendaya,0.0,1.0,1.0,PercentSmooth
+16,7,Alexandra Raisman,0.0,1.0,1.0,PercentSmooth
+16,7,Andy Dick,0.0,0.19332298136648715,0.19332298136648715,PercentSmooth
+16,7,Ingo Rademacher,0.0,1.0,1.0,PercentSmooth
+16,7,Jacoby Jones,0.0,1.0,1.0,PercentSmooth
+16,7,Kellie Pickler,0.0,1.0,1.0,PercentSmooth
+16,7,Sean Lowe,0.0,1.0,1.0,PercentSmooth
+16,7,Zendaya,0.0,1.0,1.0,PercentSmooth
+16,8,Alexandra Raisman,0.0,1.0,1.0,PercentSmooth
+16,8,Ingo Rademacher,0.0,1.0,1.0,PercentSmooth
+16,8,Jacoby Jones,0.0,1.0,1.0,PercentSmooth
+16,8,Kellie Pickler,0.0,1.0,1.0,PercentSmooth
+16,8,Sean Lowe,0.0,0.19828510182210599,0.19828510182210599,PercentSmooth
+16,8,Zendaya,0.0,1.0,1.0,PercentSmooth
+16,9,Alexandra Raisman,0.0,1.0,1.0,PercentSmooth
+16,9,Ingo Rademacher,0.0,0.2191489361702384,0.2191489361702384,PercentSmooth
+16,9,Jacoby Jones,0.0,1.0,1.0,PercentSmooth
+16,9,Kellie Pickler,0.0,1.0,1.0,PercentSmooth
+16,9,Zendaya,0.0,1.0,1.0,PercentSmooth
+16,10,Alexandra Raisman,0.0,0.25242844991734176,0.25242844991734176,PercentSmooth
+16,10,Jacoby Jones,0.00815865771413501,1.0,0.991841342285865,PercentSmooth
+16,10,Kellie Pickler,0.0,0.991841342285865,0.991841342285865,PercentSmooth
+16,10,Zendaya,0.0,0.991841342285865,0.991841342285865,PercentSmooth
+17,1,Amber Riley,0.0,1.0,1.0,PercentSmooth
+17,1,Bill Engvall,0.0,1.0,1.0,PercentSmooth
+17,1,Bill Nye,0.0,1.0,1.0,PercentSmooth
+17,1,Brant Daugherty,0.0,1.0,1.0,PercentSmooth
+17,1,Christina Milian,0.0,1.0,1.0,PercentSmooth
+17,1,Corbin Bleu,0.0,1.0,1.0,PercentSmooth
+17,1,Elizabeth Berkley Lauren,0.0,1.0,1.0,PercentSmooth
+17,1,Jack Osbourne,0.0,1.0,1.0,PercentSmooth
+17,1,Keyshawn Johnson,0.0,1.0,1.0,PercentSmooth
+17,1,Leah Remini,0.0,1.0,1.0,PercentSmooth
+17,1,"Nicole ""Snooki"" Polizzi",0.0,1.0,1.0,PercentSmooth
+17,1,Valerie Harper,0.0,1.0,1.0,PercentSmooth
+17,2,Amber Riley,0.0,0.9962406095286637,0.9962406095286637,PercentSmooth
+17,2,Bill Engvall,0.0,0.9962406095286637,0.9962406095286637,PercentSmooth
+17,2,Bill Nye,0.003759390471336382,1.0,0.9962406095286637,PercentSmooth
+17,2,Brant Daugherty,0.0,0.9962406095286637,0.9962406095286637,PercentSmooth
+17,2,Christina Milian,0.0,0.9962406095286637,0.9962406095286637,PercentSmooth
+17,2,Corbin Bleu,0.0,0.9962406095286637,0.9962406095286637,PercentSmooth
+17,2,Elizabeth Berkley Lauren,0.0,0.9962406095286637,0.9962406095286637,PercentSmooth
+17,2,Jack Osbourne,0.0,0.9962406095286637,0.9962406095286637,PercentSmooth
+17,2,Keyshawn Johnson,0.0,0.09899750109049804,0.09899750109049804,PercentSmooth
+17,2,Leah Remini,0.0,0.9962406095286637,0.9962406095286637,PercentSmooth
+17,2,"Nicole ""Snooki"" Polizzi",0.0,0.9962406095286637,0.9962406095286637,PercentSmooth
+17,2,Valerie Harper,0.0,0.9962406095286637,0.9962406095286637,PercentSmooth
+17,3,Amber Riley,0.0,1.0,1.0,PercentSmooth
+17,3,Bill Engvall,0.0,1.0,1.0,PercentSmooth
+17,3,Bill Nye,0.0,0.11907317115521693,0.11907317115521693,PercentSmooth
+17,3,Brant Daugherty,0.0,1.000000096113876,1.000000096113876,PercentSmooth
+17,3,Christina Milian,0.0,1.000000096113876,1.000000096113876,PercentSmooth
+17,3,Corbin Bleu,0.0,1.000000096113876,1.000000096113876,PercentSmooth
+17,3,Elizabeth Berkley Lauren,0.0,1.000000096113876,1.000000096113876,PercentSmooth
+17,3,Jack Osbourne,0.0,1.000000096113876,1.000000096113876,PercentSmooth
+17,3,Leah Remini,0.0,1.000000096113876,1.000000096113876,PercentSmooth
+17,3,"Nicole ""Snooki"" Polizzi",0.0,1.000000096113876,1.000000096113876,PercentSmooth
+17,3,Valerie Harper,-9.6113875863699e-08,1.0,1.000000096113876,PercentSmooth
+17,4,Amber Riley,0.0,1.0,1.0,PercentSmooth
+17,4,Bill Engvall,0.0,1.0,1.0,PercentSmooth
+17,4,Brant Daugherty,0.0,1.0,1.0,PercentSmooth
+17,4,Christina Milian,0.0,1.0,1.0,PercentSmooth
+17,4,Corbin Bleu,0.0,1.0,1.0,PercentSmooth
+17,4,Elizabeth Berkley Lauren,0.0,1.0,1.0,PercentSmooth
+17,4,Jack Osbourne,0.0,1.0,1.0,PercentSmooth
+17,4,Leah Remini,0.0,1.0,1.0,PercentSmooth
+17,4,"Nicole ""Snooki"" Polizzi",0.0,1.0,1.0,PercentSmooth
+17,4,Valerie Harper,0.0,0.12405063291139233,0.12405063291139233,PercentSmooth
+17,5,Amber Riley,0.008510598377760109,0.9361704522866306,0.9276598539088705,PercentSmooth
+17,5,Bill Engvall,0.017021236675632517,0.944681090584503,0.9276598539088705,PercentSmooth
+17,5,Brant Daugherty,0.004255279228823918,0.9319151331376945,0.9276598539088705,PercentSmooth
+17,5,Christina Milian,0.0,0.10307332153655364,0.10307332153655364,PercentSmooth
+17,5,Corbin Bleu,0.0,0.9276598539088705,0.9276598539088705,PercentSmooth
+17,5,Elizabeth Berkley Lauren,0.008510598377760109,0.9361704522866306,0.9276598539088705,PercentSmooth
+17,5,Jack Osbourne,0.004255279228823918,0.9319151331376945,0.9276598539088705,PercentSmooth
+17,5,Leah Remini,0.025531874973504814,0.9531917288823754,0.9276598539088705,PercentSmooth
+17,5,"Nicole ""Snooki"" Polizzi",0.004255279228823918,0.9319151331376945,0.9276598539088705,PercentSmooth
+17,6,Amber Riley,0.0,1.0,1.0,PercentSmooth
+17,6,Bill Engvall,0.0,1.0,1.0,PercentSmooth
+17,6,Brant Daugherty,0.0,1.0,1.0,PercentSmooth
+17,6,Corbin Bleu,0.0,1.0,1.0,PercentSmooth
+17,6,Elizabeth Berkley Lauren,0.0,1.0,1.0,PercentSmooth
+17,6,Jack Osbourne,0.0,1.0,1.0,PercentSmooth
+17,6,Leah Remini,0.0,1.0,1.0,PercentSmooth
+17,6,"Nicole ""Snooki"" Polizzi",0.0,1.0,1.0,PercentSmooth
+17,7,Amber Riley,0.0,0.9887133182844243,0.9887133182844243,PercentSmooth
+17,7,Bill Engvall,0.009029345372460501,0.9977426636568848,0.9887133182844243,PercentSmooth
+17,7,Brant Daugherty,0.0,0.9887133182844243,0.9887133182844243,PercentSmooth
+17,7,Corbin Bleu,0.0,0.9887133182844243,0.9887133182844243,PercentSmooth
+17,7,Elizabeth Berkley Lauren,0.0,0.9887133182844243,0.9887133182844243,PercentSmooth
+17,7,Jack Osbourne,0.0,0.9887133182844243,0.9887133182844243,PercentSmooth
+17,7,Leah Remini,0.002257336343115201,0.9909706546275395,0.9887133182844243,PercentSmooth
+17,7,"Nicole ""Snooki"" Polizzi",0.0,0.12810383747178328,0.12810383747178328,PercentSmooth
+17,8,Amber Riley,0.0,0.9739583333333333,0.9739583333333333,PercentSmooth
+17,8,Bill Engvall,0.015625,0.9895833333333333,0.9739583333333333,PercentSmooth
+17,8,Brant Daugherty,0.0,0.14508928571428567,0.14508928571428567,PercentSmooth
+17,8,Corbin Bleu,0.0,0.9739583333333333,0.9739583333333333,PercentSmooth
+17,8,Elizabeth Berkley Lauren,0.010416666666666713,0.984375,0.9739583333333333,PercentSmooth
+17,8,Jack Osbourne,0.0,0.9739583333333333,0.9739583333333333,PercentSmooth
+17,8,Leah Remini,0.0,0.9739583333333333,0.9739583333333333,PercentSmooth
+17,9,Amber Riley,0.015313846407481098,0.944534651253747,0.9292208048462659,PercentSmooth
+17,9,Bill Engvall,0.043885274978909705,0.9731060798251756,0.9292208048462659,PercentSmooth
+17,9,Corbin Bleu,0.0,0.9292208048462659,0.9292208048462659,PercentSmooth
+17,9,Elizabeth Berkley Lauren,0.0,0.15602153011016784,0.15602153011016784,PercentSmooth
+17,9,Jack Osbourne,0.005790036883671608,0.9350108417299375,0.9292208048462659,PercentSmooth
+17,9,Leah Remini,0.005790036883671608,0.9350108417299375,0.9292208048462659,PercentSmooth
+17,10,Amber Riley,0.0,0.9857142857142858,0.9857142857142858,PercentSmooth
+17,10,Bill Engvall,0.01428571428571429,1.0,0.9857142857142858,PercentSmooth
+17,10,Corbin Bleu,0.0,0.9857142857142858,0.9857142857142858,PercentSmooth
+17,10,Jack Osbourne,0.0,0.9857142857142858,0.9857142857142858,PercentSmooth
+17,10,Leah Remini,0.0,0.21428571428571427,0.21428571428571427,PercentSmooth
+17,11,Amber Riley,0.0,1.0,1.0,PercentSmooth
+17,11,Bill Engvall,0.0,0.27729228275432016,0.27729228275432016,PercentSmooth
+17,11,Corbin Bleu,0.0,1.0,1.0,PercentSmooth
+17,11,Jack Osbourne,0.0,1.0,1.0,PercentSmooth
+18,1,Amy Purdy,0.0,1.0,1.0,PercentSmooth
+18,1,Billy Dee Williams,0.0,1.0,1.0,PercentSmooth
+18,1,Candace Cameron Bure,0.0,1.0,1.0,PercentSmooth
+18,1,Charlie White,0.0,1.0,1.0,PercentSmooth
+18,1,Cody Simpson,0.0,1.0,1.0,PercentSmooth
+18,1,Danica McKellar,0.0,1.0,1.0,PercentSmooth
+18,1,Diana Nyad,0.0,1.0,1.0,PercentSmooth
+18,1,Drew Carey,0.0,1.0,1.0,PercentSmooth
+18,1,James Maslow,0.0,1.0,1.0,PercentSmooth
+18,1,Meryl Davis,0.0,1.0,1.0,PercentSmooth
+18,1,NeNe Leakes,0.0,1.0,1.0,PercentSmooth
+18,1,Sean Avery,0.0,1.0,1.0,PercentSmooth
+18,2,Amy Purdy,0.0,1.0,1.0,PercentSmooth
+18,2,Billy Dee Williams,0.0,0.1299180327868853,0.1299180327868853,PercentSmooth
+18,2,Candace Cameron Bure,0.0,1.0,1.0,PercentSmooth
+18,2,Charlie White,0.0,1.0,1.0,PercentSmooth
+18,2,Cody Simpson,0.0,1.0,1.0,PercentSmooth
+18,2,Danica McKellar,0.0,1.0,1.0,PercentSmooth
+18,2,Diana Nyad,0.0,1.0,1.0,PercentSmooth
+18,2,Drew Carey,0.0,1.0,1.0,PercentSmooth
+18,2,James Maslow,0.0,1.0,1.0,PercentSmooth
+18,2,Meryl Davis,0.0,1.0,1.0,PercentSmooth
+18,2,NeNe Leakes,0.0,1.0,1.0,PercentSmooth
+18,2,Sean Avery,0.0,0.10778688524590165,0.10778688524590165,PercentSmooth
+18,3,Amy Purdy,0.0,1.0,1.0,PercentSmooth
+18,3,Candace Cameron Bure,0.0,1.0,1.0,PercentSmooth
+18,3,Charlie White,0.0,1.0,1.0,PercentSmooth
+18,3,Cody Simpson,0.0,1.0,1.0,PercentSmooth
+18,3,Danica McKellar,0.0,1.0,1.0,PercentSmooth
+18,3,Drew Carey,0.0,1.0,1.0,PercentSmooth
+18,3,James Maslow,0.0,1.0,1.0,PercentSmooth
+18,3,Meryl Davis,0.0,1.0,1.0,PercentSmooth
+18,3,NeNe Leakes,0.0,1.0,1.0,PercentSmooth
+18,4,Amy Purdy,0.0,1.0,1.0,PercentSmooth
+18,4,Candace Cameron Bure,0.0,1.0,1.0,PercentSmooth
+18,4,Charlie White,0.0,1.0,1.0,PercentSmooth
+18,4,Cody Simpson,0.0,1.0,1.0,PercentSmooth
+18,4,Danica McKellar,0.0,1.0,1.0,PercentSmooth
+18,4,Drew Carey,0.0,1.0,1.0,PercentSmooth
+18,4,James Maslow,0.0,1.0,1.0,PercentSmooth
+18,4,Meryl Davis,0.0,1.0,1.0,PercentSmooth
+18,4,NeNe Leakes,0.0,1.0,1.0,PercentSmooth
+18,5,Amy Purdy,0.0,0.9815774207585313,0.9815774207585313,PercentSmooth
+18,5,Candace Cameron Bure,0.0,0.9815774207585313,0.9815774207585313,PercentSmooth
+18,5,Charlie White,0.0,0.9815774207585313,0.9815774207585313,PercentSmooth
+18,5,Cody Simpson,0.0,0.11681968111593395,0.11681968111593395,PercentSmooth
+18,5,Danica McKellar,0.0,0.9815774207585313,0.9815774207585313,PercentSmooth
+18,5,Drew Carey,0.018422579241468718,1.0,0.9815774207585313,PercentSmooth
+18,5,James Maslow,0.0,0.9815774207585313,0.9815774207585313,PercentSmooth
+18,5,Meryl Davis,0.0,0.9815774207585313,0.9815774207585313,PercentSmooth
+18,5,NeNe Leakes,0.0,0.9815774207585313,0.9815774207585313,PercentSmooth
+18,6,Amy Purdy,0.0,1.0,1.0,PercentSmooth
+18,6,Candace Cameron Bure,0.0,1.0,1.0,PercentSmooth
+18,6,Charlie White,0.0,1.0,1.0,PercentSmooth
+18,6,Danica McKellar,0.0,1.0,1.0,PercentSmooth
+18,6,Drew Carey,0.0,0.1365249172487139,0.1365249172487139,PercentSmooth
+18,6,James Maslow,0.0,1.0,1.0,PercentSmooth
+18,6,Meryl Davis,0.0,1.0,1.0,PercentSmooth
+18,6,NeNe Leakes,0.0,1.0,1.0,PercentSmooth
+18,7,Amy Purdy,0.0,1.0,1.0,PercentSmooth
+18,7,Candace Cameron Bure,0.0,1.0,1.0,PercentSmooth
+18,7,Charlie White,0.0,1.0,1.0,PercentSmooth
+18,7,Danica McKellar,0.0,1.0,1.0,PercentSmooth
+18,7,James Maslow,0.0,1.0,1.0,PercentSmooth
+18,7,Meryl Davis,0.0,1.0,1.0,PercentSmooth
+18,7,NeNe Leakes,0.0,0.1552795031055901,0.1552795031055901,PercentSmooth
+18,8,Amy Purdy,0.0,0.9734514058845654,0.9734514058845654,PercentSmooth
+18,8,Candace Cameron Bure,0.008849531371811523,0.9823009372563769,0.9734514058845654,PercentSmooth
+18,8,Charlie White,0.0,0.9734514058845654,0.9734514058845654,PercentSmooth
+18,8,Danica McKellar,0.0,0.16519176220490628,0.16519176220490628,PercentSmooth
+18,8,James Maslow,0.008849531371811523,0.9823009372563769,0.9734514058845654,PercentSmooth
+18,8,Meryl Davis,0.008849531371811523,0.9823009372563769,0.9734514058845654,PercentSmooth
+18,9,Amy Purdy,0.0,0.9895287958115183,0.9895287958115183,PercentSmooth
+18,9,Candace Cameron Bure,0.010471204188481686,1.0,0.9895287958115183,PercentSmooth
+18,9,Charlie White,0.0,0.20104712041884817,0.20104712041884817,PercentSmooth
+18,9,James Maslow,0.0,0.9895287958115183,0.9895287958115183,PercentSmooth
+18,9,Meryl Davis,0.0,0.9895287958115183,0.9895287958115183,PercentSmooth
+18,10,Amy Purdy,0.0,0.9750412508752591,0.9750412508752591,PercentSmooth
+18,10,Candace Cameron Bure,0.02495874912474097,1.0,0.9750412508752591,PercentSmooth
+18,10,James Maslow,0.0,0.24799682005384405,0.24799682005384405,PercentSmooth
+18,10,Meryl Davis,0.0,0.9750412508752591,0.9750412508752591,PercentSmooth
+19,1,Alfonso Ribeiro,0.0,0.9946236559139785,0.9946236559139785,PercentSmooth
+19,1,Antonio Sabato Jr.,0.0,0.9946236559139785,0.9946236559139785,PercentSmooth
+19,1,Bethany Mota,0.0,0.9946236559139785,0.9946236559139785,PercentSmooth
+19,1,Betsey Johnson,0.005376344086021501,1.0,0.9946236559139785,PercentSmooth
+19,1,Janel Parrish,0.0,0.9946236559139785,0.9946236559139785,PercentSmooth
+19,1,Jonathan Bennett,0.0,0.9946236559139785,0.9946236559139785,PercentSmooth
+19,1,Lea Thompson,0.0,0.9946236559139785,0.9946236559139785,PercentSmooth
+19,1,Lolo Jones,0.0,0.09470636889991728,0.09470636889991728,PercentSmooth
+19,1,Michael Waltrip,0.0,0.9946236559139785,0.9946236559139785,PercentSmooth
+19,1,Randy Couture,0.0,0.9946236559139785,0.9946236559139785,PercentSmooth
+19,1,Sadie Robertson,0.0,0.9946236559139785,0.9946236559139785,PercentSmooth
+19,1,Tavis Smiley,0.0,0.9946236559139785,0.9946236559139785,PercentSmooth
+19,1,Tommy Chong,0.0,0.9946236559139785,0.9946236559139785,PercentSmooth
+19,2,Alfonso Ribeiro,0.0,0.9889502863088957,0.9889502863088957,PercentSmooth
+19,2,Antonio Sabato Jr.,0.0,0.9889502863088957,0.9889502863088957,PercentSmooth
+19,2,Bethany Mota,0.0,0.9889502863088957,0.9889502863088957,PercentSmooth
+19,2,Betsey Johnson,-5.032900878189635e-09,0.9889502812759948,0.9889502863088957,PercentSmooth
+19,2,Janel Parrish,0.0,0.9889502863088958,0.9889502863088958,PercentSmooth
+19,2,Jonathan Bennett,0.0,0.9889502863088958,0.9889502863088958,PercentSmooth
+19,2,Lea Thompson,0.0,0.9889502863088958,0.9889502863088958,PercentSmooth
+19,2,Michael Waltrip,0.011049718724005212,1.0,0.9889502812759948,PercentSmooth
+19,2,Randy Couture,0.0,0.9889502863088958,0.9889502863088958,PercentSmooth
+19,2,Sadie Robertson,0.0,0.9889502863088958,0.9889502863088958,PercentSmooth
+19,2,Tavis Smiley,0.0,0.08931860498181665,0.08931860498181665,PercentSmooth
+19,2,Tommy Chong,0.0,0.9889502863088958,0.9889502863088958,PercentSmooth
+19,3,Alfonso Ribeiro,0.0,1.0,1.0,PercentSmooth
+19,3,Antonio Sabato Jr.,0.0,1.0,1.0,PercentSmooth
+19,3,Bethany Mota,0.0,1.0,1.0,PercentSmooth
+19,3,Betsey Johnson,0.0,1.0,1.0,PercentSmooth
+19,3,Janel Parrish,0.0,1.0,1.0,PercentSmooth
+19,3,Jonathan Bennett,0.0,1.0,1.0,PercentSmooth
+19,3,Lea Thompson,0.0,1.0,1.0,PercentSmooth
+19,3,Michael Waltrip,0.0,1.0,1.0,PercentSmooth
+19,3,Randy Couture,0.0,0.10816379088333763,0.10816379088333763,PercentSmooth
+19,3,Sadie Robertson,0.0,1.0,1.0,PercentSmooth
+19,3,Tommy Chong,0.0,1.0,1.0,PercentSmooth
+19,4,Alfonso Ribeiro,0.0,0.9687501197900508,0.9687501197900508,PercentSmooth
+19,4,Antonio Sabato Jr.,0.0,0.9687501197900508,0.9687501197900508,PercentSmooth
+19,4,Bethany Mota,0.0,0.9687501197900508,0.9687501197900508,PercentSmooth
+19,4,Betsey Johnson,0.0,0.10937503593701521,0.10937503593701521,PercentSmooth
+19,4,Janel Parrish,0.0,0.9687501197900508,0.9687501197900508,PercentSmooth
+19,4,Jonathan Bennett,0.015624960069983065,0.9843750798600338,0.9687501197900508,PercentSmooth
+19,4,Lea Thompson,0.0,0.9687501197900508,0.9687501197900508,PercentSmooth
+19,4,Michael Waltrip,0.012499960069983062,0.9812500798600339,0.9687501197900508,PercentSmooth
+19,4,Sadie Robertson,0.0,0.9687501197900508,0.9687501197900508,PercentSmooth
+19,4,Tommy Chong,0.0031249600699830684,0.9718750798600339,0.9687501197900508,PercentSmooth
+19,5,Alfonso Ribeiro,0.0,1.0,1.0,PercentSmooth
+19,5,Antonio Sabato Jr.,0.0,1.0,1.0,PercentSmooth
+19,5,Bethany Mota,0.0,1.0,1.0,PercentSmooth
+19,5,Janel Parrish,0.0,1.0,1.0,PercentSmooth
+19,5,Jonathan Bennett,0.0,1.0,1.0,PercentSmooth
+19,5,Lea Thompson,0.0,1.0,1.0,PercentSmooth
+19,5,Michael Waltrip,0.0,1.0,1.0,PercentSmooth
+19,5,Sadie Robertson,0.0,1.0,1.0,PercentSmooth
+19,5,Tommy Chong,0.0,1.0,1.0,PercentSmooth
+19,6,Alfonso Ribeiro,0.0,0.9677555590789411,0.9677555590789411,PercentSmooth
+19,6,Antonio Sabato Jr.,0.013023459829203936,0.980779018908145,0.9677555590789411,PercentSmooth
+19,6,Bethany Mota,0.0,0.9677555590789411,0.9677555590789411,PercentSmooth
+19,6,Janel Parrish,0.0,0.9677555590789411,0.9677555590789411,PercentSmooth
+19,6,Jonathan Bennett,0.0,0.11356579831639965,0.11356579831639965,PercentSmooth
+19,6,Lea Thompson,0.0,0.9677555590789411,0.9677555590789411,PercentSmooth
+19,6,Michael Waltrip,0.006197521262651043,0.9739530803415921,0.9677555590789411,PercentSmooth
+19,6,Sadie Robertson,0.0,0.9677555590789411,0.9677555590789411,PercentSmooth
+19,6,Tommy Chong,0.013023459829203936,0.980779018908145,0.9677555590789411,PercentSmooth
+19,7,Alfonso Ribeiro,0.0,0.9941972920696325,0.9941972920696325,PercentSmooth
+19,7,Antonio Sabato Jr.,0.0,0.13588007736943905,0.13588007736943905,PercentSmooth
+19,7,Bethany Mota,0.0,0.9941972920696325,0.9941972920696325,PercentSmooth
+19,7,Janel Parrish,0.0,0.9941972920696325,0.9941972920696325,PercentSmooth
+19,7,Lea Thompson,0.0,0.9941972920696325,0.9941972920696325,PercentSmooth
+19,7,Michael Waltrip,0.0058027079303674955,1.0,0.9941972920696325,PercentSmooth
+19,7,Sadie Robertson,0.0,0.9941972920696325,0.9941972920696325,PercentSmooth
+19,7,Tommy Chong,0.0,0.9941972920696325,0.9941972920696325,PercentSmooth
+19,8,Alfonso Ribeiro,0.0,1.0,1.0,PercentSmooth
+19,8,Bethany Mota,0.0,1.0,1.0,PercentSmooth
+19,8,Janel Parrish,0.0,1.0,1.0,PercentSmooth
+19,8,Lea Thompson,0.0,1.0,1.0,PercentSmooth
+19,8,Michael Waltrip,0.0,0.1849078341013825,0.1849078341013825,PercentSmooth
+19,8,Sadie Robertson,0.0,1.0,1.0,PercentSmooth
+19,8,Tommy Chong,0.0,1.0,1.0,PercentSmooth
+19,9,Alfonso Ribeiro,0.0,0.9701295833250108,0.9701295833250108,PercentSmooth
+19,9,Bethany Mota,0.0,0.9701295833250108,0.9701295833250108,PercentSmooth
+19,9,Janel Parrish,0.0,0.9701295833250108,0.9701295833250108,PercentSmooth
+19,9,Lea Thompson,0.0,0.17020144404810084,0.17020144404810084,PercentSmooth
+19,9,Sadie Robertson,0.0,0.9701295833250108,0.9701295833250108,PercentSmooth
+19,9,Tommy Chong,0.029870416674989273,1.0,0.9701295833250108,PercentSmooth
+19,10,Alfonso Ribeiro,0.0,1.0,1.0,PercentSmooth
+19,10,Bethany Mota,0.0,1.0,1.0,PercentSmooth
+19,10,Janel Parrish,0.0,1.0,1.0,PercentSmooth
+19,10,Sadie Robertson,0.0,1.0,1.0,PercentSmooth
+19,10,Tommy Chong,0.0,0.2301369863013698,0.2301369863013698,PercentSmooth
+19,11,Alfonso Ribeiro,0.0,1.0,1.0,PercentSmooth
+19,11,Bethany Mota,0.0,0.2569291426084675,0.2569291426084675,PercentSmooth
+19,11,Janel Parrish,0.0,1.0,1.0,PercentSmooth
+19,11,Sadie Robertson,0.0,1.0,1.0,PercentSmooth
+20,1,Charlotte McKinney,0.0,1.0,1.0,PercentSmooth
+20,1,Chris Soules,0.0,1.0,1.0,PercentSmooth
+20,1,Michael Sam,0.0,1.0,1.0,PercentSmooth
+20,1,Nastia Liukin,0.0,1.0,1.0,PercentSmooth
+20,1,Noah Galloway,0.0,1.0,1.0,PercentSmooth
+20,1,Patti LaBelle,0.0,1.0,1.0,PercentSmooth
+20,1,Redfoo,0.0,1.0,1.0,PercentSmooth
+20,1,Riker Lynch,0.0,1.0,1.0,PercentSmooth
+20,1,Robert Herjavec,0.0,1.0,1.0,PercentSmooth
+20,1,Rumer Willis,0.0,1.0,1.0,PercentSmooth
+20,1,Suzanne Somers,0.0,1.0,1.0,PercentSmooth
+20,1,Willow Shields,0.0,1.0,1.0,PercentSmooth
+20,2,Charlotte McKinney,0.013777029116446578,0.928865202822934,0.9150881737064874,PercentSmooth
+20,2,Chris Soules,0.028186251018463872,0.9432744247249513,0.9150881737064874,PercentSmooth
+20,2,Michael Sam,0.008013340355639671,0.9231015140621271,0.9150881737064874,PercentSmooth
+20,2,Nastia Liukin,0.0,0.9150881737064874,0.9150881737064874,PercentSmooth
+20,2,Noah Galloway,0.01089518473604318,0.9259833584425307,0.9150881737064874,PercentSmooth
+20,2,Patti LaBelle,0.008013340355639671,0.9231015140621271,0.9150881737064874,PercentSmooth
+20,2,Redfoo,0.0,0.07790900092759923,0.07790900092759923,PercentSmooth
+20,2,Riker Lynch,0.0,0.9150881737064874,0.9150881737064874,PercentSmooth
+20,2,Robert Herjavec,0.008013340355639671,0.9231015140621271,0.9150881737064874,PercentSmooth
+20,2,Rumer Willis,0.0,0.9150881737064874,0.9150881737064874,PercentSmooth
+20,2,Suzanne Somers,0.008013340355639671,0.9231015140621271,0.9150881737064874,PercentSmooth
+20,2,Willow Shields,0.0,0.9150881737064874,0.9150881737064874,PercentSmooth
+20,3,Charlotte McKinney,0.0,0.11153065282823665,0.11153065282823665,PercentSmooth
+20,3,Chris Soules,0.0,1.0,1.0,PercentSmooth
+20,3,Michael Sam,0.0,1.0,1.0,PercentSmooth
+20,3,Nastia Liukin,0.0,1.0,1.0,PercentSmooth
+20,3,Noah Galloway,0.0,1.0,1.0,PercentSmooth
+20,3,Patti LaBelle,-1.2040772800891928e-08,1.0,1.0000000120407728,PercentSmooth
+20,3,Riker Lynch,0.0,1.0,1.0,PercentSmooth
+20,3,Robert Herjavec,0.0,1.0,1.0,PercentSmooth
+20,3,Rumer Willis,0.0,1.0,1.0,PercentSmooth
+20,3,Suzanne Somers,0.0,1.0,1.0,PercentSmooth
+20,3,Willow Shields,0.0,1.0,1.0,PercentSmooth
+20,4,Chris Soules,0.009230754899607008,0.9938461825084783,0.9846154276088713,PercentSmooth
+20,4,Michael Sam,0.0,0.10769232059035375,0.10769232059035375,PercentSmooth
+20,4,Nastia Liukin,0.0,0.9846154276088713,0.9846154276088713,PercentSmooth
+20,4,Noah Galloway,0.0,0.9846154276088713,0.9846154276088713,PercentSmooth
+20,4,Patti LaBelle,-1.4331162284164644e-08,0.9846154132777091,0.9846154276088713,PercentSmooth
+20,4,Riker Lynch,0.0,0.9846154276088713,0.9846154276088713,PercentSmooth
+20,4,Robert Herjavec,0.0,0.9846154276088713,0.9846154276088713,PercentSmooth
+20,4,Rumer Willis,0.0,0.9846154276088713,0.9846154276088713,PercentSmooth
+20,4,Suzanne Somers,0.00615383182268392,0.9907692594315552,0.9846154276088713,PercentSmooth
+20,4,Willow Shields,0.0,0.9846154276088713,0.9846154276088713,PercentSmooth
+20,5,Chris Soules,0.003533567734064341,0.9823321578180905,0.9787985900840261,PercentSmooth
+20,5,Nastia Liukin,0.0,0.9787985900840261,0.9787985900840261,PercentSmooth
+20,5,Noah Galloway,0.0,0.9787985900840261,0.9787985900840261,PercentSmooth
+20,5,Patti LaBelle,0.003533567734064341,0.9823321578180905,0.9787985900840261,PercentSmooth
+20,5,Riker Lynch,0.0,0.9787985900840261,0.9787985900840261,PercentSmooth
+20,5,Robert Herjavec,0.014134274447845239,0.9929328645318714,0.9787985900840261,PercentSmooth
+20,5,Rumer Willis,0.0,0.9787985900840261,0.9787985900840261,PercentSmooth
+20,5,Suzanne Somers,0.0,0.12328229393407082,0.12328229393407082,PercentSmooth
+20,5,Willow Shields,0.0,0.9787985900840261,0.9787985900840261,PercentSmooth
+20,6,Chris Soules,0.0,0.998233217038918,0.998233217038918,PercentSmooth
+20,6,Nastia Liukin,0.0,0.998233217038918,0.998233217038918,PercentSmooth
+20,6,Noah Galloway,0.0,0.998233217038918,0.998233217038918,PercentSmooth
+20,6,Patti LaBelle,0.0,0.12985865854862919,0.12985865854862919,PercentSmooth
+20,6,Riker Lynch,0.0,0.998233217038918,0.998233217038918,PercentSmooth
+20,6,Robert Herjavec,0.0017667829610820023,1.0,0.998233217038918,PercentSmooth
+20,6,Rumer Willis,0.0,0.998233217038918,0.998233217038918,PercentSmooth
+20,6,Willow Shields,0.0,0.998233217038918,0.998233217038918,PercentSmooth
+20,7,Chris Soules,0.030333315969564324,0.9534698857280417,0.9231365697584774,PercentSmooth
+20,7,Nastia Liukin,0.0,0.9231365697584774,0.9231365697584774,PercentSmooth
+20,7,Noah Galloway,0.002774260851454109,0.9259108306099315,0.9231365697584774,PercentSmooth
+20,7,Riker Lynch,0.006711268725469906,0.9298478384839473,0.9231365697584774,PercentSmooth
+20,7,Robert Herjavec,0.030333315969564324,0.9534698857280417,0.9231365697584774,PercentSmooth
+20,7,Rumer Willis,0.006711268725469906,0.9298478384839473,0.9231365697584774,PercentSmooth
+20,7,Willow Shields,0.0,0.13316761893272436,0.13316761893272436,PercentSmooth
+20,8,Chris Soules,0.0,0.21938534278959818,0.21938534278959818,PercentSmooth
+20,8,Nastia Liukin,0.0,0.9976359338061466,0.9976359338061466,PercentSmooth
+20,8,Noah Galloway,0.0023640661938534036,1.0,0.9976359338061466,PercentSmooth
+20,8,Riker Lynch,0.0,0.9976359338061466,0.9976359338061466,PercentSmooth
+20,8,Robert Herjavec,0.0,0.2231678486997636,0.2231678486997636,PercentSmooth
+20,8,Rumer Willis,0.0,0.9976359338061466,0.9976359338061466,PercentSmooth
+20,9,Nastia Liukin,0.0,0.24522292993630573,0.24522292993630573,PercentSmooth
+20,9,Noah Galloway,0.01273885350318471,0.9936305732484076,0.9808917197452229,PercentSmooth
+20,9,Riker Lynch,0.0,0.9808917197452229,0.9808917197452229,PercentSmooth
+20,9,Rumer Willis,0.0063694267515923,0.9872611464968153,0.9808917197452229,PercentSmooth
+20,10,Noah Galloway,0.0,1.0,1.0,PercentSmooth
+20,10,Riker Lynch,0.0,1.0,1.0,PercentSmooth
+20,10,Rumer Willis,0.0,1.0,1.0,PercentSmooth
+21,1,Alek Skarlatos,0.0,1.0,1.0,PercentSmooth
+21,1,Alexa PenaVega,0.0,1.0,1.0,PercentSmooth
+21,1,Andy Grammer,0.0,1.0,1.0,PercentSmooth
+21,1,Bindi Irwin,0.0,1.0,1.0,PercentSmooth
+21,1,Carlos PenaVega,0.0,1.0,1.0,PercentSmooth
+21,1,Chaka Khan,0.0,1.0,1.0,PercentSmooth
+21,1,Gary Busey,0.0,1.0,1.0,PercentSmooth
+21,1,Hayes Grier,0.0,1.0,1.0,PercentSmooth
+21,1,Kim Zolciak-Biermann,0.0,1.0,1.0,PercentSmooth
+21,1,Nick Carter,0.0,1.0,1.0,PercentSmooth
+21,1,Paula Deen,0.0,1.0,1.0,PercentSmooth
+21,1,Tamar Braxton,0.0,1.0,1.0,PercentSmooth
+21,1,Victor Espinoza,0.0,1.0,1.0,PercentSmooth
+21,2,Alek Skarlatos,0.0,0.992606369584032,0.992606369584032,PercentSmooth
+21,2,Alexa PenaVega,0.0,0.992606369584032,0.992606369584032,PercentSmooth
+21,2,Andy Grammer,0.0,0.992606369584032,0.992606369584032,PercentSmooth
+21,2,Bindi Irwin,0.0,0.992606369584032,0.992606369584032,PercentSmooth
+21,2,Carlos PenaVega,0.0,0.992606369584032,0.992606369584032,PercentSmooth
+21,2,Chaka Khan,0.0,0.11393050906563817,0.11393050906563817,PercentSmooth
+21,2,Gary Busey,0.007393630415968078,1.0,0.9926063695840319,PercentSmooth
+21,2,Hayes Grier,0.0,0.992606369584032,0.992606369584032,PercentSmooth
+21,2,Kim Zolciak-Biermann,0.0,0.10216778011252114,0.10216778011252114,PercentSmooth
+21,2,Nick Carter,0.0,0.992606369584032,0.992606369584032,PercentSmooth
+21,2,Paula Deen,0.0,0.992606369584032,0.992606369584032,PercentSmooth
+21,2,Tamar Braxton,0.0,0.992606369584032,0.992606369584032,PercentSmooth
+21,2,Victor Espinoza,0.0,0.10216778011252114,0.10216778011252114,PercentSmooth
+21,3,Alek Skarlatos,0.0,1.0,1.0,PercentSmooth
+21,3,Alexa PenaVega,0.0,1.0,1.0,PercentSmooth
+21,3,Andy Grammer,0.0,1.0,1.0,PercentSmooth
+21,3,Bindi Irwin,0.0,1.0,1.0,PercentSmooth
+21,3,Carlos PenaVega,0.0,1.0,1.0,PercentSmooth
+21,3,Gary Busey,0.0,1.0,1.0,PercentSmooth
+21,3,Hayes Grier,0.0,1.0,1.0,PercentSmooth
+21,3,Nick Carter,0.0,1.0,1.0,PercentSmooth
+21,3,Paula Deen,0.0,1.0,1.0,PercentSmooth
+21,3,Tamar Braxton,0.0,1.0,1.0,PercentSmooth
+21,4,Alek Skarlatos,0.0,1.0,1.0,PercentSmooth
+21,4,Alexa PenaVega,0.0,1.0,1.0,PercentSmooth
+21,4,Andy Grammer,0.0,1.0,1.0,PercentSmooth
+21,4,Bindi Irwin,0.0,1.0,1.0,PercentSmooth
+21,4,Carlos PenaVega,0.0,1.0,1.0,PercentSmooth
+21,4,Gary Busey,0.0,0.13220338983050844,0.13220338983050844,PercentSmooth
+21,4,Hayes Grier,0.0,1.0,1.0,PercentSmooth
+21,4,Nick Carter,0.0,1.0,1.0,PercentSmooth
+21,4,Paula Deen,0.0,1.0,1.0,PercentSmooth
+21,4,Tamar Braxton,0.0,1.0,1.0,PercentSmooth
+21,5,Alek Skarlatos,0.0,1.0,1.0,PercentSmooth
+21,5,Alexa PenaVega,0.0,1.0,1.0,PercentSmooth
+21,5,Andy Grammer,0.0,1.0,1.0,PercentSmooth
+21,5,Bindi Irwin,0.0,1.0,1.0,PercentSmooth
+21,5,Carlos PenaVega,0.0,1.0,1.0,PercentSmooth
+21,5,Hayes Grier,0.0,1.0,1.0,PercentSmooth
+21,5,Nick Carter,0.0,1.0,1.0,PercentSmooth
+21,5,Paula Deen,0.0,1.0,1.0,PercentSmooth
+21,5,Tamar Braxton,0.0,1.0,1.0,PercentSmooth
+21,6,Alek Skarlatos,0.0,1.0,1.0,PercentSmooth
+21,6,Alexa PenaVega,0.0,1.0,1.0,PercentSmooth
+21,6,Andy Grammer,0.0,1.0,1.0,PercentSmooth
+21,6,Bindi Irwin,0.0,1.0,1.0,PercentSmooth
+21,6,Carlos PenaVega,0.0,1.0,1.0,PercentSmooth
+21,6,Hayes Grier,0.0,1.0,1.0,PercentSmooth
+21,6,Nick Carter,0.0,1.0,1.0,PercentSmooth
+21,6,Paula Deen,0.0,0.1455449059282925,0.1455449059282925,PercentSmooth
+21,6,Tamar Braxton,0.0,1.0,1.0,PercentSmooth
+21,7,Alek Skarlatos,0.006787329279801081,0.9886877859162528,0.9819004566364518,PercentSmooth
+21,7,Alexa PenaVega,0.002262442401972987,0.9841628990384248,0.9819004566364518,PercentSmooth
+21,7,Andy Grammer,0.0,0.9819004566364518,0.9819004566364518,PercentSmooth
+21,7,Bindi Irwin,0.0,0.9819004566364518,0.9819004566364518,PercentSmooth
+21,7,Carlos PenaVega,0.0,0.9819004566364518,0.9819004566364518,PercentSmooth
+21,7,Hayes Grier,0.0,0.12330316832813784,0.12330316832813784,PercentSmooth
+21,7,Nick Carter,0.0045248858408870754,0.9864253424773388,0.9819004566364518,PercentSmooth
+21,7,Tamar Braxton,0.0045248858408870754,0.9864253424773388,0.9819004566364518,PercentSmooth
+21,8,Alek Skarlatos,0.0,1.0,1.0,PercentSmooth
+21,8,Alexa PenaVega,0.0,1.0,1.0,PercentSmooth
+21,8,Andy Grammer,0.0,0.1620035938255479,0.1620035938255479,PercentSmooth
+21,8,Bindi Irwin,0.0,1.0,1.0,PercentSmooth
+21,8,Carlos PenaVega,0.0,1.0,1.0,PercentSmooth
+21,8,Nick Carter,0.0,1.0,1.0,PercentSmooth
+21,8,Tamar Braxton,0.0,1.0,1.0,PercentSmooth
+21,9,Alek Skarlatos,0.02735562310030401,0.9665653495440729,0.9392097264437689,PercentSmooth
+21,9,Alexa PenaVega,0.0,0.1878419452887538,0.1878419452887538,PercentSmooth
+21,9,Bindi Irwin,0.0,0.9392097264437689,0.9392097264437689,PercentSmooth
+21,9,Carlos PenaVega,0.018237082066869303,0.9574468085106381,0.9392097264437689,PercentSmooth
+21,9,Nick Carter,0.015197568389057808,0.9544072948328266,0.9392097264437688,PercentSmooth
+21,9,Tamar Braxton,0.0,0.21458966565349546,0.21458966565349546,PercentSmooth
+21,10,Alek Skarlatos,0.0,1.0,1.0,PercentSmooth
+21,10,Bindi Irwin,0.0,1.0,1.0,PercentSmooth
+21,10,Carlos PenaVega,0.0,1.0,1.0,PercentSmooth
+21,10,Nick Carter,0.0,1.0,1.0,PercentSmooth
+21,11,Alek Skarlatos,0.01575775054140259,1.0,0.9842422494585974,PercentSmooth
+21,11,Bindi Irwin,0.0,0.9842422494585974,0.9842422494585974,PercentSmooth
+21,11,Carlos PenaVega,0.0,0.24665669427615755,0.24665669427615755,PercentSmooth
+21,11,Nick Carter,0.0,0.9842422494585974,0.9842422494585974,PercentSmooth
+22,1,Antonio Brown,0.0,1.0,1.0,PercentSmooth
+22,1,Doug Flutie,0.0,1.0,1.0,PercentSmooth
+22,1,Geraldo Rivera,0.0,1.0,1.0,PercentSmooth
+22,1,Ginger Zee,0.0,1.0,1.0,PercentSmooth
+22,1,Jodie Sweetin,0.0,1.0,1.0,PercentSmooth
+22,1,Kim Fields,0.0,1.0,1.0,PercentSmooth
+22,1,Marla Maples,0.0,1.0,1.0,PercentSmooth
+22,1,Mischa Barton,0.0,1.0,1.0,PercentSmooth
+22,1,Nyle DiMarco,0.0,1.0,1.0,PercentSmooth
+22,1,Paige VanZant,0.0,1.0,1.0,PercentSmooth
+22,1,Von Miller,0.0,1.0,1.0,PercentSmooth
+22,1,Wanya Morris,0.0,1.0,1.0,PercentSmooth
+22,2,Antonio Brown,0.0,1.0,1.0,PercentSmooth
+22,2,Doug Flutie,0.0,1.0,1.0,PercentSmooth
+22,2,Geraldo Rivera,0.0,0.11158192090395487,0.11158192090395487,PercentSmooth
+22,2,Ginger Zee,0.0,1.0,1.0,PercentSmooth
+22,2,Jodie Sweetin,0.0,1.0,1.0,PercentSmooth
+22,2,Kim Fields,0.0,1.0,1.0,PercentSmooth
+22,2,Marla Maples,0.0,1.0,1.0,PercentSmooth
+22,2,Mischa Barton,0.0,1.0,1.0,PercentSmooth
+22,2,Nyle DiMarco,0.0,1.0,1.0,PercentSmooth
+22,2,Paige VanZant,0.0,1.0,1.0,PercentSmooth
+22,2,Von Miller,0.0,1.0,1.0,PercentSmooth
+22,2,Wanya Morris,0.0,1.0,1.0,PercentSmooth
+22,3,Antonio Brown,0.0,1.0,1.0,PercentSmooth
+22,3,Doug Flutie,0.0,1.0,1.0,PercentSmooth
+22,3,Ginger Zee,0.0,1.0,1.0,PercentSmooth
+22,3,Jodie Sweetin,0.0,1.0,1.0,PercentSmooth
+22,3,Kim Fields,0.0,1.0,1.0,PercentSmooth
+22,3,Marla Maples,0.0,1.0,1.0,PercentSmooth
+22,3,Mischa Barton,0.0,0.10586881472957416,0.10586881472957416,PercentSmooth
+22,3,Nyle DiMarco,0.0,1.0,1.0,PercentSmooth
+22,3,Paige VanZant,0.0,1.0,1.0,PercentSmooth
+22,3,Von Miller,0.0,1.0,1.0,PercentSmooth
+22,3,Wanya Morris,0.0,1.0,1.0,PercentSmooth
+22,4,Antonio Brown,0.0,0.9843260188087772,0.9843260188087772,PercentSmooth
+22,4,Doug Flutie,0.012539184952978094,0.9968652037617554,0.9843260188087772,PercentSmooth
+22,4,Ginger Zee,0.0,0.9843260188087772,0.9843260188087772,PercentSmooth
+22,4,Jodie Sweetin,0.0031347962382446,0.9874608150470219,0.9843260188087772,PercentSmooth
+22,4,Kim Fields,0.0,0.9843260188087772,0.9843260188087772,PercentSmooth
+22,4,Marla Maples,0.0,0.11222570532915352,0.11222570532915352,PercentSmooth
+22,4,Nyle DiMarco,0.0,0.9843260188087772,0.9843260188087772,PercentSmooth
+22,4,Paige VanZant,0.0,0.9843260188087772,0.9843260188087772,PercentSmooth
+22,4,Von Miller,0.0,0.9843260188087772,0.9843260188087772,PercentSmooth
+22,4,Wanya Morris,0.0,0.9843260188087772,0.9843260188087772,PercentSmooth
+22,5,Antonio Brown,0.0,1.0,1.0,PercentSmooth
+22,5,Doug Flutie,0.0,1.0,1.0,PercentSmooth
+22,5,Ginger Zee,0.0,1.0,1.0,PercentSmooth
+22,5,Jodie Sweetin,0.0,1.0,1.0,PercentSmooth
+22,5,Kim Fields,0.0,1.0,1.0,PercentSmooth
+22,5,Nyle DiMarco,0.0,1.0,1.0,PercentSmooth
+22,5,Paige VanZant,0.0,1.0,1.0,PercentSmooth
+22,5,Von Miller,0.0,1.0,1.0,PercentSmooth
+22,5,Wanya Morris,0.0,1.0,1.0,PercentSmooth
+22,6,Antonio Brown,0.0,1.0,1.0,PercentSmooth
+22,6,Doug Flutie,0.0,0.1297112090063632,0.1297112090063632,PercentSmooth
+22,6,Ginger Zee,0.0,1.0,1.0,PercentSmooth
+22,6,Jodie Sweetin,0.0,1.0,1.0,PercentSmooth
+22,6,Kim Fields,0.0,1.0,1.0,PercentSmooth
+22,6,Nyle DiMarco,0.0,1.0,1.0,PercentSmooth
+22,6,Paige VanZant,0.0,1.0,1.0,PercentSmooth
+22,6,Von Miller,0.0,1.0,1.0,PercentSmooth
+22,6,Wanya Morris,0.0,1.0,1.0,PercentSmooth
+22,7,Antonio Brown,0.0,0.9976635514018692,0.9976635514018692,PercentSmooth
+22,7,Ginger Zee,0.0,0.9976635514018692,0.9976635514018692,PercentSmooth
+22,7,Jodie Sweetin,0.0023364485981307997,1.0,0.9976635514018692,PercentSmooth
+22,7,Kim Fields,0.0,0.14686248331108145,0.14686248331108145,PercentSmooth
+22,7,Nyle DiMarco,0.0,0.9976635514018692,0.9976635514018692,PercentSmooth
+22,7,Paige VanZant,0.0,0.9976635514018692,0.9976635514018692,PercentSmooth
+22,7,Von Miller,0.0,0.14686248331108145,0.14686248331108145,PercentSmooth
+22,7,Wanya Morris,0.0,0.9976635514018692,0.9976635514018692,PercentSmooth
+22,8,Antonio Brown,0.01766820006999865,0.9529125595533177,0.935244359483319,PercentSmooth
+22,8,Ginger Zee,0.0,0.935244359483319,0.935244359483319,PercentSmooth
+22,8,Jodie Sweetin,0.0,0.15588793978387686,0.15588793978387686,PercentSmooth
+22,8,Nyle DiMarco,0.005833880543371454,0.9410782400266904,0.935244359483319,PercentSmooth
+22,8,Paige VanZant,0.011751040306685065,0.946995399790004,0.935244359483319,PercentSmooth
+22,8,Wanya Morris,0.029502519596625875,0.9647468790799448,0.935244359483319,PercentSmooth
+22,9,Antonio Brown,0.0,0.25609756097560976,0.25609756097560976,PercentSmooth
+22,9,Ginger Zee,0.013937282229965098,0.986062717770035,0.9721254355400699,PercentSmooth
+22,9,Nyle DiMarco,0.01045296167247381,0.9825783972125437,0.9721254355400699,PercentSmooth
+22,9,Paige VanZant,0.0034843205574912883,0.9756097560975612,0.9721254355400699,PercentSmooth
+22,9,Wanya Morris,0.0,0.24303135888501748,0.24303135888501748,PercentSmooth
+22,10,Ginger Zee,0.0,1.0,1.0,PercentSmooth
+22,10,Nyle DiMarco,0.0,1.0,1.0,PercentSmooth
+22,10,Paige VanZant,0.0,1.0,1.0,PercentSmooth
+23,1,Amber Rose,0.0,1.0,1.0,PercentSmooth
+23,1,Babyface,0.0,1.0,1.0,PercentSmooth
+23,1,Calvin Johnson Jr.,0.0,1.0,1.0,PercentSmooth
+23,1,Jake T. Austin,0.0,1.0,1.0,PercentSmooth
+23,1,James Hinchcliffe,0.0,1.0,1.0,PercentSmooth
+23,1,Jana Kramer,0.0,1.0,1.0,PercentSmooth
+23,1,Laurie Hernandez,0.0,1.0,1.0,PercentSmooth
+23,1,Marilu Henner,0.0,1.0,1.0,PercentSmooth
+23,1,Maureen McCormick,0.0,1.0,1.0,PercentSmooth
+23,1,Rick Perry,0.0,1.0,1.0,PercentSmooth
+23,1,Ryan Lochte,0.0,1.0,1.0,PercentSmooth
+23,1,Terra Jole,0.0,1.0,1.0,PercentSmooth
+23,1,Vanilla Ice,0.0,1.0,1.0,PercentSmooth
+23,2,Amber Rose,0.0,0.9944241482810521,0.9944241482810521,PercentSmooth
+23,2,Babyface,0.0,0.9944241482810521,0.9944241482810521,PercentSmooth
+23,2,Calvin Johnson Jr.,0.0,0.9944241482810521,0.9944241482810521,PercentSmooth
+23,2,Jake T. Austin,0.0,0.08576215086083123,0.08576215086083123,PercentSmooth
+23,2,James Hinchcliffe,0.0,0.9944241482810521,0.9944241482810521,PercentSmooth
+23,2,Jana Kramer,0.0,0.9944241482810521,0.9944241482810521,PercentSmooth
+23,2,Laurie Hernandez,0.0,0.9944241482810521,0.9944241482810521,PercentSmooth
+23,2,Marilu Henner,0.0,0.9944241482810521,0.9944241482810521,PercentSmooth
+23,2,Maureen McCormick,0.0,0.9944241482810521,0.9944241482810521,PercentSmooth
+23,2,Rick Perry,0.005575851718947893,1.0,0.9944241482810521,PercentSmooth
+23,2,Ryan Lochte,0.0,0.9944241482810521,0.9944241482810521,PercentSmooth
+23,2,Terra Jole,0.0,0.9944241482810521,0.9944241482810521,PercentSmooth
+23,2,Vanilla Ice,0.0,0.9944241482810521,0.9944241482810521,PercentSmooth
+23,3,Amber Rose,0.0,1.0,1.0,PercentSmooth
+23,3,Babyface,0.0,1.0,1.0,PercentSmooth
+23,3,Calvin Johnson Jr.,0.0,1.0,1.0,PercentSmooth
+23,3,James Hinchcliffe,0.0,1.0,1.0,PercentSmooth
+23,3,Jana Kramer,0.0,1.0,1.0,PercentSmooth
+23,3,Laurie Hernandez,0.0,1.0,1.0,PercentSmooth
+23,3,Marilu Henner,0.0,1.0,1.0,PercentSmooth
+23,3,Maureen McCormick,0.0,1.0,1.0,PercentSmooth
+23,3,Rick Perry,0.0,0.09589743589743865,0.09589743589743865,PercentSmooth
+23,3,Ryan Lochte,0.0,1.0,1.0,PercentSmooth
+23,3,Terra Jole,0.0,1.0,1.0,PercentSmooth
+23,3,Vanilla Ice,0.0,1.0,1.0,PercentSmooth
+23,4,Amber Rose,0.0,0.9885057471264433,0.9885057471264433,PercentSmooth
+23,4,Babyface,0.0,0.12222222222222515,0.12222222222222515,PercentSmooth
+23,4,Calvin Johnson Jr.,0.0,0.9885057471264433,0.9885057471264433,PercentSmooth
+23,4,James Hinchcliffe,0.0,0.9885057471264433,0.9885057471264433,PercentSmooth
+23,4,Jana Kramer,0.0,0.9885057471264433,0.9885057471264433,PercentSmooth
+23,4,Laurie Hernandez,0.0,0.9885057471264433,0.9885057471264433,PercentSmooth
+23,4,Marilu Henner,0.007662835249038849,0.9961685823754822,0.9885057471264433,PercentSmooth
+23,4,Maureen McCormick,0.0,0.9885057471264433,0.9885057471264433,PercentSmooth
+23,4,Ryan Lochte,0.0038314176245177445,0.9923371647509611,0.9885057471264433,PercentSmooth
+23,4,Terra Jole,0.0,0.9885057471264433,0.9885057471264433,PercentSmooth
+23,4,Vanilla Ice,0.0,0.1049808429118797,0.1049808429118797,PercentSmooth
+23,5,Amber Rose,0.0,1.0,1.0,PercentSmooth
+23,5,Calvin Johnson Jr.,0.0,1.0,1.0,PercentSmooth
+23,5,James Hinchcliffe,0.0,1.0,1.0,PercentSmooth
+23,5,Jana Kramer,0.0,1.0,1.0,PercentSmooth
+23,5,Laurie Hernandez,0.0,1.0,1.0,PercentSmooth
+23,5,Marilu Henner,0.0,1.0,1.0,PercentSmooth
+23,5,Maureen McCormick,0.0,1.0,1.0,PercentSmooth
+23,5,Ryan Lochte,0.0,1.0,1.0,PercentSmooth
+23,5,Terra Jole,0.0,1.0,1.0,PercentSmooth
+23,6,Amber Rose,0.0,0.13041894353370054,0.13041894353370054,PercentSmooth
+23,6,Calvin Johnson Jr.,0.0,1.0,1.0,PercentSmooth
+23,6,James Hinchcliffe,0.0,1.0,1.0,PercentSmooth
+23,6,Jana Kramer,0.0,1.0,1.0,PercentSmooth
+23,6,Laurie Hernandez,0.0,1.0,1.0,PercentSmooth
+23,6,Marilu Henner,0.0,1.0,1.0,PercentSmooth
+23,6,Maureen McCormick,0.0,1.0,1.0,PercentSmooth
+23,6,Ryan Lochte,0.0,1.0,1.0,PercentSmooth
+23,6,Terra Jole,0.0,1.0,1.0,PercentSmooth
+23,7,Calvin Johnson Jr.,0.0,0.9967195129381657,0.9967195129381657,PercentSmooth
+23,7,James Hinchcliffe,0.0,0.9967195129381657,0.9967195129381657,PercentSmooth
+23,7,Jana Kramer,0.0,0.9967195129381657,0.9967195129381657,PercentSmooth
+23,7,Laurie Hernandez,0.0,0.9967195129381657,0.9967195129381657,PercentSmooth
+23,7,Marilu Henner,0.003280487061834239,1.0,0.9967195129381657,PercentSmooth
+23,7,Maureen McCormick,0.0,0.13052340322198389,0.13052340322198389,PercentSmooth
+23,7,Ryan Lochte,0.0,0.9967195129381657,0.9967195129381657,PercentSmooth
+23,7,Terra Jole,0.0,0.9967195129381657,0.9967195129381657,PercentSmooth
+23,8,Calvin Johnson Jr.,0.0,0.975124353357572,0.975124353357572,PercentSmooth
+23,8,James Hinchcliffe,0.0,0.975124353357572,0.975124353357572,PercentSmooth
+23,8,Jana Kramer,0.0,0.975124353357572,0.975124353357572,PercentSmooth
+23,8,Laurie Hernandez,0.0,0.975124353357572,0.975124353357572,PercentSmooth
+23,8,Marilu Henner,0.014925387985457462,0.9900497413430295,0.975124353357572,PercentSmooth
+23,8,Ryan Lochte,0.0,0.15636092317362923,0.15636092317362923,PercentSmooth
+23,8,Terra Jole,0.009950258656970563,0.9850746120145425,0.975124353357572,PercentSmooth
+23,9,Calvin Johnson Jr.,0.0,1.0,1.0,PercentSmooth
+23,9,James Hinchcliffe,0.0,1.0,1.0,PercentSmooth
+23,9,Jana Kramer,0.0,1.0,1.0,PercentSmooth
+23,9,Laurie Hernandez,0.0,1.0,1.0,PercentSmooth
+23,9,Marilu Henner,0.0,0.17474302496329144,0.17474302496329144,PercentSmooth
+23,9,Terra Jole,0.0,1.0,1.0,PercentSmooth
+23,10,Calvin Johnson Jr.,0.013651850536063296,0.9897611453442555,0.9761092948081922,PercentSmooth
+23,10,James Hinchcliffe,0.0034129426862340136,0.9795222374944262,0.9761092948081922,PercentSmooth
+23,10,Jana Kramer,0.006825911969510404,0.9829352067777026,0.9761092948081922,PercentSmooth
+23,10,Laurie Hernandez,0.0,0.9761092948081922,0.9761092948081922,PercentSmooth
+23,10,Terra Jole,0.0,0.19522186428104696,0.19522186428104696,PercentSmooth
+23,11,Calvin Johnson Jr.,0.0,1.0,1.0,PercentSmooth
+23,11,James Hinchcliffe,0.0,1.0,1.0,PercentSmooth
+23,11,Jana Kramer,0.0,0.26779325724082526,0.26779325724082526,PercentSmooth
+23,11,Laurie Hernandez,0.0,1.0,1.0,PercentSmooth
+24,1,Bonner Bolton,0.0,1.0,1.0,PercentSmooth
+24,1,Charo,0.0,1.0,1.0,PercentSmooth
+24,1,Chris Kattan,0.0,1.0,1.0,PercentSmooth
+24,1,David Ross,0.0,1.0,1.0,PercentSmooth
+24,1,Erika Jayne,0.0,1.0,1.0,PercentSmooth
+24,1,Heather Morris,0.0,1.0,1.0,PercentSmooth
+24,1,Mr. T,0.0,1.0,1.0,PercentSmooth
+24,1,Nancy Kerrigan,0.0,1.0,1.0,PercentSmooth
+24,1,Nick Viall,0.0,1.0,1.0,PercentSmooth
+24,1,Normani,0.0,1.0,1.0,PercentSmooth
+24,1,Rashad Jennings,0.0,1.0,1.0,PercentSmooth
+24,1,Simone Biles,0.0,1.0,1.0,PercentSmooth
+24,2,Bonner Bolton,0.0,1.0,1.0,PercentSmooth
+24,2,Charo,0.0,1.0,1.0,PercentSmooth
+24,2,Chris Kattan,0.0,0.09959349593496397,0.09959349593496397,PercentSmooth
+24,2,David Ross,0.0,1.0,1.0,PercentSmooth
+24,2,Erika Jayne,0.0,1.0,1.0,PercentSmooth
+24,2,Heather Morris,0.0,1.0,1.0,PercentSmooth
+24,2,Mr. T,0.0,1.0,1.0,PercentSmooth
+24,2,Nancy Kerrigan,0.0,1.0,1.0,PercentSmooth
+24,2,Nick Viall,0.0,1.0,1.0,PercentSmooth
+24,2,Normani,0.0,1.0,1.0,PercentSmooth
+24,2,Rashad Jennings,0.0,1.0,1.0,PercentSmooth
+24,2,Simone Biles,0.0,1.0,1.0,PercentSmooth
+24,3,Bonner Bolton,-2.2574132797687097e-10,1.0,1.0000000002257414,PercentSmooth
+24,3,Charo,0.0,0.10562770583292498,0.10562770583292498,PercentSmooth
+24,3,David Ross,0.0,1.0,1.0,PercentSmooth
+24,3,Erika Jayne,0.0,1.0,1.0,PercentSmooth
+24,3,Heather Morris,0.0,1.0,1.0,PercentSmooth
+24,3,Mr. T,0.0,1.0,1.0,PercentSmooth
+24,3,Nancy Kerrigan,0.0,1.0,1.0,PercentSmooth
+24,3,Nick Viall,0.0,1.0,1.0,PercentSmooth
+24,3,Normani,0.0,1.0,1.0,PercentSmooth
+24,3,Rashad Jennings,0.0,1.0,1.0,PercentSmooth
+24,3,Simone Biles,0.0,1.0,1.0,PercentSmooth
+24,4,Bonner Bolton,0.0,1.0,1.0,PercentSmooth
+24,4,David Ross,0.0,1.0,1.0,PercentSmooth
+24,4,Erika Jayne,0.0,1.0,1.0,PercentSmooth
+24,4,Heather Morris,0.0,1.0,1.0,PercentSmooth
+24,4,Mr. T,0.0,0.11411042944785775,0.11411042944785775,PercentSmooth
+24,4,Nancy Kerrigan,0.0,1.0,1.0,PercentSmooth
+24,4,Nick Viall,0.0,1.0,1.0,PercentSmooth
+24,4,Normani,0.0,1.0,1.0,PercentSmooth
+24,4,Rashad Jennings,0.0,1.0,1.0,PercentSmooth
+24,4,Simone Biles,0.0,1.0,1.0,PercentSmooth
+24,5,Bonner Bolton,0.006578947368415547,0.9901315789473739,0.9835526315789583,PercentSmooth
+24,5,David Ross,0.009868421052626041,0.9934210526315844,0.9835526315789583,PercentSmooth
+24,5,Erika Jayne,0.0,0.11695906432748968,0.11695906432748968,PercentSmooth
+24,5,Heather Morris,0.0,0.9835526315789583,0.9835526315789583,PercentSmooth
+24,5,Nancy Kerrigan,0.0,0.9835526315789583,0.9835526315789583,PercentSmooth
+24,5,Nick Viall,0.0,0.9835526315789583,0.9835526315789583,PercentSmooth
+24,5,Normani,0.0,0.9835526315789583,0.9835526315789583,PercentSmooth
+24,5,Rashad Jennings,0.0,0.9835526315789583,0.9835526315789583,PercentSmooth
+24,5,Simone Biles,0.0,0.9835526315789583,0.9835526315789583,PercentSmooth
+24,6,Bonner Bolton,0.01927920792922229,0.9270756817926957,0.9077964738634734,PercentSmooth
+24,6,David Ross,0.02113794398870189,0.9289344178521753,0.9077964738634734,PercentSmooth
+24,6,Heather Morris,0.0,0.11347455923293419,0.11347455923293419,PercentSmooth
+24,6,Nancy Kerrigan,0.011844263691304091,0.9196407375547776,0.9077964738634735,PercentSmooth
+24,6,Nick Viall,0.022996680048181492,0.930793153911655,0.9077964738634735,PercentSmooth
+24,6,Normani,0.0025505833939063758,0.9103470572573799,0.9077964738634735,PercentSmooth
+24,6,Rashad Jennings,0.0062680555128654955,0.914064529376339,0.9077964738634735,PercentSmooth
+24,6,Simone Biles,0.008126791572344999,0.9159232654358185,0.9077964738634735,PercentSmooth
+24,7,Bonner Bolton,0.019762844481124038,0.9841897246888364,0.9644268802077123,PercentSmooth
+24,7,David Ross,0.015810275311163628,0.9802371555188759,0.9644268802077123,PercentSmooth
+24,7,Nancy Kerrigan,0.0,0.16864295239221222,0.16864295239221222,PercentSmooth
+24,7,Nick Viall,0.0,0.17523056767547968,0.17523056767547968,PercentSmooth
+24,7,Normani,0.0,0.9644268802077123,0.9644268802077123,PercentSmooth
+24,7,Rashad Jennings,0.0,0.9644268802077123,0.9644268802077123,PercentSmooth
+24,7,Simone Biles,0.0,0.9644268802077123,0.9644268802077123,PercentSmooth
+24,8,Bonner Bolton,0.0,0.23381088825215335,0.23381088825215335,PercentSmooth
+24,8,David Ross,0.0,1.0,1.0,PercentSmooth
+24,8,Normani,0.0,1.0,1.0,PercentSmooth
+24,8,Rashad Jennings,0.0,1.0,1.0,PercentSmooth
+24,8,Simone Biles,0.0,1.0,1.0,PercentSmooth
+24,9,David Ross,0.03300330033002746,0.976897689768988,0.9438943894389606,PercentSmooth
+24,9,Normani,0.01320132013200764,0.9570957095709682,0.9438943894389606,PercentSmooth
+24,9,Rashad Jennings,0.009900990099004355,0.953795379537965,0.9438943894389606,PercentSmooth
+24,9,Simone Biles,0.0,0.23597359735974016,0.23597359735974016,PercentSmooth
+24,10,David Ross,0.0,1.0,1.0,PercentSmooth
+24,10,Normani,0.0,1.0,1.0,PercentSmooth
+24,10,Rashad Jennings,0.0,1.0,1.0,PercentSmooth
+25,1,Barbara Corcoran,0.0,1.0,1.0,PercentSmooth
+25,1,Debbie Gibson,0.0,1.0,1.0,PercentSmooth
+25,1,Derek Fisher,0.0,1.0,1.0,PercentSmooth
+25,1,Drew Scott,0.0,1.0,1.0,PercentSmooth
+25,1,Frankie Muniz,0.0,1.0,1.0,PercentSmooth
+25,1,Jordan Fisher,0.0,1.0,1.0,PercentSmooth
+25,1,Lindsey Stirling,0.0,1.0,1.0,PercentSmooth
+25,1,Nick Lachey,0.0,1.0,1.0,PercentSmooth
+25,1,Nikki Bella,0.0,1.0,1.0,PercentSmooth
+25,1,Sasha Pieterse,0.0,1.0,1.0,PercentSmooth
+25,1,Terrell Owens,0.0,1.0,1.0,PercentSmooth
+25,1,Vanessa Lachey,0.0,1.0,1.0,PercentSmooth
+25,1,Victoria Arlen,0.0,1.0,1.0,PercentSmooth
+25,2,Barbara Corcoran,0.0,0.09826325584113312,0.09826325584113312,PercentSmooth
+25,2,Debbie Gibson,0.0,0.08653260379969491,0.08653260379969491,PercentSmooth
+25,2,Derek Fisher,0.005484458809839237,0.9872029307002812,0.9817184718904419,PercentSmooth
+25,2,Drew Scott,0.0,0.9817184718904419,0.9817184718904419,PercentSmooth
+25,2,Frankie Muniz,0.0,0.9817184718904419,0.9817184718904419,PercentSmooth
+25,2,Jordan Fisher,0.0,0.9817184718904419,0.9817184718904419,PercentSmooth
+25,2,Lindsey Stirling,0.0,0.9817184718904419,0.9817184718904419,PercentSmooth
+25,2,Nick Lachey,0.005484458809839237,0.9872029307002812,0.9817184718904419,PercentSmooth
+25,2,Nikki Bella,0.0036563052449397355,0.9853747771353817,0.9817184718904419,PercentSmooth
+25,2,Sasha Pieterse,0.0,0.9817184718904419,0.9817184718904419,PercentSmooth
+25,2,Terrell Owens,0.0036563052449397355,0.9853747771353817,0.9817184718904419,PercentSmooth
+25,2,Vanessa Lachey,0.0,0.9817184718904419,0.9817184718904419,PercentSmooth
+25,2,Victoria Arlen,0.0,0.9817184718904419,0.9817184718904419,PercentSmooth
+25,3,Derek Fisher,0.0,1.0,1.0,PercentSmooth
+25,3,Drew Scott,0.0,1.0,1.0,PercentSmooth
+25,3,Frankie Muniz,0.0,1.0,1.0,PercentSmooth
+25,3,Jordan Fisher,0.0,1.0,1.0,PercentSmooth
+25,3,Lindsey Stirling,0.0,1.0,1.0,PercentSmooth
+25,3,Nick Lachey,0.0,1.0,1.0,PercentSmooth
+25,3,Nikki Bella,0.0,1.0,1.0,PercentSmooth
+25,3,Sasha Pieterse,0.0,1.0,1.0,PercentSmooth
+25,3,Terrell Owens,0.0,1.0,1.0,PercentSmooth
+25,3,Vanessa Lachey,0.0,1.0,1.0,PercentSmooth
+25,3,Victoria Arlen,0.0,1.0,1.0,PercentSmooth
+25,4,Derek Fisher,0.0,0.09694733310969474,0.09694733310969474,PercentSmooth
+25,4,Drew Scott,0.0,0.996309963099631,0.996309963099631,PercentSmooth
+25,4,Frankie Muniz,0.0,0.996309963099631,0.996309963099631,PercentSmooth
+25,4,Jordan Fisher,0.0,0.996309963099631,0.996309963099631,PercentSmooth
+25,4,Lindsey Stirling,0.0,0.996309963099631,0.996309963099631,PercentSmooth
+25,4,Nick Lachey,0.0036900369003690092,1.0,0.996309963099631,PercentSmooth
+25,4,Nikki Bella,0.0,0.996309963099631,0.996309963099631,PercentSmooth
+25,4,Sasha Pieterse,0.0,0.996309963099631,0.996309963099631,PercentSmooth
+25,4,Terrell Owens,0.0,0.996309963099631,0.996309963099631,PercentSmooth
+25,4,Vanessa Lachey,0.0,0.996309963099631,0.996309963099631,PercentSmooth
+25,4,Victoria Arlen,0.0,0.996309963099631,0.996309963099631,PercentSmooth
+25,5,Drew Scott,0.0,0.9923371647509579,0.9923371647509579,PercentSmooth
+25,5,Frankie Muniz,0.0,0.9923371647509579,0.9923371647509579,PercentSmooth
+25,5,Jordan Fisher,0.0,0.9923371647509579,0.9923371647509579,PercentSmooth
+25,5,Lindsey Stirling,0.0,0.9923371647509579,0.9923371647509579,PercentSmooth
+25,5,Nick Lachey,0.007662835249042099,1.0,0.9923371647509579,PercentSmooth
+25,5,Nikki Bella,0.0,0.9923371647509579,0.9923371647509579,PercentSmooth
+25,5,Sasha Pieterse,0.0,0.10804597701149422,0.10804597701149422,PercentSmooth
+25,5,Terrell Owens,0.0,0.9923371647509579,0.9923371647509579,PercentSmooth
+25,5,Vanessa Lachey,0.0,0.9923371647509579,0.9923371647509579,PercentSmooth
+25,5,Victoria Arlen,0.0,0.9923371647509579,0.9923371647509579,PercentSmooth
+25,6,Drew Scott,0.0,1.0,1.0,PercentSmooth
+25,6,Frankie Muniz,0.0,1.0,1.0,PercentSmooth
+25,6,Jordan Fisher,0.0,1.0,1.0,PercentSmooth
+25,6,Lindsey Stirling,0.0,1.0,1.0,PercentSmooth
+25,6,Nick Lachey,0.0,0.13725490196078427,0.13725490196078427,PercentSmooth
+25,6,Nikki Bella,0.0,1.0,1.0,PercentSmooth
+25,6,Terrell Owens,0.0,1.0,1.0,PercentSmooth
+25,6,Vanessa Lachey,0.0,1.0,1.0,PercentSmooth
+25,6,Victoria Arlen,0.0,1.0,1.0,PercentSmooth
+25,7,Drew Scott,0.0,0.9813953708080677,0.9813953708080677,PercentSmooth
+25,7,Frankie Muniz,0.0,0.9813953708080677,0.9813953708080677,PercentSmooth
+25,7,Jordan Fisher,-7.323619436703562e-09,0.9813953634844482,0.9813953708080677,PercentSmooth
+25,7,Lindsey Stirling,0.006976736862427054,0.9883721076704948,0.9813953708080677,PercentSmooth
+25,7,Nikki Bella,0.0,0.15614618567938152,0.15614618567938152,PercentSmooth
+25,7,Terrell Owens,0.011627899653124756,0.9930232704611924,0.9813953708080677,PercentSmooth
+25,7,Vanessa Lachey,0.0,0.144186052789016,0.144186052789016,PercentSmooth
+25,7,Victoria Arlen,0.0,0.9813953708080677,0.9813953708080677,PercentSmooth
+25,8,Drew Scott,0.012779552715654896,0.9904153354632588,0.9776357827476039,PercentSmooth
+25,8,Frankie Muniz,0.0,0.9776357827476039,0.9776357827476039,PercentSmooth
+25,8,Jordan Fisher,0.0,0.9776357827476039,0.9776357827476039,PercentSmooth
+25,8,Lindsey Stirling,0.0,0.9776357827476039,0.9776357827476039,PercentSmooth
+25,8,Terrell Owens,0.0,0.17039403620873272,0.17039403620873272,PercentSmooth
+25,8,Victoria Arlen,0.0095846645367412,0.9872204472843451,0.9776357827476039,PercentSmooth
+25,9,Drew Scott,0.0296296296296297,0.9814814814814814,0.9518518518518517,PercentSmooth
+25,9,Frankie Muniz,0.0185185185185186,0.9703703703703703,0.9518518518518517,PercentSmooth
+25,9,Jordan Fisher,0.0,0.9518518518518517,0.9518518518518517,PercentSmooth
+25,9,Lindsey Stirling,0.0,0.9518518518518517,0.9518518518518517,PercentSmooth
+25,9,Victoria Arlen,0.0,0.19259259259259254,0.19259259259259254,PercentSmooth
+25,10,Drew Scott,0.0,0.2602128570958468,0.2602128570958468,PercentSmooth
+25,10,Frankie Muniz,0.0,1.0,1.0,PercentSmooth
+25,10,Jordan Fisher,0.0,1.0,1.0,PercentSmooth
+25,10,Lindsey Stirling,0.0,1.0,1.0,PercentSmooth
+26,1,Adam Rippon,0.0,0.9904761904761905,0.9904761904761905,PercentSmooth
+26,1,Arike Ogunbowale,0.0,0.9904761904761905,0.9904761904761905,PercentSmooth
+26,1,Chris Mazdzer,0.0,0.9904761904761905,0.9904761904761905,PercentSmooth
+26,1,Jamie Anderson,0.0,0.12222222222222219,0.12222222222222219,PercentSmooth
+26,1,Jennie Finch Daigle,0.0,0.9904761904761905,0.9904761904761905,PercentSmooth
+26,1,Johnny Damon,0.0,0.1264550264550264,0.1264550264550264,PercentSmooth
+26,1,Josh Norman,0.0,0.9904761904761905,0.9904761904761905,PercentSmooth
+26,1,Kareem Abdul-Jabbar,0.009523809523809504,1.0,0.9904761904761905,PercentSmooth
+26,1,Mirai Nagasu,0.0,0.9904761904761905,0.9904761904761905,PercentSmooth
+26,1,Tonya Harding,0.0,0.9904761904761905,0.9904761904761905,PercentSmooth
+26,2,Adam Rippon,0.0,0.9588785046728971,0.9588785046728971,PercentSmooth
+26,2,Arike Ogunbowale,0.0,0.13911882510013351,0.13911882510013351,PercentSmooth
+26,2,Chris Mazdzer,0.007476635514018684,0.9663551401869158,0.9588785046728971,PercentSmooth
+26,2,Jennie Finch Daigle,0.013084112149532784,0.9719626168224299,0.9588785046728971,PercentSmooth
+26,2,Josh Norman,0.013084112149532784,0.9719626168224299,0.9588785046728971,PercentSmooth
+26,2,Kareem Abdul-Jabbar,0.0,0.15674232309746322,0.15674232309746322,PercentSmooth
+26,2,Mirai Nagasu,0.0,0.9588785046728971,0.9588785046728971,PercentSmooth
+26,2,Tonya Harding,0.007476635514018684,0.9663551401869158,0.9588785046728971,PercentSmooth
+26,3,Adam Rippon,0.0,1.0,1.0,PercentSmooth
+26,3,Chris Mazdzer,0.0,0.2677725118483413,0.2677725118483413,PercentSmooth
+26,3,Jennie Finch Daigle,0.0,0.2819905213270143,0.2819905213270143,PercentSmooth
+26,3,Josh Norman,0.0,1.0,1.0,PercentSmooth
+26,3,Mirai Nagasu,0.0,0.26066350710900477,0.26066350710900477,PercentSmooth
+26,3,Tonya Harding,0.0,1.0,1.0,PercentSmooth
+26,4,Adam Rippon,0.0,1.0,1.0,PercentSmooth
+26,4,Josh Norman,0.0,1.0,1.0,PercentSmooth
+26,4,Tonya Harding,0.0,1.0,1.0,PercentSmooth
+27,1,Alexis Ren,0.0,0.9862745098039216,0.9862745098039216,PercentSmooth
+27,1,Bobby Bones,0.0,0.9862745098039216,0.9862745098039216,PercentSmooth
+27,1,Danelle Umstead,0.0,0.9862745098039216,0.9862745098039216,PercentSmooth
+27,1,DeMarcus Ware,0.0,0.9862745098039216,0.9862745098039216,PercentSmooth
+27,1,Evanna Lynch,0.0,0.9862745098039216,0.9862745098039216,PercentSmooth
+27,1,Joe Amabile,0.013725490196078396,1.0,0.9862745098039216,PercentSmooth
+27,1,John Schneider,0.0,0.9862745098039216,0.9862745098039216,PercentSmooth
+27,1,Juan Pablo Di Pace,0.0,0.9862745098039216,0.9862745098039216,PercentSmooth
+27,1,Mary Lou Retton,0.0,0.9862745098039216,0.9862745098039216,PercentSmooth
+27,1,Milo Manheim,0.0,0.9862745098039216,0.9862745098039216,PercentSmooth
+27,1,Nancy McKeon,0.0,0.9862745098039216,0.9862745098039216,PercentSmooth
+27,1,Nikki Glaser,0.0,0.08521870286576166,0.08521870286576166,PercentSmooth
+27,1,Tinashe,0.0,0.9862745098039216,0.9862745098039216,PercentSmooth
+27,2,Alexis Ren,0.0,0.9963031423290203,0.9963031423290203,PercentSmooth
+27,2,Bobby Bones,0.0,0.9963031423290203,0.9963031423290203,PercentSmooth
+27,2,Danelle Umstead,0.0,0.09827479975354278,0.09827479975354278,PercentSmooth
+27,2,DeMarcus Ware,0.0,0.9963031423290203,0.9963031423290203,PercentSmooth
+27,2,Evanna Lynch,0.0,0.9963031423290203,0.9963031423290203,PercentSmooth
+27,2,Joe Amabile,0.0036968576709797,1.0,0.9963031423290203,PercentSmooth
+27,2,John Schneider,0.0,0.9963031423290203,0.9963031423290203,PercentSmooth
+27,2,Juan Pablo Di Pace,0.0,0.9963031423290203,0.9963031423290203,PercentSmooth
+27,2,Mary Lou Retton,0.0,0.9963031423290203,0.9963031423290203,PercentSmooth
+27,2,Milo Manheim,0.0,0.9963031423290203,0.9963031423290203,PercentSmooth
+27,2,Nancy McKeon,0.0,0.9963031423290203,0.9963031423290203,PercentSmooth
+27,2,Tinashe,0.0,0.9963031423290203,0.9963031423290203,PercentSmooth
+27,3,Alexis Ren,0.0,0.981549815498155,0.981549815498155,PercentSmooth
+27,3,Bobby Bones,0.0,0.981549815498155,0.981549815498155,PercentSmooth
+27,3,DeMarcus Ware,0.0,0.981549815498155,0.981549815498155,PercentSmooth
+27,3,Evanna Lynch,0.0,0.981549815498155,0.981549815498155,PercentSmooth
+27,3,Joe Amabile,0.014760147601475995,0.996309963099631,0.981549815498155,PercentSmooth
+27,3,John Schneider,0.0036900369003689953,0.985239852398524,0.981549815498155,PercentSmooth
+27,3,Juan Pablo Di Pace,0.0,0.981549815498155,0.981549815498155,PercentSmooth
+27,3,Mary Lou Retton,0.0,0.981549815498155,0.981549815498155,PercentSmooth
+27,3,Milo Manheim,0.0,0.981549815498155,0.981549815498155,PercentSmooth
+27,3,Nancy McKeon,0.0,0.10063737001006373,0.10063737001006373,PercentSmooth
+27,3,Tinashe,0.0,0.981549815498155,0.981549815498155,PercentSmooth
+27,4,Alexis Ren,0.00426908255212744,0.8709372288251667,0.8666681462730392,PercentSmooth
+27,4,Bobby Bones,0.025820806690058432,0.8924889529630977,0.8666681462730392,PercentSmooth
+27,4,DeMarcus Ware,0.01720011703488603,0.8838682633079252,0.8666681462730392,PercentSmooth
+27,4,Evanna Lynch,0.008579427379713641,0.8752475736527529,0.8666681462730392,PercentSmooth
+27,4,Joe Amabile,0.047372530827989444,0.9140406771010287,0.8666681462730392,PercentSmooth
+27,4,John Schneider,0.02151046186247223,0.8881786081355114,0.8666681462730392,PercentSmooth
+27,4,Juan Pablo Di Pace,0.008579427379713641,0.8752475736527529,0.8666681462730392,PercentSmooth
+27,4,Mary Lou Retton,0.0,0.8666681462730392,0.8666681462730392,PercentSmooth
+27,4,Milo Manheim,0.0,0.8666681462730392,0.8666681462730392,PercentSmooth
+27,4,Tinashe,0.0,0.08796817053067155,0.08796817053067155,PercentSmooth
+27,5,Alexis Ren,0.0,1.0,1.0,PercentSmooth
+27,5,Bobby Bones,0.0,1.0,1.0,PercentSmooth
+27,5,DeMarcus Ware,0.0,1.0,1.0,PercentSmooth
+27,5,Evanna Lynch,0.0,1.0,1.0,PercentSmooth
+27,5,Joe Amabile,0.0,1.0,1.0,PercentSmooth
+27,5,John Schneider,0.0,1.0,1.0,PercentSmooth
+27,5,Juan Pablo Di Pace,0.0,1.0,1.0,PercentSmooth
+27,5,Mary Lou Retton,0.0,1.0,1.0,PercentSmooth
+27,5,Milo Manheim,0.0,1.0,1.0,PercentSmooth
+27,6,Alexis Ren,0.0,0.9608802562843536,0.9608802562843536,PercentSmooth
+27,6,Bobby Bones,0.008673102344807894,0.9695533586291615,0.9608802562843536,PercentSmooth
+27,6,DeMarcus Ware,0.0,0.9608802562843536,0.9608802562843536,PercentSmooth
+27,6,Evanna Lynch,0.0,0.9608802562843536,0.9608802562843536,PercentSmooth
+27,6,Joe Amabile,0.008673102344807894,0.9695533586291615,0.9608802562843536,PercentSmooth
+27,6,John Schneider,0.021773539026030603,0.9826537953103842,0.9608802562843536,PercentSmooth
+27,6,Juan Pablo Di Pace,0.0,0.9608802562843536,0.9608802562843536,PercentSmooth
+27,6,Mary Lou Retton,0.0,0.11747252620296555,0.11747252620296555,PercentSmooth
+27,6,Milo Manheim,0.0,0.9608802562843536,0.9608802562843536,PercentSmooth
+27,7,Alexis Ren,0.0,0.9816451233598298,0.9816451233598298,PercentSmooth
+27,7,Bobby Bones,0.0022808865959472006,0.983926009955777,0.9816451233598298,PercentSmooth
+27,7,DeMarcus Ware,0.0,0.14615661280281697,0.14615661280281697,PercentSmooth
+27,7,Evanna Lynch,0.0,0.9816451233598298,0.9816451233598298,PercentSmooth
+27,7,Joe Amabile,0.016073990044223104,0.9977191134040528,0.9816451233598298,PercentSmooth
+27,7,John Schneider,0.0,0.14418616945306334,0.14418616945306334,PercentSmooth
+27,7,Juan Pablo Di Pace,0.0,0.9816451233598298,0.9816451233598298,PercentSmooth
+27,7,Milo Manheim,0.0,0.9816451233598298,0.9816451233598298,PercentSmooth
+27,8,Alexis Ren,0.006211180124223614,0.9316770186335404,0.9254658385093167,PercentSmooth
+27,8,Bobby Bones,0.04658385093167702,0.9720496894409938,0.9254658385093167,PercentSmooth
+27,8,Evanna Lynch,0.006211180124223614,0.9316770186335404,0.9254658385093167,PercentSmooth
+27,8,Joe Amabile,0.0,0.21987577639751554,0.21987577639751554,PercentSmooth
+27,8,Juan Pablo Di Pace,0.0,0.18509316770186335,0.18509316770186335,PercentSmooth
+27,8,Milo Manheim,0.015527950310559008,0.9409937888198757,0.9254658385093167,PercentSmooth
+27,9,Alexis Ren,0.0,1.0,1.0,PercentSmooth
+27,9,Bobby Bones,0.0,1.0,1.0,PercentSmooth
+27,9,Evanna Lynch,0.0,1.0,1.0,PercentSmooth
+27,9,Milo Manheim,0.0,1.0,1.0,PercentSmooth

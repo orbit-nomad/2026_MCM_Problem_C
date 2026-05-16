@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# OS / editor files
+.DS_Store
+.AppleDouble
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# LaTeX build artifacts
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+
+# Temporary or backup files
+*.tmp
+*.bak
+temp/
+tmp/
+
+# Model checkpoints / heavy binary outputs
+*.pkl
+*.h5
+*.pth
+

@@ -1,0 +1,301 @@
+season,week,num_contestants,actual_eliminated,percent_eliminated,rank_eliminated,methods_agree,percent_matches_actual,rank_matches_actual
+1,1,6,[],['Kelly Monaco'],['Kelly Monaco'],True,False,False
+1,2,6,['Trista Sutter'],['Evander Holyfield'],['Evander Holyfield'],True,False,False
+1,3,5,['Evander Holyfield'],['Evander Holyfield'],['Evander Holyfield'],True,True,True
+1,4,4,['Rachel Hunter'],['Rachel Hunter'],['Joey McIntyre'],False,True,False
+1,5,3,['Joey McIntyre'],['Joey McIntyre'],['Joey McIntyre'],True,True,True
+2,1,10,['Kenny Mayne'],['Master P'],['Master P'],True,False,False
+2,2,9,"[""Tatum O'Neal""]",['Master P'],['Master P'],True,False,False
+2,3,8,['Giselle Fernandez'],['Master P'],['Master P'],True,False,False
+2,4,7,['Master P'],['Master P'],['Master P'],True,True,True
+2,5,6,['Tia Carrere'],['Tia Carrere'],['Tia Carrere'],True,True,True
+2,6,5,['George Hamilton'],['George Hamilton'],['George Hamilton'],True,True,True
+2,7,4,['Lisa Rinna'],['Jerry Rice'],['Lisa Rinna'],False,False,True
+3,1,11,['Tucker Carlson'],['Tucker Carlson'],['Tucker Carlson'],True,True,True
+3,2,10,['Shanna Moakler'],['Shanna Moakler'],['Harry Hamlin'],False,True,False
+3,3,9,['Harry Hamlin'],['Harry Hamlin'],['Harry Hamlin'],True,True,True
+3,4,8,['Vivica A. Fox'],['Sara Evans'],['Sara Evans'],True,False,False
+3,5,7,"['Willa Ford', 'Sara Evans']","['Sara Evans', 'Willa Ford']","['Sara Evans', 'Jerry Springer']",False,True,False
+3,6,5,[],['Jerry Springer'],['Jerry Springer'],True,False,False
+3,7,5,['Jerry Springer'],['Jerry Springer'],['Jerry Springer'],True,True,True
+3,8,4,['Monique Coleman'],['Monique Coleman'],['Monique Coleman'],True,True,True
+3,9,3,['Joey Lawrence'],['Joey Lawrence'],['Joey Lawrence'],True,True,True
+4,1,11,[],['Leeza Gibbons'],['Leeza Gibbons'],True,False,False
+4,2,11,['Paulina Porizkova'],['Paulina Porizkova'],['Shandi Finnessey'],False,True,False
+4,3,10,['Shandi Finnessey'],['Clyde Drexler'],['Clyde Drexler'],True,False,False
+4,4,9,['Leeza Gibbons'],['Leeza Gibbons'],['Clyde Drexler'],False,True,False
+4,5,8,['Clyde Drexler'],['Clyde Drexler'],['Clyde Drexler'],True,True,True
+4,6,7,['Heather Mills'],['John Ratzenberger'],['John Ratzenberger'],True,False,False
+4,7,6,['John Ratzenberger'],['Billy Ray Cyrus'],['John Ratzenberger'],False,False,True
+4,8,5,['Billy Ray Cyrus'],['Billy Ray Cyrus'],['Billy Ray Cyrus'],True,True,True
+4,9,4,['Ian Ziering'],['Ian Ziering'],['Ian Ziering'],True,True,True
+5,1,12,['Josie Maran'],['Josie Maran'],['Josie Maran'],True,True,True
+5,2,11,['Albert Reed'],['Wayne Newton'],['Wayne Newton'],True,False,False
+5,3,10,['Wayne Newton'],['Wayne Newton'],['Wayne Newton'],True,True,True
+5,4,9,['Floyd Mayweather Jr. '],['Floyd Mayweather Jr. '],['Floyd Mayweather Jr. '],True,True,True
+5,5,8,['Mark Cuban'],['Mark Cuban'],['Mark Cuban'],True,True,True
+5,6,7,['Sabrina Bryan'],['Jane Seymour'],['Jane Seymour'],True,False,False
+5,7,6,['Jane Seymour'],['Jane Seymour'],['Jane Seymour'],True,True,True
+5,8,5,['Cameron Mathison'],['Cameron Mathison'],['Cameron Mathison'],True,True,True
+5,9,4,['Jennie Garth'],['Jennie Garth'],['Jennie Garth'],True,True,True
+6,1,12,[],['Monica Seles'],['Monica Seles'],True,False,False
+6,2,12,"['Penn Jillette', 'Monica Seles']","['Monica Seles', 'Penn Jillette']","['Monica Seles', 'Steve Guttenberg']",False,True,False
+6,3,10,['Steve Guttenberg'],['Steve Guttenberg'],['Steve Guttenberg'],True,True,True
+6,4,9,['Adam Carolla'],['Adam Carolla'],['Adam Carolla'],True,True,True
+6,5,8,['Priscilla Presley'],['Priscilla Presley'],['Priscilla Presley'],True,True,True
+6,6,7,['Marlee Matlin'],['Marlee Matlin'],['Marlee Matlin'],True,True,True
+6,7,6,['Shannon Elizabeth'],['Shannon Elizabeth'],['Shannon Elizabeth'],True,True,True
+6,8,5,['Mario'],['Mario'],['Marissa Jaret Winokur'],False,True,False
+6,9,4,['Marissa Jaret Winokur'],['Marissa Jaret Winokur'],['Marissa Jaret Winokur'],True,True,True
+7,1,13,"['Ted McGinley', 'Jeffrey Ross']","['Jeffrey Ross', 'Ted McGinley']","['Jeffrey Ross', 'Ted McGinley']",True,True,True
+7,2,11,"['Kim Kardashian', 'Misty May-Treanor']","['Kim Kardashian', 'Rocco DiSpirito']","['Cloris Leachman', 'Kim Kardashian']",False,False,False
+7,3,9,[],['Cloris Leachman'],['Cloris Leachman'],True,False,False
+7,4,9,['Rocco DiSpirito'],['Rocco DiSpirito'],['Rocco DiSpirito'],True,True,True
+7,5,8,['Toni Braxton'],['Cloris Leachman'],['Cloris Leachman'],True,False,False
+7,6,7,['Cloris Leachman'],['Cloris Leachman'],['Cloris Leachman'],True,True,True
+7,7,6,['Susan Lucci'],['Susan Lucci'],['Susan Lucci'],True,True,True
+7,8,5,['Maurice Greene'],['Maurice Greene'],['Maurice Greene'],True,True,True
+7,9,4,['Cody Linley'],['Cody Linley'],['Cody Linley'],True,True,True
+8,1,13,[],['Belinda Carlisle'],['Steve Wozniak'],False,False,False
+8,2,13,['Belinda Carlisle'],['Belinda Carlisle'],['Belinda Carlisle'],True,True,True
+8,3,12,['Denise Richards'],['Steve Wozniak'],['Denise Richards'],False,False,True
+8,4,11,"['Steve Wozniak', 'Holly Madison']","['Steve Wozniak', 'Holly Madison']","['Steve Wozniak', 'Holly Madison']",True,True,True
+8,5,9,['David Alan Grier'],['Steve-O'],['Steve-O'],True,False,False
+8,6,8,['Steve-O'],['Steve-O'],['Steve-O'],True,True,True
+8,7,7,['Lawrence Taylor'],['Lawrence Taylor'],['Lawrence Taylor'],True,True,True
+8,8,6,['Chuck Wicks'],['Chuck Wicks'],['Chuck Wicks'],True,True,True
+8,9,5,"[""Lil' Kim""]",['Ty Murray'],['Ty Murray'],True,False,False
+8,10,4,['Ty Murray'],['Ty Murray'],['Ty Murray'],True,True,True
+9,1,16,"['Macy Gray', 'Ashley Hamiliton']","['Macy Gray', 'Kathy Ireland']","['Macy Gray', 'Kathy Ireland']",True,False,False
+9,2,14,['Kathy Ireland'],['Kathy Ireland'],['Kathy Ireland'],True,True,True
+9,3,13,"['Debi Mazar', 'Tom DeLay']","['Tom DeLay', 'Debi Mazar']","['Tom DeLay', 'Michael Irvin']",False,True,False
+9,4,11,['Chuck Liddell'],['Chuck Liddell'],['Chuck Liddell'],True,True,True
+9,5,10,['Natalie Coughlin'],['Natalie Coughlin'],['Natalie Coughlin'],True,True,True
+9,6,9,"['Melissa Joan Hart', 'Louie Vito']","['Louie Vito', 'Michael Irvin']","['Melissa Joan Hart', 'Louie Vito']",False,False,True
+9,7,7,"['Mark Dacascos', 'Michael Irvin']","['Mark Dacascos', 'Michael Irvin']","['Mark Dacascos', 'Michael Irvin']",True,True,True
+9,8,5,['Aaron Carter'],['Aaron Carter'],['Aaron Carter'],True,True,True
+9,9,4,['Joanna Krupa'],['Joanna Krupa'],['Joanna Krupa'],True,True,True
+10,1,11,[],['Shannen Doherty'],['Aiden Turner'],False,False,False
+10,2,11,['Shannen Doherty'],['Buzz Aldrin'],['Buzz Aldrin'],True,False,False
+10,3,10,['Buzz Aldrin'],['Buzz Aldrin'],['Buzz Aldrin'],True,True,True
+10,4,9,['Aiden Turner'],['Aiden Turner'],['Aiden Turner'],True,True,True
+10,5,8,['Kate Gosselin'],['Kate Gosselin'],['Kate Gosselin'],True,True,True
+10,6,7,['Jake Pavelka'],['Jake Pavelka'],['Jake Pavelka'],True,True,True
+10,7,6,['Pamela Anderson'],['Pamela Anderson'],['Niecy Nash'],False,True,False
+10,8,5,['Niecy Nash'],['Niecy Nash'],['Niecy Nash'],True,True,True
+10,9,4,['Chad Ochocinco'],['Chad Ochocinco'],['Chad Ochocinco'],True,True,True
+11,1,12,['David Hasselhoff'],['David Hasselhoff'],['David Hasselhoff'],True,True,True
+11,2,11,['Michael Bolton'],['Michael Bolton'],['Michael Bolton'],True,True,True
+11,3,10,['Margaret Cho'],['Margaret Cho'],['Margaret Cho'],True,True,True
+11,4,9,['The Situation'],['The Situation'],['The Situation'],True,True,True
+11,5,8,['Florence Henderson'],['Florence Henderson'],['Florence Henderson'],True,True,True
+11,6,7,['Audrina Patridge'],['Kurt Warner'],['Kurt Warner'],True,False,False
+11,7,6,['Rick Fox'],['Rick Fox'],['Rick Fox'],True,True,True
+11,8,5,['Kurt Warner'],['Kurt Warner'],['Kurt Warner'],True,True,True
+11,9,4,['Brandy'],['Brandy'],['Brandy'],True,True,True
+12,1,11,[],['Mike Catherwood'],['Mike Catherwood'],True,False,False
+12,2,11,['Mike Catherwood'],['Mike Catherwood'],['Mike Catherwood'],True,True,True
+12,3,10,['Wendy Williams'],['Wendy Williams'],['Wendy Williams'],True,True,True
+12,4,9,['Sugar Ray Leonard'],['Sugar Ray Leonard'],['Sugar Ray Leonard'],True,True,True
+12,5,8,['Petra Nemcova'],['Petra Nemcova'],['Petra Nemcova'],True,True,True
+12,6,7,['Chris Jericho'],['Chris Jericho'],['Chris Jericho'],True,True,True
+12,7,6,['Kendra Wilkinson'],['Kendra Wilkinson'],['Romeo'],False,True,False
+12,8,5,['Romeo'],['Romeo'],['Ralph Macchio'],False,True,False
+12,9,4,['Ralph Macchio'],['Ralph Macchio'],['Ralph Macchio'],True,True,True
+13,1,12,['Metta World Peace (Ron)'],['Metta World Peace (Ron)'],['Metta World Peace (Ron)'],True,True,True
+13,2,11,['Elisabetta Canalis'],['Elisabetta Canalis'],['Chaz Bono'],False,True,False
+13,3,10,['Kristin Cavallari'],['Chaz Bono'],['Carson Kressley'],False,False,False
+13,4,9,['Chynna Phillips'],['Chynna Phillips'],['Carson Kressley'],False,True,False
+13,5,8,['Carson Kressley'],['Carson Kressley'],['Carson Kressley'],True,True,True
+13,6,7,['Chaz Bono'],['Chaz Bono'],['Chaz Bono'],True,True,True
+13,7,6,['David Arquette'],['David Arquette'],['David Arquette'],True,True,True
+13,8,5,['Nancy Grace'],['Nancy Grace'],['Nancy Grace'],True,True,True
+13,9,4,['Hope Solo'],['Hope Solo'],['Hope Solo'],True,True,True
+14,1,12,[],['Martina Navratilova'],['Martina Navratilova'],True,False,False
+14,2,12,['Martina Navratilova'],['Martina Navratilova'],['Martina Navratilova'],True,True,True
+14,3,11,['Jack Wagner'],['Jack Wagner'],['Jack Wagner'],True,True,True
+14,4,10,['Sherri Sheperd'],['Gladys Knight'],['Gladys Knight'],True,False,False
+14,5,9,['Gavin DeGraw'],['Gavin DeGraw'],['Gavin DeGraw'],True,True,True
+14,6,8,['Gladys Knight'],['Gladys Knight'],['Gladys Knight'],True,True,True
+14,7,7,['Jaleel White'],['Melissa Gilbert'],['Jaleel White'],False,False,True
+14,8,6,"['Roshon Fegan', 'Melissa Gilbert']","['Melissa Gilbert', 'Roshon Fegan']","['Melissa Gilbert', 'Maria Menounos']",False,True,False
+14,9,4,['Maria Menounos'],['Maria Menounos'],['Donald Driver'],False,True,False
+15,1,13,['Pamela Anderson'],['Pamela Anderson'],['Pamela Anderson'],True,True,True
+15,2,12,['Joey Fatone'],['Bristol Palin'],['Bristol Palin'],True,False,False
+15,3,11,"['Drew Lachey', 'Helio Castroneves']","['Drew Lachey', 'Bristol Palin']","['Bristol Palin', 'Drew Lachey']",True,False,False
+15,4,9,['Bristol Palin'],['Bristol Palin'],['Kirstie Alley'],False,True,False
+15,6,8,['Sabrina Bryan'],['Sabrina Bryan'],['Emmitt Smith'],False,True,False
+15,7,7,[],['Kirstie Alley'],['Kirstie Alley'],True,False,False
+15,8,7,"['Kirstie Alley', 'Gilles Marini']","['Kirstie Alley', 'Gilles Marini']","['Kirstie Alley', 'Emmitt Smith']",False,True,False
+15,9,5,"['Apolo Anton Ohno', 'Emmitt Smith']","['Emmitt Smith', 'Apolo Anton Ohno']","['Emmitt Smith', 'Kelly Monaco']",False,True,False
+16,1,12,[],['D. L. Hughley'],['D. L. Hughley'],True,False,False
+16,2,12,['Dorothy Hamill'],['Dorothy Hamill'],['Dorothy Hamill'],True,True,True
+16,3,11,['Wynonna Judd'],['Wynonna Judd'],['Wynonna Judd'],True,True,True
+16,4,10,['Lisa Vanderpump'],['Lisa Vanderpump'],['Lisa Vanderpump'],True,True,True
+16,5,9,['D. L. Hughley'],['D. L. Hughley'],['D. L. Hughley'],True,True,True
+16,6,8,['Victor Ortiz'],['Victor Ortiz'],['Victor Ortiz'],True,True,True
+16,7,7,['Andy Dick'],['Andy Dick'],['Andy Dick'],True,True,True
+16,8,6,['Sean Lowe'],['Sean Lowe'],['Sean Lowe'],True,True,True
+16,9,5,['Ingo Rademacher'],['Ingo Rademacher'],['Ingo Rademacher'],True,True,True
+17,1,12,[],['Bill Nye'],['Keyshawn Johnson'],False,False,False
+17,2,12,['Keyshawn Johnson'],['Bill Nye'],['Keyshawn Johnson'],False,False,True
+17,3,11,['Bill Nye'],['Bill Nye'],['Bill Nye'],True,True,True
+17,4,10,['Valerie Harper'],['Valerie Harper'],['Valerie Harper'],True,True,True
+17,5,9,['Christina Milian'],['Christina Milian'],['Leah Remini'],False,True,False
+17,6,8,[],"['Nicole ""Snooki"" Polizzi']",['Bill Engvall'],False,False,False
+17,7,8,"['Nicole ""Snooki"" Polizzi']","['Nicole ""Snooki"" Polizzi']","['Nicole ""Snooki"" Polizzi']",True,True,True
+17,8,7,['Brant Daugherty'],['Brant Daugherty'],['Brant Daugherty'],True,True,True
+17,9,6,['Elizabeth Berkley Lauren'],['Elizabeth Berkley Lauren'],['Bill Engvall'],False,True,False
+17,10,5,['Leah Remini'],['Leah Remini'],['Leah Remini'],True,True,True
+18,1,12,['Diana Nyad'],['Billy Dee Williams'],['Billy Dee Williams'],True,False,False
+18,2,11,"['Sean Avery', 'Billy Dee Williams']","['Billy Dee Williams', 'Sean Avery']","['Billy Dee Williams', 'Sean Avery']",True,True,True
+18,3,9,[],['Drew Carey'],['Drew Carey'],True,False,False
+18,4,9,[],['Cody Simpson'],['Cody Simpson'],True,False,False
+18,5,9,['Cody Simpson'],['Drew Carey'],['Drew Carey'],True,False,False
+18,6,8,['Drew Carey'],['Drew Carey'],['Drew Carey'],True,True,True
+18,7,7,['NeNe Leakes'],['NeNe Leakes'],['NeNe Leakes'],True,True,True
+18,8,6,['Danica McKellar'],['Danica McKellar'],['Danica McKellar'],True,True,True
+18,9,5,['Charlie White'],['Charlie White'],['Candace Cameron Bure'],False,True,False
+19,1,13,['Lolo Jones'],['Lolo Jones'],['Lolo Jones'],True,True,True
+19,2,12,['Tavis Smiley'],['Tavis Smiley'],['Michael Waltrip'],False,True,False
+19,3,11,['Randy Couture'],['Randy Couture'],['Randy Couture'],True,True,True
+19,4,10,['Betsey Johnson'],['Betsey Johnson'],['Jonathan Bennett'],False,True,False
+19,5,9,[],['Michael Waltrip'],['Michael Waltrip'],True,False,False
+19,6,9,['Jonathan Bennett'],['Antonio Sabato Jr.'],['Antonio Sabato Jr.'],True,False,False
+19,7,8,['Antonio Sabato Jr.'],['Michael Waltrip'],['Antonio Sabato Jr.'],False,False,True
+19,8,7,['Michael Waltrip'],['Michael Waltrip'],['Michael Waltrip'],True,True,True
+19,9,6,['Lea Thompson'],['Tommy Chong'],['Lea Thompson'],False,False,True
+19,10,5,['Tommy Chong'],['Tommy Chong'],['Tommy Chong'],True,True,True
+20,1,12,[],['Redfoo'],['Redfoo'],True,False,False
+20,2,12,['Redfoo'],['Charlotte McKinney'],['Charlotte McKinney'],True,False,False
+20,3,11,['Charlotte McKinney'],['Charlotte McKinney'],['Charlotte McKinney'],True,True,True
+20,4,10,['Michael Sam'],['Michael Sam'],['Suzanne Somers'],False,True,False
+20,5,9,['Suzanne Somers'],['Suzanne Somers'],['Patti LaBelle'],False,True,False
+20,6,8,['Patti LaBelle'],['Patti LaBelle'],['Patti LaBelle'],True,True,True
+20,7,7,['Willow Shields'],['Robert Herjavec'],['Robert Herjavec'],True,False,False
+20,8,6,"['Chris Soules', 'Robert Herjavec']","['Robert Herjavec', 'Chris Soules']","['Robert Herjavec', 'Chris Soules']",True,True,True
+20,9,4,['Nastia Liukin'],['Nastia Liukin'],['Noah Galloway'],False,True,False
+21,1,13,[],['Kim Zolciak-Biermann'],['Chaka Khan'],False,False,False
+21,2,13,"['Kim Zolciak-Biermann', 'Chaka Khan', 'Victor Espinoza']","['Chaka Khan', 'Kim Zolciak-Biermann', 'Victor Espinoza']","['Chaka Khan', 'Gary Busey', 'Kim Zolciak-Biermann']",False,True,False
+21,3,10,[],['Paula Deen'],['Gary Busey'],False,False,False
+21,4,10,['Gary Busey'],['Gary Busey'],['Gary Busey'],True,True,True
+21,5,9,[],['Paula Deen'],['Paula Deen'],True,False,False
+21,6,9,['Paula Deen'],['Paula Deen'],['Paula Deen'],True,True,True
+21,7,8,['Hayes Grier'],['Hayes Grier'],['Alek Skarlatos'],False,True,False
+21,8,7,['Andy Grammer'],['Andy Grammer'],['Andy Grammer'],True,True,True
+21,9,6,"['Alexa PenaVega', 'Tamar Braxton']","['Tamar Braxton', 'Alexa PenaVega']","['Tamar Braxton', 'Alek Skarlatos']",False,True,False
+21,10,4,[],['Alek Skarlatos'],['Alek Skarlatos'],True,False,False
+22,1,12,[],['Geraldo Rivera'],['Geraldo Rivera'],True,False,False
+22,2,12,['Geraldo Rivera'],['Geraldo Rivera'],['Geraldo Rivera'],True,True,True
+22,3,11,['Mischa Barton'],['Mischa Barton'],['Mischa Barton'],True,True,True
+22,4,10,['Marla Maples'],['Marla Maples'],['Doug Flutie'],False,True,False
+22,5,9,[],['Doug Flutie'],['Doug Flutie'],True,False,False
+22,6,9,['Doug Flutie'],['Doug Flutie'],['Doug Flutie'],True,True,True
+22,7,8,"['Von Miller', 'Kim Fields']","['Kim Fields', 'Von Miller']","['Jodie Sweetin', 'Kim Fields']",False,True,False
+22,8,6,['Jodie Sweetin'],['Jodie Sweetin'],['Antonio Brown'],False,True,False
+22,9,5,"['Antonio Brown', 'Wanya Morris']","['Antonio Brown', 'Wanya Morris']","['Antonio Brown', 'Ginger Zee']",False,True,False
+23,1,13,[],['Rick Perry'],['Rick Perry'],True,False,False
+23,2,13,['Jake T. Austin'],['Rick Perry'],['Rick Perry'],True,False,False
+23,3,12,['Rick Perry'],['Rick Perry'],['Rick Perry'],True,True,True
+23,4,11,"['Babyface', 'Vanilla Ice']","['Babyface', 'Vanilla Ice']","['Babyface', 'Vanilla Ice']",True,True,True
+23,5,9,[],['Amber Rose'],['Amber Rose'],True,False,False
+23,6,9,['Amber Rose'],['Amber Rose'],['Amber Rose'],True,True,True
+23,7,8,['Maureen McCormick'],['Maureen McCormick'],['Maureen McCormick'],True,True,True
+23,8,7,['Ryan Lochte'],['Ryan Lochte'],['Marilu Henner'],False,True,False
+23,9,6,['Marilu Henner'],['Marilu Henner'],['Marilu Henner'],True,True,True
+23,10,5,['Terra Jole'],['Terra Jole'],['Calvin Johnson Jr.'],False,True,False
+24,1,12,[],['Chris Kattan'],['Chris Kattan'],True,False,False
+24,2,12,['Chris Kattan'],['Chris Kattan'],['Chris Kattan'],True,True,True
+24,3,11,['Charo'],['Charo'],['Charo'],True,True,True
+24,4,10,['Mr. T'],['Mr. T'],['Mr. T'],True,True,True
+24,5,9,['Erika Jayne'],['Erika Jayne'],['Erika Jayne'],True,True,True
+24,6,8,['Heather Morris'],['Nick Viall'],['Nick Viall'],True,False,False
+24,7,7,"['Nancy Kerrigan', 'Nick Viall']","['Nick Viall', 'Bonner Bolton']","['Bonner Bolton', 'Nancy Kerrigan']",False,False,False
+24,8,5,['Bonner Bolton'],['Bonner Bolton'],['Bonner Bolton'],True,True,True
+24,9,4,['Simone Biles'],['Simone Biles'],['David Ross'],False,True,False
+25,1,13,[],['Barbara Corcoran'],['Barbara Corcoran'],True,False,False
+25,2,13,"['Debbie Gibson', 'Barbara Corcoran']","['Barbara Corcoran', 'Debbie Gibson']","['Barbara Corcoran', 'Derek Fisher']",False,True,False
+25,3,11,[],['Derek Fisher'],['Sasha Pieterse'],False,False,False
+25,4,11,['Derek Fisher'],['Derek Fisher'],['Derek Fisher'],True,True,True
+25,5,10,['Sasha Pieterse'],['Nick Lachey'],['Nick Lachey'],True,False,False
+25,6,9,['Nick Lachey'],['Nick Lachey'],['Nick Lachey'],True,True,True
+25,7,8,"['Nikki Bella', 'Vanessa Lachey']","['Nikki Bella', 'Vanessa Lachey']","['Nikki Bella', 'Terrell Owens']",False,True,False
+25,8,6,['Terrell Owens'],['Terrell Owens'],['Terrell Owens'],True,True,True
+25,9,5,['Victoria Arlen'],['Victoria Arlen'],['Drew Scott'],False,True,False
+26,1,10,"['Jamie Anderson', 'Johnny Damon']","['Johnny Damon', 'Kareem Abdul-Jabbar']","['Jamie Anderson', 'Johnny Damon']",False,False,True
+26,2,8,"['Arike Ogunbowale', 'Kareem Abdul-Jabbar']","['Kareem Abdul-Jabbar', 'Jennie Finch Daigle']","['Kareem Abdul-Jabbar', 'Jennie Finch Daigle']",True,False,False
+26,3,6,"['Mirai Nagasu', 'Chris Mazdzer', 'Jennie Finch Daigle']","['Jennie Finch Daigle', 'Chris Mazdzer', 'Mirai Nagasu']","['Jennie Finch Daigle', 'Chris Mazdzer', 'Mirai Nagasu']",True,True,True
+27,1,13,['Nikki Glaser'],['Nikki Glaser'],['Nikki Glaser'],True,True,True
+27,2,12,['Danelle Umstead'],['Danelle Umstead'],['Danelle Umstead'],True,True,True
+27,3,11,['Nancy McKeon'],['Nancy McKeon'],['Nancy McKeon'],True,True,True
+27,4,10,['Tinashe'],['Joe Amabile'],['John Schneider'],False,False,False
+27,5,9,[],['Joe Amabile'],['Joe Amabile'],True,False,False
+27,6,9,['Mary Lou Retton'],['John Schneider'],['John Schneider'],True,False,False
+27,7,8,"['DeMarcus Ware', 'John Schneider']","['Joe Amabile', 'DeMarcus Ware']","['Joe Amabile', 'John Schneider']",False,False,False
+27,8,6,"['Joe Amabile', 'Juan Pablo Di Pace']","['Joe Amabile', 'Juan Pablo Di Pace']","['Joe Amabile', 'Bobby Bones']",False,True,False
+28,1,12,[],['Lamar Odom'],['Lamar Odom'],True,False,False
+28,2,12,"['Mary Wilson', 'Ray Lewis']","['Lamar Odom', 'Ray Lewis']","['Lamar Odom', 'Ray Lewis']",True,False,False
+28,3,10,[],['Lamar Odom'],['Lamar Odom'],True,False,False
+28,4,10,['Lamar Odom'],['Lamar Odom'],['Lamar Odom'],True,True,True
+28,5,9,[],['Sean Spicer'],['Sean Spicer'],True,False,False
+28,6,9,['Sailor Brinkley-Cook'],['Sean Spicer'],['Sean Spicer'],True,False,False
+28,7,8,['Karamo Brown'],['Sean Spicer'],['Sean Spicer'],True,False,False
+28,8,7,['Kate Flannery'],['Sean Spicer'],['Sean Spicer'],True,False,False
+28,9,6,['Sean Spicer'],['Sean Spicer'],['Sean Spicer'],True,True,True
+28,10,5,['James Van Der Beek'],['James Van Der Beek'],['James Van Der Beek'],True,True,True
+29,1,15,[],['Charles Oakley'],['Charles Oakley'],True,False,False
+29,2,15,['Charles Oakley'],['Charles Oakley'],['Charles Oakley'],True,True,True
+29,3,14,['Carole Baskin'],['Nelly'],['Nelly'],True,False,False
+29,4,13,['Anne Heche'],['Nelly'],['Nelly'],True,False,False
+29,5,12,['Jesse Metcalfe'],['Jesse Metcalfe'],['Jesse Metcalfe'],True,True,True
+29,6,11,['Veron Davis'],['Skai Jackson'],['Skai Jackson'],True,False,False
+29,7,10,"['Jeannie Mai', 'Monica Aldama']","['Monica Aldama', 'AJ McLean']","['Monica Aldama', 'Kaitlyn Bristowe']",False,False,False
+29,8,8,['Chrishell Stause'],['Nelly'],['Skai Jackson'],False,False,False
+29,9,7,['AJ McLean'],['Nelly'],['AJ McLean'],False,False,True
+29,10,6,"['Johnny Weir', 'Skai Jackson']","['Nelly', 'Skai Jackson']","['Nelly', 'Skai Jackson']",True,False,False
+30,1,15,[],['Martin Kove'],['Martin Kove'],True,False,False
+30,2,15,['Martin Kove'],['Martin Kove'],['Martin Kove'],True,True,True
+30,3,14,['Christine Chiu'],['Cody Rigsby'],['Brian Austin Green'],False,False,False
+30,4,13,"['Matt James', 'Brian Austin Green']","['Brian Austin Green', 'Matt James']","['Brian Austin Green', 'Matt James']",True,True,True
+30,5,11,['Melanie C'],['Iman Shumpert'],['Iman Shumpert'],True,False,False
+30,6,10,['Kenya Moore'],['Kenya Moore'],['Kenya Moore'],True,True,True
+30,7,9,"['Mike ""The Miz"" Mizanin']",['Iman Shumpert'],['Iman Shumpert'],True,False,False
+30,8,8,"['Jimmie Allen', 'Olivia Jade']","['Jimmie Allen', 'Cody Rigsby']","['Jimmie Allen', 'Iman Shumpert']",False,False,False
+30,9,6,"['Melora Hardin', 'Suni Lee']","['Cody Rigsby', 'Suni Lee']","['Cody Rigsby', 'Melora Hardin']",False,False,False
+31,1,16,['Jason Lewis'],['Vinny Guadagnino'],['Jason Lewis'],False,False,True
+31,2,15,['Teresa Giudice'],['Cheryl Ladd'],['Cheryl Ladd'],True,False,False
+31,3,14,['Cheryl Ladd'],['Vinny Guadagnino'],['Cheryl Ladd'],False,False,True
+31,4,13,['Sam Champion'],['Joseph Baena'],['Joseph Baena'],True,False,False
+31,5,12,"['Joseph Baena', 'Selma Blair']","['Vinny Guadagnino', 'Daniel Durant']","['Vinny Guadagnino', 'Joseph Baena']",False,False,False
+31,6,10,['Jessie James Decker'],['Vinny Guadagnino'],['Vinny Guadagnino'],True,False,False
+31,7,9,['Jordin Sparks'],['Vinny Guadagnino'],['Vinny Guadagnino'],True,False,False
+31,8,8,"[""Heidi D'Amelio"", 'Vinny Guadagnino']","['Vinny Guadagnino', 'Daniel Durant']","['Vinny Guadagnino', ""Heidi D'Amelio""]",False,False,True
+31,9,6,"['Daniel Durant', 'Trevor Donovan']","['Daniel Durant', 'Trevor Donovan']","['Trevor Donovan', 'Daniel Durant']",True,True,True
+32,1,14,['Matt Walsh'],['Matt Walsh'],['Matt Walsh'],True,True,True
+32,2,13,['Jamie Lynn Spears'],['Mauricio Umansky'],['Mauricio Umansky'],True,False,False
+32,3,12,['Tyson Beckford'],['Tyson Beckford'],['Tyson Beckford'],True,True,True
+32,4,11,['Adrian Peterson'],['Alyson Hannigan'],['Alyson Hannigan'],True,False,False
+32,5,10,['Mira Sorvino'],['Harry Jowsey'],['Mira Sorvino'],False,False,True
+32,6,9,['Mauricio Umansky'],['Alyson Hannigan'],['Alyson Hannigan'],True,False,False
+32,7,8,['Lele Pons'],['Barry Williams'],['Barry Williams'],True,False,False
+32,8,7,['Barry Williams'],['Harry Jowsey'],['Harry Jowsey'],True,False,False
+32,9,6,['Harry Jowsey'],['Harry Jowsey'],['Harry Jowsey'],True,True,True
+32,10,5,[],['Alyson Hannigan'],['Alyson Hannigan'],True,False,False
+33,1,13,[],['Eric Roberts'],['Eric Roberts'],True,False,False
+33,2,13,"['Anna Delvey', 'Tori Spelling']","['Eric Roberts', 'Reginald VelJohnson']","['Eric Roberts', 'Reginald VelJohnson']",True,False,False
+33,3,11,"['Reginald VelJohnson', 'Eric Roberts']","['Reginald VelJohnson', 'Eric Roberts']","['Eric Roberts', 'Reginald VelJohnson']",True,True,True
+33,4,9,['Brooks Nader'],['Phaedra Parks'],['Dwight Howard\xa0'],False,False,False
+33,5,8,['Phaedra Parks'],['Phaedra Parks'],['Phaedra Parks'],True,True,True
+33,6,7,['Jenn Tran'],['Jenn Tran'],['Stephen Nedoroscik'],False,True,False
+33,7,6,['Dwight Howard\xa0'],['Dwight Howard\xa0'],['Dwight Howard\xa0'],True,True,True
+33,8,5,[],['Danny Amendola'],['Danny Amendola'],True,False,False
+34,1,14,[],['Corey Feldman'],['Corey Feldman'],True,False,False
+34,2,14,"['Corey Feldman', 'Baron Davis']","['Corey Feldman', 'Andy Richter']","['Corey Feldman', 'Andy Richter']",True,False,False
+34,3,12,['Lauren Jauregui'],['Lauren Jauregui'],['Lauren Jauregui'],True,True,True
+34,4,11,['Hilaria Baldwin'],['Andy Richter'],['Andy Richter'],True,False,False
+34,5,10,[],['Andy Richter'],['Andy Richter'],True,False,False
+34,6,10,['Scott Hoying'],['Andy Richter'],['Andy Richter'],True,False,False
+34,7,9,['Jen Affleck'],['Andy Richter'],['Andy Richter'],True,False,False
+34,8,8,['Danielle Fishel'],['Andy Richter'],['Andy Richter'],True,False,False
+34,9,7,['Andy Richter'],['Andy Richter'],['Andy Richter'],True,True,True
+34,10,6,['Whitney Leavitt'],['Elaine Hendrix'],['Elaine Hendrix'],True,False,False

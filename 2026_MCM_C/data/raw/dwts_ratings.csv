@@ -1,0 +1,495 @@
+season,week,episode,title,air_date,viewers_millions,wiki_url
+1,1,1,"""Episode 101""",2005/6/1,13.48,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_1
+1,2,2,"""Episode 102""",2005/6/8,15.09,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_1
+1,3,3,"""Episode 103""",2005/6/15,15.67,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_1
+1,4,4,"""Episode 104""",2005/6/22,15.52,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_1
+1,5,5,"""Episode 105""",2005/6/29,18.59,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_1
+1,6,6,"""Episode 106""",2005/7/6,22.36,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_1
+1,6,6,"""Dance-Off""",2005/9/20,10.91,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_1
+1,6,6,"""Dance-Off Results Show""",2005/9/22,10.48,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_1
+2,1,1,"""Episode 201""",2006/1/5,17.46,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_2
+2,1,2,"""Result Show 201A""",2006/1/6,12.88,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_2
+2,2,3,"""Episode 202""",2006/1/12,17.36,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_2
+2,2,4,"""Result Show 202A""",2006/1/13,13.66,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_2
+2,3,5,"""Episode 203""",2006/1/19,18.98,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_2
+2,3,6,"""Result Show 203A""",2006/1/20,15.44,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_2
+2,4,7,"""Episode 204""",2006/1/26,19.37,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_2
+2,4,8,"""Result Show 204A""",2006/1/27,14,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_2
+2,5,9,"""Episode 205""",2006/2/2,18.83,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_2
+2,5,10,"""Result Show 205A""",2006/2/3,16.04,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_2
+2,6,11,"""Episode 206""",2006/2/9,19.96,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_2
+2,6,12,"""Result Show 206A""",2006/2/10,14.59,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_2
+2,7,13,"""Episode 207""",2006/2/16,19.26,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_2
+2,7,14,"""Result Show 207A""",2006/2/17,15.75,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_2
+2,8,15,"""Episode 208""",2006/2/23,17.7,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_2
+2,8,16,"""Episode 208A""",2006/2/26,27.23,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_2
+3,1,1,"""Episode 301""",2006/9/12,20.22,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_3
+3,1,2,"""Episode 301A""",2006/9/13,16.3,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_3
+3,2,3,"""Episode 302""",2006/9/19,17.92,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_3
+3,2,4,"""Episode 302A""",2006/9/20,14.79,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_3
+3,3,5,"""Episode 303""",2006/9/26,17.91,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_3
+3,3,6,"""Episode 303A""",2006/9/27,15.81,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_3
+3,4,7,"""Episode 304""",2006/10/3,18.38,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_3
+3,4,8,"""Episode 304A""",2006/10/4,17.49,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_3
+3,5,9,"""Episode 305""",2006/10/10,20.1,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_3
+3,5,10,"""Episode 305A""",2006/10/11,18.21,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_3
+3,6,11,"""Episode 306""",2006/10/17,21.25,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_3
+3,6,12,"""Episode 306A""",2006/10/18,19.23,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_3
+3,7,13,"""Episode 307""",2006/10/24,20.69,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_3
+3,7,14,"""Episode 307A""",2006/10/25,20.02,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_3
+3,8,15,"""Episode 308""",2006/10/31,20.51,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_3
+3,8,16,"""Episode 308A""",2006/11/1,19.22,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_3
+3,9,17,"""Episode 309""",2006/11/7,21.98,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_3
+3,9,18,"""Episode 309A""",2006/11/8,20.68,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_3
+3,10,19,"""Episode 310""",2006/11/14,26.8,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_3
+3,10,20,"""Episode 310A""",2006/11/15,27.51,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_3
+4,1,1,"""Episode 401""",2007/3/19,21.8,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_4
+4,2,2,"""Episode 402""",2007/3/26,20.42,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_4
+4,2,3,"""Episode 402A""",2007/3/27,17.93,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_4
+4,3,4,"""Episode 403""",2007/4/2,18.24,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_4
+4,3,5,"""Episode 403A""",2007/4/3,14.99,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_4
+4,4,6,"""Episode 404""",2007/4/9,18.84,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_4
+4,4,7,"""Episode 404A""",2007/4/10,17.32,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_4
+4,5,8,"""Episode 405""",2007/4/16,18.87,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_4
+4,5,9,"""Episode 405A""",2007/4/17,16.54,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_4
+4,6,10,"""Episode 406""",2007/4/23,18.87,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_4
+4,6,11,"""Episode 406A""",2007/4/24,16.56,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_4
+4,7,12,"""Episode 407""",2007/4/30,18.97,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_4
+4,7,13,"""Episode 407A""",2007/5/1,16.26,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_4
+4,8,14,"""Episode 408""",2007/5/7,19.44,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_4
+4,8,15,"""Episode 408A""",2007/5/8,16.86,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_4
+4,9,16,"""Episode 409""",2007/5/14,19.58,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_4
+4,9,17,"""Episode 409A""",2007/5/15,18.44,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_4
+4,10,18,"""Episode 410""",2007/5/21,20.19,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_4
+4,10,19,"""Episode 410A""",2007/5/22,22.96,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_4
+5,1,1,"""Episode 501A""",2007/9/24,21.25,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_5
+5,1,2,"""Episode 501B""",2007/9/25,18.5,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_5
+5,1,3,"""Episode 501C""",2007/9/26,16.81,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_5
+5,2,4,"""Episode 502""",2007/10/1,20.21,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_5
+5,2,5,"""Episode 502A""",2007/10/2,18.5,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_5
+5,3,6,"""Episode 503""",2007/10/8,19.62,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_5
+5,3,7,"""Episode 503A""",2007/10/9,16.36,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_5
+5,4,8,"""Episode 504""",2007/10/15,19.4,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_5
+5,4,9,"""Episode 504A""",2007/10/16,17.3,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_5
+5,5,10,"""Episode 505""",2007/10/22,21.37,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_5
+5,5,11,"""Episode 505A""",2007/10/23,18.06,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_5
+5,6,12,"""Episode 506""",2007/10/29,21.43,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_5
+5,6,13,"""Episode 506A""",2007/10/30,18.86,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_5
+5,7,14,"""Episode 507""",2007/11/5,20.47,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_5
+5,7,15,"""Episode 507A""",2007/11/6,17.06,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_5
+5,8,16,"""Episode 508""",2007/11/12,21.81,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_5
+5,8,17,"""Episode 508A""",2007/11/13,17.59,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_5
+5,9,18,"""Episode 509""",2007/11/19,22.85,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_5
+5,9,19,"""Episode 509A""",2007/11/20,20.95,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_5
+5,10,20,"""Episode 510""",2007/11/26,24.23,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_5
+5,10,21,"""Episode 510A""",2007/11/27,24.87,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_5
+6,1,1,"""Episode 601""",2008/3/17,21.15,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_6
+6,1,2,"""Episode 601A""",2008/3/18,17.02,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_6
+6,2,3,"""Episode 602""",2008/3/24,20.51,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_6
+6,2,4,"""Episode 602A""",2008/3/25,17.49,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_6
+6,3,5,"""Episode 603""",2008/3/31,20.56,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_6
+6,3,6,"""Episode 603A""",2008/4/1,17.28,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_6
+6,4,7,"""Episode 604""",2008/4/7,19.68,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_6
+6,4,8,"""Episode 604A""",2008/4/8,17.02,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_6
+6,5,9,"""Episode 605""",2008/4/14,17.2,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_6
+6,5,10,"""Episode 605A""",2008/4/15,15.42,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_6
+6,6,11,"""Episode 606""",2008/4/21,18.04,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_6
+6,6,12,"""Episode 606A""",2008/4/22,17.97,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_6
+6,7,13,"""Episode 607""",2008/4/28,18.22,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_6
+6,7,14,"""Episode 607A""",2008/4/29,17.06,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_6
+6,8,15,"""Episode 608""",2008/5/5,18.1,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_6
+6,8,16,"""Episode 608A""",2008/5/6,18.38,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_6
+6,9,17,"""Episode 609""",2008/5/12,18.47,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_6
+6,9,18,"""Episode 609A""",2008/5/13,16.99,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_6
+6,10,19,"""Episode 610""",2008/5/19,19.22,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_6
+6,10,20,"""Episode 610A""",2008/5/20,20.12,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_6
+7,1,1,"""Episode 701""",2008/9/22,21.34,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_7
+7,1,2,"""Episode 701A""",2008/9/23,18.3,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_7
+7,1,3,"""Episode 701B""",2008/9/24,15.87,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_7
+7,2,4,"""Episode 702""",2008/9/29,18.88,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_7
+7,2,5,"""Episode 702A""",2008/9/30,15.49,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_7
+7,3,6,"""Episode 703""",2008/10/6,18.59,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_7
+7,3,7,"""Episode 703A""",2008/10/7,15.05,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_7
+7,4,8,"""Episode 704""",2008/10/13,17.76,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_7
+7,4,9,"""Episode 704A""",2008/10/14,14.82,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_7
+7,5,10,"""Episode 705""",2008/10/20,18.5,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_7
+7,5,11,"""Episode 705A""",2008/10/21,16.35,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_7
+7,6,12,"""Episode 706""",2008/10/27,18.88,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_7
+7,6,13,"""Episode 706A""",2008/10/28,17.44,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_7
+7,7,14,"""Episode 707""",2008/11/3,17.09,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_7
+7,7,15,"""Episode 707A""",2008/11/5,15.85,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_7
+7,8,16,"""Episode 708""",2008/11/10,18.69,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_7
+7,8,17,"""Episode 708A""",2008/11/11,16.52,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_7
+7,9,18,"""Episode 709""",2008/11/17,19.63,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_7
+7,9,19,"""Episode 709A""",2008/11/18,17.59,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_7
+7,10,20,"""Episode 710""",2008/11/24,21.09,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_7
+7,10,21,"""Episode 710A""",2008/11/25,20.65,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_7
+8,1,1,"""Episode 801""",2009/3/9,22.83,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_8
+8,2,2,"""Episode 802""",2009/3/16,21.22,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_8
+8,2,3,"""Episode 802A""",2009/3/17,12.74,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_8
+8,3,4,"""Episode 803""",2009/3/23,20.34,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_8
+8,3,5,"""Episode 803A""",2009/3/24,16.12,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_8
+8,4,6,"""Episode 804""",2009/3/30,20.48,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_8
+8,4,7,"""Episode 804A""",2009/3/31,13.51,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_8
+8,5,8,"""Episode 805""",2009/4/6,19.88,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_8
+8,5,9,"""Episode 805A""",2009/4/7,14.56,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_8
+8,6,10,"""Episode 806""",2009/4/13,19.46,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_8
+8,6,11,"""Episode 806A""",2009/4/14,15.24,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_8
+8,7,12,"""Episode 807""",2009/4/20,20.53,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_8
+8,7,13,"""Episode 807A""",2009/4/21,14.72,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_8
+8,8,14,"""Episode 808""",2009/4/27,19.23,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_8
+8,8,15,"""Episode 808A""",2009/4/28,14.72,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_8
+8,9,16,"""Episode 809""",2009/5/4,20.28,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_8
+8,9,17,"""Episode 809A""",2009/5/5,14.56,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_8
+8,10,18,"""Episode 810""",2009/5/11,18.55,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_8
+8,10,19,"""Episode 810A""",2009/5/12,14.06,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_8
+8,11,20,"""Episode 811""",2009/5/18,19.17,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_8
+8,11,21,"""Episode 811A""",2009/5/19,20.31,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_8
+9,1,1,"""Episode 901""",2009/9/21,17.79,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_9
+9,1,2,"""Episode 901A""",2009/9/22,15.37,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_9
+9,1,3,"""Episode 901B""",2009/9/23,15.36,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_9
+9,2,4,"""Episode 902""",2009/9/28,17.03,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_9
+9,2,5,"""Episode 902A""",2009/9/29,13.02,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_9
+9,3,6,"""Episode 903""",2009/10/5,16.35,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_9
+9,3,7,"""Episode 903A""",2009/10/6,12.42,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_9
+9,4,8,"""Episode 904""",2009/10/12,16.79,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_9
+9,4,9,"""Episode 904A""",2009/10/13,13.95,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_9
+9,5,10,"""Episode 905""",2009/10/19,16.82,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_9
+9,5,11,"""Episode 905A""",2009/10/20,14.92,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_9
+9,6,12,"""Episode 906""",2009/10/26,17.38,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_9
+9,6,13,"""Episode 906A""",2009/10/27,15.2,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_9
+9,7,14,"""Episode 907""",2009/11/2,16.69,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_9
+9,7,15,"""Episode 907A""",2009/11/3,15.05,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_9
+9,8,16,"""Episode 908""",2009/11/9,17.62,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_9
+9,8,17,"""Episode 908A""",2009/11/10,16.23,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_9
+9,9,18,"""Episode 909""",2009/11/16,18.84,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_9
+9,9,19,"""Episode 909A""",2009/11/17,16.02,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_9
+9,10,20,"""Episode 910""",2009/11/23,20.41,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_9
+9,10,21,"""Episode 910A""",2009/11/24,19.29,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_9
+10,1,1,"""Week 1""",2010/3/22,24.19,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_10
+10,2,2,"""Week 2""",2010/3/29,22.97,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_10
+10,2,3,"""Week 2: Results""",2010/3/30,14.28,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_10
+10,3,4,"""Week 3""",2010/4/5,21.21,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_10
+10,3,5,"""Week 3: Results""",2010/4/6,12.44,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_10
+10,4,6,"""Week 4""",2010/4/12,20.56,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_10
+10,4,7,"""Week 4: Results""",2010/4/13,13.6,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_10
+10,5,8,"""Week 5""",2010/4/19,21.07,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_10
+10,5,9,"""Week 5: Results""",2010/4/20,13.56,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_10
+10,6,10,"""Week 6""",2010/4/26,20.4,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_10
+10,6,11,"""Week 6: Results""",2010/4/27,12.39,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_10
+10,7,12,"""Week 7""",2010/5/3,19.64,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_10
+10,7,13,"""Week 7: Results""",2010/5/4,12.04,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_10
+10,8,14,"""Week 8""",2010/5/10,19.16,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_10
+10,8,15,"""Week 8: Results""",2010/5/11,12.52,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_10
+10,9,16,"""Week 9""",2010/5/17,19.04,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_10
+10,9,17,"""Week 9: Results""",2010/5/18,13.19,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_10
+10,10,18,"""Week 10""",2010/5/24,19.36,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_10
+10,10,19,"""Week 10: Results""",2010/5/25,18.4,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_10
+11,1,1,,,21,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_11
+11,2,2,,,21.341,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_11
+11,3,3,,,19.889,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_11
+11,4,4,,,19.526,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_11
+11,5,5,,,19.33,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_11
+11,6,6,,,20.412,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_11
+11,7,7,,,19.934,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_11
+11,8,8,,,19.952,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_11
+11,9,9,,,20.679,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_11
+11,10,10,,,23.702,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_11
+12,1,2011-03-21,20.015,1.2109462881862316
+12,2,2011-03-28,18.3855,0.8904046748584986
+12,3,2011-04-04,16.867277777777776,0.5917526954162602
+12,4,2011-04-11,15.266333333333332,0.27682829218195937
+12,5,2011-04-18,17.931666666666665,0.8011303767004316
+12,6,2011-04-25,18.887666666666668,0.9891867021630358
+12,7,2011-05-02,17.75033333333333,0.7654599997647074
+12,8,2011-05-09,18.811555555555557,0.9742147608634214
+12,9,2011-05-16,18.658944444444447,0.9441943792940486
+12,10,2011-05-23,21.576,1.5180131543443114
+13,1,1,,2011/9/19,19.03,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_13
+13,1,1,,2011/9/20,10.97,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_13
+13,1,1,,2011/9/20,14.79,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_13
+13,2,2,,2011/9/26,16.23,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_13
+13,2,2,,2011/9/27,9.49,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_13
+13,2,2,,2011/9/27,14.39,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_13
+13,3,3,,2011/10/3,16.4,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_13
+13,3,3,,2011/10/4,9.11,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_13
+13,3,3,,2011/10/4,14.8,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_13
+13,4,4,,2011/10/10,16.3,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_13
+13,4,4,,2011/10/11,16.6,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_13
+13,5,5,,2011/10/17,17.47,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_13
+13,5,5,,2011/10/18,13.5,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_13
+13,6,6,,2011/10/24,16.99,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_13
+13,6,6,,2011/10/25,14.1,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_13
+13,7,7,,2011/10/31,16.3,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_13
+13,7,7,,2011/11/1,15.21,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_13
+13,8,8,,2011/11/7,18.03,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_13
+13,8,8,,2011/11/8,14.8,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_13
+13,9,9,,2011/11/14,18.5,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_13
+13,9,9,,2011/11/15,15.15,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_13
+13,10,10,,2011/11/21,19.61,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_13
+13,10,10,,2011/11/22,19.45,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_13
+14,1,3,,2012/5/21,16.84,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_14
+14,1,3,,2012/5/22,17.75,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_14
+14,2,4,,2012/5/14,15.79,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_14
+14,2,4,,2012/5/15,13.23,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_14
+14,3,6,,2012/5/7,16.37,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_14
+14,3,6,,2012/5/8,13.71,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_14
+14,4,7,,2012/4/30,16.2,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_14
+14,4,7,,2012/5/1,13.87,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_14
+14,5,8,,2012/4/23,17.62,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_14
+14,5,8,,2012/4/24,14.54,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_14
+14,6,9,,2012/4/16,16.65,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_14
+14,6,9,,2012/4/17,14.17,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_14
+14,7,10,,2012/4/9,16.39,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_14
+14,7,10,,2012/4/10,13.39,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_14
+14,8,11,,2012/4/2,16.87,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_14
+14,8,11,,2012/4/3,15.61,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_14
+14,9,12,,2012/3/19,18.79,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_14
+14,9,12,,2012/3/26,17.96,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_14
+14,10,12,,2012/3/27,15.74,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_14
+15,1,1,,2012/9/24,14.11,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_15
+15,1,1,,2012/9/25,11.79,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_15
+15,1,1,,2012/10/22,13.27,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_15
+15,2,2,,2012/10/1,12.38,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_15
+15,2,2,,2012/10/2,12.03,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_15
+15,2,2,,2012/10/23,12.9,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_15
+15,3,3,,2012/10/8,13.55,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_15
+15,3,3,,2012/10/9,13.33,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_15
+15,4,4,,2012/10/15,13.64,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_15
+15,4,4,,2012/10/16,12.92,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_15
+15,6,6,,2012/10/29,13.9,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_15
+15,6,6,,2012/10/30,11.49,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_15
+15,7,7,,2012/11/5,13.48,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_15
+15,8,8,,2012/11/12,13.79,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_15
+15,8,8,,2012/11/13,12.11,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_15
+15,9,9,,2012/11/19,14.28,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_15
+15,9,9,,2012/11/20,13.01,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_15
+15,10,10,,2012/11/26,16.3,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_15
+15,10,10,,2012/11/27,16.73,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_15
+16,1,1,,2013/3/18,17.06,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_16
+16,1,1,,2013/3/19,9.76,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_16
+16,2,2,,2013/3/25,14.47,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_16
+16,2,2,,2013/3/26,13.43,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_16
+16,3,3,,2013/4/1,13.91,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_16
+16,3,3,,2013/4/2,13.98,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_16
+16,4,4,,2013/4/8,13.15,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_16
+16,4,4,,2013/4/9,12.13,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_16
+16,5,5,,2013/4/15,13.4,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_16
+16,5,5,,2013/4/16,12.73,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_16
+16,6,6,,2013/4/22,13.77,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_16
+16,6,6,,2013/4/23,12.65,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_16
+16,7,7,,2013/4/29,13.45,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_16
+16,7,7,,2013/4/30,10.89,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_16
+16,8,8,,2013/5/6,13.12,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_16
+16,8,8,,2013/5/7,10.79,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_16
+16,9,9,,2013/5/13,13.33,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_16
+16,9,9,,2013/5/14,11.87,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_16
+16,10,10,,2013/5/20,14.97,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_16
+16,10,10,,2013/5/21,15.2,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_16
+17,1,1,,2013/9/16,16.04,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_17
+17,1,1,,2013/11/25,14.61,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_17
+17,2,2,,2013/9/23,13.57,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_17
+17,2,2,,2013/11/26,14.75,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_17
+17,3,3,,2013/9/30,13.1,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_17
+17,4,4,,2013/10/7,13,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_17
+17,5,5,,2013/10/14,12.99,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_17
+17,6,6,,2013/10/21,13.35,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_17
+17,7,7,,2013/10/28,13.28,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_17
+17,8,8,,2013/11/4,13.72,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_17
+17,9,9,,2013/11/11,12.57,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_17
+17,10,10,,2013/11/18,13.8,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_17
+18,1,1,,2014/3/17,15.44,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_18
+18,2,2,,2014/3/24,14.65,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_18
+18,3,3,,2014/3/31,14.1,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_18
+18,4,4,,2014/4/7,14.47,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_18
+18,5,5,,2014/4/14,14.78,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_18
+18,6,6,,2014/4/21,14.06,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_18
+18,7,7,,2014/4/28,15.88,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_18
+18,8,8,,2014/5/5,13.12,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_18
+18,9,9,,2014/5/12,14.36,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_18
+18,10,10,,2014/5/19,15.66,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_18
+18,10,10,,2014/5/20,11.64,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_18
+18,10,10,,2014/5/20,15.07,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_18
+19,1,1,,2014/9/15,13.64,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_19
+19,1,1,,2014/9/16,12.68,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_19
+19,2,2,,2014/9/22,12.76,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_19
+19,2,2,,2014/9/23,9.96,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_19
+19,3,3,,2014/9/29,12.5,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_19
+19,4,4,,2014/10/6,12.74,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_19
+19,5,5,,2014/10/13,12.74,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_19
+19,6,6,,2014/10/20,12.58,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_19
+19,7,7,,2014/10/27,12.62,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_19
+19,8,8,,2014/11/3,13.09,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_19
+19,9,9,,2014/11/10,13.3,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_19
+19,10,10,,2014/11/17,14.29,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_19
+19,11,11,,2014/11/24,14.87,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_19
+19,11,11,,2014/11/25,11.31,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_19
+19,11,11,,2014/11/25,15.98,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_19
+20,1,1,,2015/3/16,14.16,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_20
+20,2,2,,2015/3/23,13.85,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_20
+20,3,3,,2015/3/30,13.76,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_20
+20,4,4,,2015/4/6,13.75,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_20
+20,5,5,,2015/4/13,13.89,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_20
+20,6,6,,2015/4/20,13.42,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_20
+20,7,7,,2015/4/27,13.22,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_20
+20,8,8,,2015/5/4,12.43,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_20
+20,8,8,,2015/5/5,10.29,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_20
+20,9,9,,2015/5/11,13.48,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_20
+20,9,9,,2015/5/12,10.16,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_20
+20,10,10,,2015/4/28,10.07,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_20
+20,10,10,,2015/5/18,14.35,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_20
+20,10,10,,2015/5/19,13.49,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_20
+21,1,1,,2015/9/14,13.13,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_21
+21,1,2,,2015/9/15,5.7,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_21
+21,2,3,,2015/9/21,11.46,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_21
+21,2,4,,2015/9/22,9.58,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_21
+21,3,5,,2015/9/28,11.04,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_21
+21,4,6,,2015/10/5,11.82,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_21
+21,5,7,,2015/10/12,11.64,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_21
+21,6,8,,2015/10/19,12.5,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_21
+21,7,9,,2015/10/26,11.86,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_21
+21,8,10,,2015/11/2,12.09,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_21
+21,9,11,,2015/11/9,12.63,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_21
+21,10,12,,2015/11/16,12.35,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_21
+21,11,13,,2015/11/23,13.29,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_21
+21,11,14,,2015/11/24,13.49,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_21
+22,1,1,,2016/3/21,12.46,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_22
+22,2,2,,2016/3/28,11.97,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_22
+22,3,3,,2016/4/4,11.72,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_22
+22,4,4,,2016/4/11,12.51,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_22
+22,5,5,,2016/4/18,10.95,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_22
+22,6,6,,2016/4/25,11.75,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_22
+22,7,7,,2016/5/2,11.81,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_22
+22,8,8,,2016/5/9,11.33,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_22
+22,9,9,,2016/5/16,11.64,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_22
+22,10,10,,2016/5/23,12.34,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_22
+22,10,11,,2016/5/24,10.49,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_22
+23,1,1,,2016/9/12,12.19,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_23
+23,2,2,,2016/9/19,10.71,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_23
+23,2,3,,2016/9/20,8.6,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_23
+23,3,4,,2016/9/26,10.83,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_23
+23,3,5,,2016/9/27,8.03,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_23
+23,4,6,,2016/10/3,10.73,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_23
+23,4,7,,2016/10/4,9.12,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_23
+23,5,8,,2016/10/10,10.43,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_23
+23,6,9,,2016/10/17,10.55,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_23
+23,7,10,,2016/10/24,11.03,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_23
+23,8,11,,2016/10/31,10.39,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_23
+23,9,12,,2016/11/7,10.84,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_23
+23,10,13,,2016/11/14,11.34,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_23
+23,11,14,,2016/11/21,11.97,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_23
+23,11,15,,2016/11/22,10.97,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_23
+24,1,1,,2017/3/20,12.09,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_24
+24,2,2,,2017/3/27,11.12,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_24
+24,3,3,,2017/4/3,10.47,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_24
+24,4,4,,2017/4/10,10.31,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_24
+24,5,5,,2017/4/17,11.18,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_24
+24,6,6,,2017/4/24,10.35,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_24
+24,7,7,,2017/5/1,10.31,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_24
+24,8,8,,2017/5/8,9.95,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_24
+24,9,9,,2017/5/15,10.07,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_24
+24,10,10,,2017/5/22,10.54,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_24
+24,10,11,,2017/5/23,8.91,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_24
+25,1,1,"""Week 1: Premiere""",2017/9/18,10.71,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_25
+25,2,2,"""Week 2: Ballroom Night (Night 1)""",2017/9/25,8.67,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_25
+25,2,3,"""Week 2: Latin Night (Night 2)""",2017/9/26,7.22,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_25
+25,3,4,"""Week 3: Guilty Pleasures Night""",2017/10/2,9.06,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_25
+25,4,5,"""Week 4: Most Memorable Year Night""",2017/10/9,9.25,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_25
+25,5,6,"""Week 5: Disney Night""",2017/10/16,9.76,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_25
+25,6,7,"""Week 6: A Night at the Movies""",2017/10/23,9.15,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_25
+25,7,8,"""Week 7: Halloween Night""",2017/10/30,9.93,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_25
+25,8,9,"""Week 8: Quarterfinals""",2017/11/6,9.3,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_25
+25,9,10,"""Week 9: Semifinals""",2017/11/13,9.88,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_25
+25,10,11,"""Week 10: Finals (Night 1)""",2017/11/20,10.08,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_25
+25,10,12,"""Week 10: Finals (Night 2)""",2017/11/21,9.2,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_25
+26,1,1,"""Week 1: Premiere""",2018/4/30,8.48,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_26
+26,2,2,"""Week 2""",2018/5/7,7.73,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_26
+26,3,3,"""Week 3: MVP Night (Semifinals)""",2018/5/14,7.68,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_26
+26,4,4,"""Week 4: The Finals""",2018/5/21,8.77,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_26
+27,1,1,"""Premiere (Night 1)""",2018/9/24,7.68,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_27
+27,1,2,"""Premiere (Night 2)""",2018/9/25,6.55,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_27
+27,2,3,"""New York City Night""",2018/10/1,7.06,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_27
+27,2,4,"""Las Vegas Night""",2018/10/2,6.1,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_27
+27,3,5,"""Most Memorable Year Night""",2018/10/8,7.22,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_27
+27,4,6,"""Trio Night""",2018/10/15,6.89,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_27
+27,5,7,"""Disney Night""",2018/10/22,7.27,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_27
+27,6,8,"""Halloween Night""",2018/10/29,7.25,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_27
+27,7,9,"""Country Night""",2018/11/5,7.1,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_27
+27,8,10,"""Semi-Finals""",2018/11/12,7.29,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_27
+27,9,11,"""Finale""",2018/11/19,7.9,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_27
+28,1,1,"""2019 Season Premiere""",2019/9/16,8.07,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_28
+28,2,2,"""First Elimination""",2019/9/23,6.4,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_28
+28,3,3,"""Movie Night""",2019/9/30,6.58,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_28
+28,4,4,"""Top 10""",2019/10/7,6.4,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_28
+28,5,5,"""Disney Night""",2019/10/14,6.61,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_28
+28,6,6,"""Week 6""",2019/10/21,6.28,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_28
+28,7,7,"""Halloween Night""",2019/10/28,6.4,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_28
+28,8,8,"""Dance-Off Week""",2019/11/4,6.2,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_28
+28,9,9,"""Boy Band & Girl Group Night""",2019/11/11,6.75,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_28
+28,10,10,"""Semi-Finals""",2019/11/18,6.63,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_28
+28,11,11,"""Finale""",2019/11/25,7.79,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_28
+29,1,1,"""2020 Premiere""",2020/9/14,8.12,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_29
+29,2,2,"""First Elimination""",2020/9/22,6.09,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_29
+29,3,3,"""Disney Night""",2020/9/28,6.87,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_29
+29,4,4,"""Top 13""",2020/10/5,5.84,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_29
+29,5,5,"""'80s Night""",2020/10/12,6.26,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_29
+29,6,6,"""Top 11""",2020/10/19,5.75,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_29
+29,7,7,"""Villains Night""",2020/10/26,5.48,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_29
+29,8,8,"""Double Elimination Night �?Use Your Vote!""",2020/11/2,5.55,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_29
+29,9,9,"""Icons Night""",2020/11/9,5.97,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_29
+29,10,10,"""Semi-Finals""",2020/11/16,5.75,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_29
+29,11,11,"""Finale""",2020/11/23,6.41,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_29
+30,1,1,"""Season 30 Premiere""",2021/9/20,5.47,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_30
+30,2,2,"""First Elimination""",2021/9/27,4.88,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_30
+30,3,3,"""Britney Night""",2021/10/4,4.74,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_30
+30,4,4,"""Disney Week: Heroes Night""",2021/10/11,4.61,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_30
+30,4,5,"""Disney Week: Villains Night""",2021/10/12,4.32,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_30
+30,5,6,"""Grease Night""",2021/10/18,5.02,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_30
+30,6,7,"""Horror Night""",2021/10/25,4.86,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_30
+30,7,8,"""Queen Night""",2021/11/1,4.79,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_30
+30,8,9,"""Janet Jackson Night""",2021/11/8,4.72,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_30
+30,9,10,"""Semi-Finals""",2021/11/15,4.81,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_30
+30,10,11,"""Finale""",2021/11/22,5.64,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_30
+31,1,2022-09-19,5.125,-1.7180899943850743
+31,2,2022-09-26,4.730555555555556,-1.795681806959719
+31,3,2022-10-03,4.879444444444445,-1.7663936298188672
+31,4,2022-10-10,4.631666666666667,-1.8151344022249118
+31,5,2022-10-17,4.6850000000000005,-1.804643114890875
+31,6,2022-10-24,4.873888888888889,-1.767486472249496
+31,7,2022-10-31,4.925,-1.7574323218877113
+31,8,2022-11-07,5.153333333333332,-1.7125164979888676
+31,9,2022-11-14,4.983333333333333,-1.7459574763661088
+31,10,2022-11-21,5.57,-1.6305533156917076
+32,1,1,"""Premiere Night""",2023/9/26,4.78,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_32
+32,2,2,"""Latin Night""",2023/10/3,4.53,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_32
+32,3,3,"""Motown Night""",2023/10/10,5.13,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_32
+32,4,4,"""Disney100 Night""",2023/10/17,4.76,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_32
+32,5,5,"""Most Memorable Year""",2023/10/24,4.73,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_32
+32,6,6,"""Monster Night""",2023/10/31,4.75,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_32
+32,7,7,"""Music Video Night""",2023/11/7,4.87,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_32
+32,8,8,"""Whitney Houston Night""",2023/11/14,5.12,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_32
+32,9,9,"""A Celebration of Taylor Swift""",2023/11/21,5.7,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_32
+32,10,10,"""Semi-Finals""",2023/11/28,5.1,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_32
+32,11,11,"""Finale""",2023/12/5,5.5,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_32
+33,1,1,"""Premiere""",2024/9/17,4.97,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_33
+33,2,2,"""Oscars Night""",2024/9/24,4.89,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_33
+33,3,3,"""Soul Train Night""",2024/10/7,3.98,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_33
+33,3,4,"""Hair Metal Night""",2024/10/8,4.52,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_33
+33,4,5,"""Dedication Night""",2024/10/15,4.4,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_33
+33,5,6,"""Disney Night""",2024/10/22,4.85,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_33
+33,6,7,"""Halloween Nightmares Night""",2024/10/29,4.47,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_33
+33,7,8,"""500th Episode""",2024/11/12,5.13,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_33
+33,8,9,"""Semi-Finals""",2024/11/19,5.19,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_33
+33,9,10,"""Finale""",2024/11/26,6.36,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_33
+34,1,1,"""Premiere""",2025/9/16,5.28,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_34
+34,2,2,"""One-Hit Wonders Night""",2025/9/23,5.46,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_34
+34,3,3,"""TikTok Night""",2025/9/30,5.83,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_34
+34,4,4,"""Disney Night""",2025/10/7,5.88,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_34
+34,5,5,"""Dedication Night""",2025/10/14,5.98,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_34
+34,6,6,"""Wicked Night""",2025/10/21,6.63,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_34
+34,7,7,"""Halloween Night""",2025/10/28,6.74,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_34
+34,8,8,"""Rock & Roll Hall of Fame Night""",2025/11/4,6.3,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_34
+34,9,9,"""20th Birthday Party""",2025/11/11,6.67,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_34
+34,10,10,"""Prince Night (Semi-Finals)""",2025/11/18,7.22,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_34
+34,11,11,"""Finale""",2025/11/25,9.43,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_34
+34,11,11,"""Dancing with the Holidays""",2025/12/2,5.19,https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_34

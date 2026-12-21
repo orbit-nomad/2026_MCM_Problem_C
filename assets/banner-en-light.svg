@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="2026 MCM Problem C — Votes Unseen">
+  <defs>
+    <linearGradient id="mcmBgL" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F8FAFD"/>
+      <stop offset="52%" stop-color="#EEF3FC"/>
+      <stop offset="100%" stop-color="#FDF2F5"/>
+    </linearGradient>
+    <linearGradient id="mcmRingL" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0284C7"/>
+      <stop offset="50%" stop-color="#4F46E5"/>
+      <stop offset="100%" stop-color="#E11D48"/>
+    </linearGradient>
+    <radialGradient id="mcmGlowL1" cx="18%" cy="50%" r="42%">
+      <stop offset="0%" stop-color="#4F46E5" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#4F46E5" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="mcmGlowL2" cx="84%" cy="18%" r="36%">
+      <stop offset="0%" stop-color="#E11D48" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#E11D48" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="320" rx="24" fill="url(#mcmBgL)"/>
+  <rect width="1200" height="320" rx="24" fill="url(#mcmGlowL1)"/>
+  <rect width="1200" height="320" rx="24" fill="url(#mcmGlowL2)"/>
+  <rect x="1" y="1" width="1198" height="318" rx="23" fill="none" stroke="#CBD5E1" stroke-opacity="0.90" stroke-width="1.5"/>
+
+  <g transform="translate(168, 160)">
+    <circle r="76" fill="none" stroke="url(#mcmRingL)" stroke-width="2.6" stroke-opacity="0.88"/>
+    <ellipse rx="76" ry="30" fill="none" stroke="#64748B" stroke-width="1.1" stroke-opacity="0.28"/>
+    <ellipse rx="76" ry="56" fill="none" stroke="#64748B" stroke-width="1.1" stroke-opacity="0.22"/>
+    <ellipse rx="32" ry="76" fill="none" stroke="#64748B" stroke-width="1.1" stroke-opacity="0.26"/>
+    <line x1="-76" y1="0" x2="76" y2="0" stroke="#475569" stroke-width="1.1" stroke-opacity="0.20"/>
+    <line x1="0" y1="-76" x2="0" y2="76" stroke="#475569" stroke-width="1.1" stroke-opacity="0.20"/>
+    <rect x="-26" y="-26" width="18" height="18" rx="4" fill="#0284C7" fill-opacity="0.18" stroke="#0284C7" stroke-opacity="0.65"/>
+    <rect x="8" y="-26" width="18" height="18" rx="4" fill="#6D28D9" fill-opacity="0.18" stroke="#6D28D9" stroke-opacity="0.65"/>
+    <rect x="-26" y="8" width="18" height="18" rx="4" fill="#059669" fill-opacity="0.18" stroke="#059669" stroke-opacity="0.65"/>
+    <rect x="8" y="8" width="18" height="18" rx="4" fill="#E11D48" fill-opacity="0.18" stroke="#E11D48" stroke-opacity="0.65"/>
+    <circle cx="0" cy="0" r="9" fill="#FFFFFF" stroke="url(#mcmRingL)" stroke-width="2.4"/>
+    <circle cx="0" cy="0" r="3.5" fill="#0F172A"/>
+    <circle cx="-62" cy="-46" r="5" fill="#0284C7"/>
+    <circle cx="66" cy="-38" r="5.5" fill="#D97706"/>
+    <circle cx="58" cy="50" r="5" fill="#E11D48"/>
+    <circle cx="-54" cy="54" r="4.5" fill="#059669"/>
+  </g>
+
+  <g transform="translate(296, 108)">
+    <text x="0" y="0" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', sans-serif" font-size="52" font-weight="700" letter-spacing="-1.2">Votes Unseen</text>
+    <text x="352" y="-4" fill="#4F46E5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', sans-serif" font-size="22" font-weight="600">2026 MCM Problem C</text>
+    <text x="2" y="42" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', sans-serif" font-size="20" font-weight="400">Inferring Hidden Fan Votes &amp; Redesigning Fairness for Dancing with the Stars</text>
+
+    <g transform="translate(0, 76)" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="13" font-weight="600">
+      <rect x="0" y="0" width="166" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.92" stroke="#7C3AED" stroke-opacity="0.45"/>
+      <text x="83" y="21" fill="#0F172A" text-anchor="middle">BFE-Prior Inference</text>
+
+      <rect x="180" y="0" width="174" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.92" stroke="#D97706" stroke-opacity="0.45"/>
+      <text x="267" y="21" fill="#0F172A" text-anchor="middle">Counterfactual Replay</text>
+
+      <rect x="368" y="0" width="144" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.92" stroke="#059669" stroke-opacity="0.45"/>
+      <text x="440" y="21" fill="#0F172A" text-anchor="middle">SHAP-XGBoost</text>
+
+      <rect x="526" y="0" width="166" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.92" stroke="#E11D48" stroke-opacity="0.45"/>
+      <text x="609" y="21" fill="#0F172A" text-anchor="middle">LBG-Runoff System</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,322 @@
+\documentclass[border=14pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,fit,backgrounds,calc,shapes.geometric}
+
+% Palette: refined academic slate + DWTS jewel accents
+\definecolor{CanvasBg}{HTML}{FAFBFC}
+\definecolor{HeaderBg}{HTML}{0F172A}
+\definecolor{HeaderAccent}{HTML}{38BDF8}
+\definecolor{TextDark}{HTML}{0F172A}
+\definecolor{TextMuted}{HTML}{475569}
+\definecolor{BorderLight}{HTML}{CBD5E1}
+
+\definecolor{IndigoFill}{HTML}{EEF2FF}
+\definecolor{IndigoStroke}{HTML}{4F46E5}
+\definecolor{IndigoBadge}{HTML}{4338CA}
+
+\definecolor{TealFill}{HTML}{ECFEFF}
+\definecolor{TealStroke}{HTML}{0891B2}
+\definecolor{TealBadge}{HTML}{0E7490}
+
+\definecolor{PurpleFill}{HTML}{F5F3FF}
+\definecolor{PurpleStroke}{HTML}{7C3AED}
+\definecolor{PurpleBadge}{HTML}{6D28D9}
+
+\definecolor{AmberFill}{HTML}{FFFBEB}
+\definecolor{AmberStroke}{HTML}{D97706}
+\definecolor{AmberBadge}{HTML}{B45309}
+
+\definecolor{EmeraldFill}{HTML}{ECFDF5}
+\definecolor{EmeraldStroke}{HTML}{059669}
+\definecolor{EmeraldBadge}{HTML}{047857}
+
+\definecolor{CoralFill}{HTML}{FFF1F2}
+\definecolor{CoralStroke}{HTML}{E11D48}
+\definecolor{CoralBadge}{HTML}{BE123C}
+
+\definecolor{SkyFill}{HTML}{F0F9FF}
+\definecolor{SkyStroke}{HTML}{0284C7}
+\definecolor{SkyBadge}{HTML}{0369A1}
+
+\definecolor{SlateDark}{HTML}{1E293B}
+\definecolor{SlateBadge}{HTML}{334155}
+
+\begin{document}
+\begin{tikzpicture}[
+    font=\sffamily,
+    card/.style={
+        rectangle, rounded corners=7.5pt, draw=#1, fill=white,
+        line width=1.15pt, inner sep=8pt, align=left
+    },
+    pill/.style={
+        rectangle, rounded corners=4pt, fill=#1, text=white,
+        font=\sffamily\bfseries\scriptsize, inner xsep=6.5pt, inner ysep=2.8pt
+    },
+    subcard/.style={
+        rectangle, rounded corners=5pt, draw=#1!50!white, fill=#1!6!white,
+        line width=0.8pt, inner sep=5.5pt, align=left, font=\scriptsize
+    },
+    flow/.style={
+        -{Stealth[length=6.5pt,width=5pt]}, line width=1.3pt, draw=#1, rounded corners=5pt
+    },
+    elabel/.style={
+        rectangle, rounded corners=3pt, fill=white, draw=BorderLight,
+        line width=0.6pt, font=\sffamily\scriptsize\bfseries, text=TextMuted,
+        inner xsep=5.5pt, inner ysep=2pt
+    }
+]
+
+% ================= OUTER CANVAS =================
+\fill[CanvasBg, rounded corners=12pt] (-0.6,-18.85) rectangle (24.6, 2.35);
+\draw[BorderLight, line width=0.95pt, rounded corners=12pt] (-0.6,-18.85) rectangle (24.6, 2.35);
+
+% ================= HEADER BAR =================
+\fill[HeaderBg, rounded corners=8pt] (0.0, 0.72) rectangle (24.0, 1.95);
+\node[anchor=west, text=white, font=\sffamily\bfseries\Large] at (0.55, 1.48)
+    {Votes Unseen \textcolor{HeaderAccent}{\textbar} 2026 MCM Problem C Modeling \& Voting Redesign Framework};
+\node[anchor=west, text=BorderLight, font=\sffamily\footnotesize] at (0.55, 1.01)
+    {Dancing with the Stars (34 Seasons) $\cdot$ Bayesian Inverse Optimization $\cdot$ Counterfactual Replay $\cdot$ SHAP-XGBoost $\cdot$ LBG-Runoff};
+\node[anchor=east, rectangle, rounded corners=5pt, fill=IndigoBadge, text=white,
+      font=\sffamily\bfseries\small, inner xsep=10pt, inner ysep=5pt] at (23.52, 1.34)
+    {Team \#2612205};
+
+% ================= ROW 1: DATA SOURCES + PREPROCESSING =================
+\node[card=IndigoStroke, minimum width=12.40cm, minimum height=3.85cm] (data) at (6.20, -1.58) {};
+\node[pill=IndigoBadge, anchor=north west] at ($(data.north west)+(0.24,-0.22)$) {01 $\cdot$ MULTI-SOURCE DATA LAYER};
+\node[anchor=north east] at ($(data.north east)+(-0.22,-0.14)$) {\includegraphics[width=0.96cm]{icons/data_sources.png}};
+
+\node[subcard=IndigoStroke, anchor=north west, text width=5.65cm, minimum height=2.12cm] (data_a)
+    at ($(data.north west)+(0.22,-1.08)$) {\raggedright
+    \textbf{\textcolor{IndigoBadge}{Official DWTS Competition Records}}\\[2.5pt]
+    $\bullet$ Weekly judge scores \& eliminations (34 seasons)\\
+    $\bullet$ Bottom-2 Judges' Save logs (S28--S32)\\
+    $\bullet$ Celebrity traits (age, industry, region) \& pro partners
+};
+\node[subcard=SkyStroke, anchor=north east, text width=5.65cm, minimum height=2.12cm] (data_b)
+    at ($(data.north east)+(-0.22,-1.08)$) {\raggedright
+    \textbf{\textcolor{SkyBadge}{Exogenous Popularity \& Viewership}}\\[2.5pt]
+    $\bullet$ Monthly Google Trends baseline \& post-premiere shift\\
+    $\bullet$ Weekly broadcast viewership $V$ (millions)\\
+    $\bullet$ Vote power-law calibration: $T = 0.1043\,V^{3.282}$
+};
+\node[anchor=south, font=\scriptsize, text=TextMuted] at ($(data.south)+(0,0.16)$)
+    {\texttt{2026\_MCM\_Problem\_C\_Data.csv} $\cdot$ \texttt{dwts\_bottom\_two\_s28\_s32.csv} $\cdot$ Google Trends \& Viewership};
+
+\node[card=TealStroke, minimum width=10.20cm, minimum height=3.85cm] (prep) at (18.90, -1.58) {};
+\node[pill=TealBadge, anchor=north west] at ($(prep.north west)+(0.24,-0.22)$) {02 $\cdot$ DATA CLEANING \& FEATURE PREP};
+\node[anchor=north east] at ($(prep.north east)+(-0.22,-0.14)$) {\includegraphics[width=0.96cm]{icons/preprocessing.png}};
+
+\node[subcard=TealStroke, anchor=north west, text width=4.60cm, minimum height=2.12cm] (prep_a)
+    at ($(prep.north west)+(0.22,-1.08)$) {\raggedright
+    \textbf{\textcolor{TealBadge}{Anomaly \& Missing Handling}}\\[2.5pt]
+    $\bullet$ Name standardization \& typo fixes\\
+    $\bullet$ S31 W6 judge-count anomaly repair\\
+    $\bullet$ Post-elimination zeros $\to$ \texttt{NaN}
+};
+\node[subcard=TealStroke, anchor=north east, text width=4.60cm, minimum height=2.12cm] (prep_b)
+    at ($(prep.north east)+(-0.22,-1.08)$) {\raggedright
+    \textbf{\textcolor{TealBadge}{Cross-Season Normalization}}\\[2.5pt]
+    $\bullet$ Weekly judge share $p_J^{(i,w)}$ \& Z-scores\\
+    $\bullet$ Air-date alignment across 34 seasons\\
+    $\bullet$ Pro experience \& top-3 rate encoding
+};
+\node[anchor=south, font=\scriptsize, text=TextMuted] at ($(prep.south)+(0,0.16)$)
+    {\texttt{src/date\_preprocess.py} $\cdot$ \texttt{src/estimate\_total\_votes.py}};
+
+\draw[flow=IndigoStroke] (data.east) -- node[elabel, yshift=0.36cm]{Raw} (prep.west);
+
+% ================= CORE HUB BANNER: LATENT FAN-VOTE BACKBONE =================
+\fill[SlateDark, rounded corners=6pt] (0.0, -4.78) rectangle (24.0, -3.96);
+\node[anchor=west, text=white, font=\sffamily\bfseries\normalsize] at (0.45, -4.37)
+    {Task 1 $\to$ Model A: BFE-Prior Latent Fan-Vote Backbone};
+\node[anchor=east, text=HeaderAccent, font=\sffamily\scriptsize\bfseries] at (23.55, -4.37)
+    {Shared Latent Shares $f_i^{(w)}$ + 95\% Credible Bounds Feed Tasks 2, 3 \& 4};
+
+\draw[flow=TealStroke] (prep.south) -- (18.90, -3.96);
+\draw[flow=IndigoStroke] (data.south) -- (6.20, -3.96);
+
+% ================= ROW 2: TASK 1 + TASK 2 + TASK 3 (height=5.65cm, y=-8.08) =================
+% --- TASK 1 ---
+\node[card=PurpleStroke, minimum width=7.65cm, minimum height=5.65cm] (t1) at (3.825, -8.08) {};
+\node[pill=PurpleBadge, anchor=north west] at ($(t1.north west)+(0.22,-0.22)$) {TASK 1 $\cdot$ BFE-PRIOR INFERENCE};
+\node[anchor=north east] at ($(t1.north east)+(-0.20,-0.12)$) {\includegraphics[width=0.90cm]{icons/bfe_bayes.png}};
+
+\node[anchor=north west, text width=7.10cm, font=\scriptsize, text=TextDark] at ($(t1.north west)+(0.22,-1.04)$) {\raggedright
+    \textbf{\textcolor{PurpleBadge}{Log-Space Geometric-Mean Prior $\hat{f}_i^{(w)}$}}\\[2.5pt]
+    $\log \hat{f}_i^{(w)} \propto \alpha_1\log s_i^{(w)} + \alpha_2\log\Delta p_i + \alpha_3\log t_i^{(w)} + \alpha_4\log d_i$\\[6pt]
+    \textbf{\textcolor{PurpleBadge}{Constrained Inverse Optimization (QP / MILP)}}\\[2.5pt]
+    $\bullet$ Percentage (S3--27): $f_{e_w}-f_k \le p_J^{(k)}-p_J^{(e_w)}+\varepsilon_w$\\[1.5pt]
+    $\bullet$ Ranking (S1--2, S28--34): ordinal rank bounds + slack\\[1.5pt]
+    $\bullet$ 6 solvers (\texttt{PercentSmooth} hit \textbf{0.839}; CV \textbf{87.2\%}/\textbf{76.8\%})
+};
+
+% Mini Bootstrap CI widget inside Task 1
+\begin{scope}[shift={(0.32,-10.40)}]
+    \fill[PurpleFill, rounded corners=4pt] (0,0) rectangle (7.00, 0.96);
+    \draw[PurpleStroke!40!white, rounded corners=4pt, line width=0.6pt] (0,0) rectangle (7.00, 0.96);
+    \draw[PurpleStroke, line width=1.1pt] plot[smooth, samples=40, domain=0.22:2.28]
+        (\x, {0.15 + 0.64*exp(-3.2*(\x-1.25)^2)});
+    \fill[PurpleStroke!25!white] (0.72,0.15) -- plot[smooth, samples=25, domain=0.72:1.78]
+        (\x, {0.15 + 0.64*exp(-3.2*(\x-1.25)^2)}) -- (1.78,0.15) -- cycle;
+    \draw[PurpleBadge, line width=0.8pt, densely dashed] (1.25,0.15) -- (1.25,0.82);
+    \node[anchor=west, font=\scriptsize\bfseries, text=PurpleBadge] at (2.48, 0.65) {Monte Carlo \& Bootstrap CI};
+    \node[anchor=west, font=\scriptsize, text=TextMuted] at (2.48, 0.29) {Avg 95\% CI: $\pm 8.3\%$ (varies by week)};
+\end{scope}
+\node[anchor=south, font=\scriptsize, text=TextMuted] at ($(t1.south)+(0,0.15)$) {\texttt{src/task1.py} $\cdot$ \texttt{src/estimate\_fan\_votes.py}};
+
+% --- TASK 2 ---
+\node[card=AmberStroke, minimum width=7.65cm, minimum height=5.65cm] (t2) at (12.00, -8.08) {};
+\node[pill=AmberBadge, anchor=north west] at ($(t2.north west)+(0.22,-0.22)$) {TASK 2 $\cdot$ RULE COMPARISON};
+\node[anchor=north east] at ($(t2.north east)+(-0.20,-0.12)$) {\includegraphics[width=0.90cm]{icons/rule_compare.png}};
+
+\node[anchor=north west, text width=7.10cm, font=\scriptsize, text=TextDark] at ($(t2.north west)+(0.22,-1.04)$) {\raggedright
+    \textbf{\textcolor{AmberBadge}{Counterfactual Replay Across 34 Seasons}}\\[2.5pt]
+    $\bullet$ Replay \textbf{Rank} ($r_J+r_V$) \& \textbf{Percentage} ($p_J+p_V$) on all weeks\\[1.5pt]
+    $\bullet$ Rules diverge in \textbf{26.7\%} of weekly eliminations\\[1.5pt]
+    $\bullet$ Percentage favors fans (\textbf{73.7\%} vs \textbf{66.6\%}, $p<0.05$)\\[6pt]
+    \textbf{\textcolor{AmberBadge}{Judges' Save \& Monte Carlo Stress Test}}\\[2.5pt]
+    $\bullet$ Judges' Save alters \textbf{19.1\%} of applicable weeks\\[1.5pt]
+    $\bullet$ 1,000-run Monte Carlo risk ($\pm 5\%$ noise) on 4 cases
+};
+
+% Mini Case Study Strip inside Task 2
+\begin{scope}[shift={(8.48,-10.40)}]
+    \fill[AmberFill, rounded corners=4pt] (0,0) rectangle (7.04, 0.96);
+    \draw[AmberStroke!40!white, rounded corners=4pt, line width=0.6pt] (0,0) rectangle (7.04, 0.96);
+    \node[anchor=west, font=\scriptsize\bfseries, text=AmberBadge] at (0.18, 0.66) {4 Iconic Controversial Cases Replayed:};
+    \node[anchor=west, font=\scriptsize, text=TextDark] at (0.18, 0.29)
+        {J.\,Rice (S2) $\cdot$ B.\,R.\,Cyrus (S4) $\cdot$ B.\,Palin (S11) $\cdot$ B.\,Bones (S27)};
+\end{scope}
+\node[anchor=south, font=\scriptsize, text=TextMuted] at ($(t2.south)+(0,0.15)$) {\texttt{src/task2.py} $\cdot$ \texttt{Task2\_Report.md}};
+
+% --- TASK 3 ---
+\node[card=EmeraldStroke, minimum width=7.65cm, minimum height=5.65cm] (t3) at (20.175, -8.08) {};
+\node[pill=EmeraldBadge, anchor=north west] at ($(t3.north west)+(0.22,-0.22)$) {TASK 3 $\cdot$ ATTRIBUTE \& SHAP};
+\node[anchor=north east] at ($(t3.north east)+(-0.20,-0.12)$) {\includegraphics[width=0.90cm]{icons/shap_tree.png}};
+
+\node[anchor=north west, text width=7.10cm, font=\scriptsize, text=TextDark] at ($(t3.north west)+(0.22,-1.04)$) {\raggedright
+    \textbf{\textcolor{EmeraldBadge}{4-Model Ensemble (5-Fold CV)}}\\[2.5pt]
+    $\bullet$ OLS, Ridge, Random Forest \& XGBoost ($\eta=0.1,\,d=4$)\\[1.5pt]
+    $\bullet$ Judge $R^2$: \textbf{0.951} (XGB) / \textbf{0.957} (RF) vs Fan \textbf{0.309} / \textbf{0.407}\\[6pt]
+    \textbf{\textcolor{EmeraldBadge}{TreeSHAP Attribution \& Partner Effects}}\\[2.5pt]
+    $\bullet$ Fan age sensitivity \textbf{13.7$\times$} higher (SHAP \textbf{0.165} vs \textbf{0.012})\\[1.5pt]
+    $\bullet$ Industry OR diverges (Models \textbf{0.607}, Comedians \textbf{1.218})\\[1.5pt]
+    $\bullet$ Pro-dancer judge--fan link weak ($r=0.47,\,p=0.008$)
+};
+
+% Mini diverging SHAP bars widget inside Task 3
+\begin{scope}[shift={(16.66,-10.40)}]
+    \fill[EmeraldFill, rounded corners=4pt] (0,0) rectangle (7.02, 0.96);
+    \draw[EmeraldStroke!40!white, rounded corners=4pt, line width=0.6pt] (0,0) rectangle (7.02, 0.96);
+    \node[anchor=west, font=\scriptsize\bfseries, text=EmeraldBadge] at (0.18, 0.66) {TreeSHAP Drivers};
+    \node[anchor=west, font=\scriptsize, text=TextMuted] at (0.18, 0.29) {Judge vs Fan Split};
+    \draw[BorderLight, line width=0.7pt] (4.75, 0.14) -- (4.75, 0.84);
+    \fill[SkyStroke, rounded corners=1.2pt] (3.48, 0.57) rectangle (4.75, 0.76);
+    \fill[CoralStroke, rounded corners=1.2pt] (4.75, 0.57) rectangle (6.52, 0.76);
+    \fill[SkyStroke!75!white, rounded corners=1.2pt] (4.42, 0.21) rectangle (4.75, 0.40);
+    \fill[AmberStroke, rounded corners=1.2pt] (4.75, 0.21) rectangle (6.02, 0.40);
+    \node[anchor=east, font=\tiny\bfseries, text=SkyBadge] at (3.42, 0.66) {Perf};
+    \node[anchor=west, font=\tiny\bfseries, text=CoralBadge] at (6.56, 0.66) {F};
+    \node[anchor=east, font=\tiny\bfseries, text=SkyBadge] at (4.36, 0.30) {Age};
+    \node[anchor=west, font=\tiny\bfseries, text=AmberBadge] at (6.06, 0.30) {13.7$\times$};
+\end{scope}
+\node[anchor=south, font=\scriptsize, text=TextMuted] at ($(t3.south)+(0,0.15)$) {\texttt{src/task3.py} $\cdot$ \texttt{SHAP-XGBoost}};
+
+\draw[flow=PurpleStroke] (3.825, -4.78) -- (t1.north);
+\draw[flow=AmberStroke] (12.00, -4.78) -- (t2.north);
+\draw[flow=EmeraldStroke] (20.175, -4.78) -- (t3.north);
+\draw[flow=PurpleStroke] (t1.east) -- (t2.west);
+\draw[flow=AmberStroke] (t2.east) -- (t3.west);
+
+% ================= ROW 3: TASK 4 + VALIDATION & SENSITIVITY (height=5.20cm, y=-14.38) =================
+\node[card=CoralStroke, minimum width=12.60cm, minimum height=5.20cm] (t4) at (6.30, -14.38) {};
+\node[pill=CoralBadge, anchor=north west] at ($(t4.north west)+(0.24,-0.22)$) {TASK 4 $\cdot$ LBG-RUNOFF VOTING SYSTEM DESIGN};
+\node[anchor=north east] at ($(t4.north east)+(-0.22,-0.14)$) {\includegraphics[width=0.94cm]{icons/lbg_runoff.png}};
+
+\node[subcard=CoralStroke, anchor=north west, text width=6.12cm, minimum height=3.20cm] (t4a)
+    at ($(t4.north west)+(0.22,-1.12)$) {\raggedright
+    \textbf{\textcolor{CoralBadge}{Log-Blended Geometric Score (LBG)}}\\[4pt]
+    $C_{i,t} = J_{i,t}^{\alpha_t} \times F_{i,t}^{1-\alpha_t}, \quad F_{i,t} = \dfrac{\ln(1+V_{i,t})}{\sum_j \ln(1+V_{j,t})}$\\[5pt]
+    $\bullet$ \textbf{Log compression}: 5:1 vote brigading $\to$ 1.11:1\\[2pt]
+    $\bullet$ \textbf{Geometric mean}: penalizes single-axis skew\\[2pt]
+    $\bullet$ \textbf{Dynamic rhythm}: $\alpha_t$ decays $0.6 \to 0.4$ by week
+};
+
+\node[subcard=IndigoStroke, anchor=north east, text width=5.48cm, minimum height=3.20cm] (t4b)
+    at ($(t4.north east)+(-0.22,-1.12)$) {\raggedright
+    \textbf{\textcolor{IndigoBadge}{Two-Stage Danger Zone + Runoff}}\\[4pt]
+    $\bullet$ \textbf{Stage 1 (Danger Zone)}: bottom $k=3$ by $C_{i,t}$\\[2.5pt]
+    $\bullet$ \textbf{Stage 2 (Runoff)}: $R_i = 0.6\,p_J^{(i)} + 0.4\,p_V^{(i)}$\\[5pt]
+    $\bullet$ \textbf{Backtest}: B.\,Bones (1st $\to$ 6th), B.\,Palin (3rd $\to$ 5th), J.\,Rice (2nd $\to$ 4th)\\[2.5pt]
+    $\bullet$ Cuts high-controversy weeks ($\text{CI}>2$) by \textbf{45\%}
+};
+\node[anchor=south, font=\scriptsize, text=TextMuted] at ($(t4.south)+(0,0.18)$)
+    {\texttt{src/task4.py} $\cdot$ Two-stage redemption arc with zero major broadcast infrastructure overhaul};
+
+\node[card=SkyStroke, minimum width=10.20cm, minimum height=5.20cm] (val) at (18.90, -14.38) {};
+\node[pill=SkyBadge, anchor=north west] at ($(val.north west)+(0.24,-0.22)$) {VALIDATION $\cdot$ PARETO \& SENSITIVITY};
+\node[anchor=north east] at ($(val.north east)+(-0.22,-0.14)$) {\includegraphics[width=0.94cm]{icons/pareto_sens.png}};
+
+\node[anchor=north west, text width=5.55cm, font=\scriptsize, text=TextDark] at ($(val.north west)+(0.22,-1.12)$) {\raggedright
+    \textbf{\textcolor{SkyBadge}{Fairness--Excitement Pareto Optimality}}\\[3pt]
+    $\bullet$ \textbf{Controversy Index (CI)}: $1.42 \to \mathbf{1.21}$ (\textbf{$-14.8\%$})\\[2pt]
+    $\bullet$ \textbf{Extreme Result Prob.}: $8.7\% \to \mathbf{5.3\%}$\\[2pt]
+    $\bullet$ \textbf{Excitement Score}: $0.453 \to \mathbf{0.537}$ (\textbf{$+18.5\%$})\\[6pt]
+    \textbf{\textcolor{SkyBadge}{Parameter Perturbation \& Robustness}}\\[3pt]
+    $\bullet$ Balance $B(\alpha)=\sqrt{\rho_J\rho_F} > 0.82$ on $\alpha\in[0.4,0.6]$\\[2pt]
+    $\bullet$ Agreement: \textbf{76.2\%} (Percent) / \textbf{79.4\%} (Rank)
+};
+
+% Mini Pareto + Alpha Sensitivity Chart inside Validation card
+\begin{scope}[shift={(19.82,-16.05)}]
+    \fill[SkyFill, rounded corners=5pt] (0,0) rectangle (3.86, 2.75);
+    \draw[SkyStroke!45!white, rounded corners=5pt, line width=0.7pt] (0,0) rectangle (3.86, 2.75);
+    \node[anchor=north west, font=\tiny\bfseries, text=SkyBadge] at (0.14, 2.62) {Pareto Frontier (34 Seasons)};
+    \draw[-{Stealth[length=3.5pt]}, SlateBadge, line width=0.7pt] (0.42, 0.45) -- (3.58, 0.45);
+    \draw[-{Stealth[length=3.5pt]}, SlateBadge, line width=0.7pt] (0.42, 0.45) -- (0.42, 2.28);
+    \node[font=\tiny, text=TextMuted] at (2.02, 0.24) {Lower Controversy $\leftarrow$};
+    \node[font=\tiny, text=TextMuted, rotate=90] at (0.20, 1.38) {Excitement};
+    \draw[EmeraldStroke, line width=1.1pt, densely dashed] plot[smooth] coordinates {(0.76,2.08) (1.22,1.92) (1.88,1.58) (2.72,1.16)};
+    \fill[CoralStroke] (2.68, 1.22) circle (2.8pt);
+    \node[anchor=west, font=\tiny, text=CoralBadge] at (2.78, 1.22) {Pct};
+    \fill[SkyStroke] (1.92, 0.96) circle (2.8pt);
+    \node[anchor=west, font=\tiny, text=SkyBadge] at (2.02, 0.96) {Rank};
+    \fill[EmeraldStroke] (1.20, 1.94) circle (3.6pt);
+    \draw[white, line width=0.7pt] (1.20, 1.94) circle (3.6pt);
+    \node[anchor=west, font=\tiny\bfseries, text=EmeraldBadge] at (1.34, 1.98) {LBG*};
+\end{scope}
+\node[anchor=south, font=\scriptsize, text=TextMuted] at ($(val.south)+(0,0.18)$)
+    {\texttt{src/sensitivity.py} $\cdot$ 280 valid historical weeks backtested};
+
+% Arrows into Row 3 (Row 2 bottom = -10.905, Row 3 top = -11.78)
+\draw[flow=PurpleStroke] (3.825, -10.905) -- (3.825, -11.78);
+\draw[flow=AmberStroke] (12.00, -10.905) -- (12.00, -11.34) -- (8.80, -11.34) -- (8.80, -11.78);
+\draw[flow=EmeraldStroke] (20.175, -10.905) -- (20.175, -11.18) -- (10.30, -11.18) -- (10.30, -11.78);
+\draw[flow=CoralStroke] (t4.east) -- node[elabel, yshift=0.38cm]{Backtest} (val.west);
+
+% Feedback loop arrow cleanly from Validation top into Task 4 top
+\draw[flow=SkyStroke, densely dashed]
+    (18.60, -11.78) -- (18.60, -11.46) -- (11.75, -11.46) -- (11.75, -11.78);
+\node[elabel] at (15.20, -11.46) {Grid-Search Feedback ($\alpha^*$)};
+
+% ================= FOOTER DELIVERABLES STRIP =================
+\fill[white, rounded corners=7pt] (0.0, -18.42) rectangle (24.0, -17.36);
+\draw[SlateBadge!65!white, line width=0.95pt, rounded corners=7pt] (0.0, -18.42) rectangle (24.0, -17.36);
+\node[anchor=west] at (0.26, -17.89) {\includegraphics[width=0.78cm]{icons/memo_output.png}};
+\node[anchor=west, font=\sffamily\bfseries\scriptsize, text=TextDark] at (1.25, -17.69)
+    {Deliverables \& Executive Memorandum (DWTS Producers):};
+\node[anchor=west, font=\sffamily\scriptsize, text=TextMuted] at (1.25, -18.09)
+    {Weekly Fan Shares (\texttt{task1\_fan\_share\_final.csv}) $\cdot$ Rule Replay \& Risk Audit $\cdot$ TreeSHAP Driver Report $\cdot$ LBG-Runoff Spec ($\alpha\in[0.4,0.6]$) $\cdot$ Paper (\texttt{2612205.pdf})};
+\node[anchor=east, pill=EmeraldBadge] at (23.72, -17.89) {Pareto Optimal};
+
+\draw[flow=CoralStroke] (6.30, -16.98) -- (6.30, -17.36);
+\draw[flow=SkyStroke] (18.90, -16.98) -- (18.90, -17.36);
+
+\end{tikzpicture}
+\end{document}

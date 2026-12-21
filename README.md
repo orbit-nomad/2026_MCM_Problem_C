@@ -41,27 +41,7 @@
   <img src="https://raw.githubusercontent.com/orbit-nomad/2026_MCM_Problem_C/assets/assets/hero-en-light.png" alt="Votes Unseen — CCF-A Style Multi-Panel Research Teaser (34 Seasons of DWTS)" width="100%" />
 </picture>
 
-<br />
-<sub>
-  <em>Data-driven multi-panel research teaser rendered directly from processed 34-season CSVs &middot; Automatically adapts to GitHub Light &amp; Dark mode.</em>
-</sub>
-
 </div>
-
-<details>
-<summary><strong>🌗 Preview Light &amp; Dark Hero Teaser Side-by-Side</strong></summary>
-<br />
-<table>
-  <tr>
-    <th width="50%">☀️ Light Mode · Editorial White</th>
-    <th width="50%">🌙 Dark Mode · Midnight Slate</th>
-  </tr>
-  <tr>
-    <td><img src="https://raw.githubusercontent.com/orbit-nomad/2026_MCM_Problem_C/assets/assets/hero-en-light.png" alt="Hero Teaser Light Mode" width="100%" /></td>
-    <td><img src="https://raw.githubusercontent.com/orbit-nomad/2026_MCM_Problem_C/assets/assets/hero-en-dark.png" alt="Hero Teaser Dark Mode" width="100%" /></td>
-  </tr>
-</table>
-</details>
 
 <br />
 

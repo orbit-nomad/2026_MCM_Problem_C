@@ -41,27 +41,7 @@
   <img src="https://raw.githubusercontent.com/orbit-nomad/2026_MCM_Problem_C/assets/assets/hero-zh-light.png" alt="Votes Unseen — CCF-A 顶会风格多面板主视觉图（《与星共舞》34 季真实数据驱动）" width="100%" />
 </picture>
 
-<br />
-<sub>
-  <em>基于 34 季真实处理数据绘制的多面板科研主图 &middot; 自动适配 GitHub 浅色与深色模式。</em>
-</sub>
-
 </div>
-
-<details>
-<summary><strong>🌗 对比预览浅色与深色双风格顶会主图</strong></summary>
-<br />
-<table>
-  <tr>
-    <th width="50%">☀️ 浅色模式 · 顶会论文白</th>
-    <th width="50%">🌙 深色模式 · 午夜石板蓝</th>
-  </tr>
-  <tr>
-    <td><img src="https://raw.githubusercontent.com/orbit-nomad/2026_MCM_Problem_C/assets/assets/hero-zh-light.png" alt="主视觉图浅色模式" width="100%" /></td>
-    <td><img src="https://raw.githubusercontent.com/orbit-nomad/2026_MCM_Problem_C/assets/assets/hero-zh-dark.png" alt="主视觉图深色模式" width="100%" /></td>
-  </tr>
-</table>
-</details>
 
 <br />
 

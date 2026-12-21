@@ -2,26 +2,20 @@
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/orbit-nomad/2026_MCM_Problem_C/assets/assets/banner-en-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/orbit-nomad/2026_MCM_Problem_C/assets/assets/banner-en-light.svg" />
-  <img src="https://raw.githubusercontent.com/orbit-nomad/2026_MCM_Problem_C/assets/assets/banner-en-dark.svg" alt="Votes Unseen — 2026 MCM Problem C" width="960" />
-</picture>
-
-<br /><br />
+<h1>Votes Unseen</h1>
 
 <p>
-  <strong>Votes Unseen: Inferring Hidden Fan Votes and Redesigning &ldquo;Fairness&rdquo;</strong><br />
-  <sub>Complete mathematical modeling, reproducible code, and full paper for <strong>2026 MCM Problem C</strong> (<em>Dancing with the Stars</em> · 34 Seasons).</sub>
+  <strong>Inferring Hidden Fan Votes and Redesigning &ldquo;Fairness&rdquo; for <em>Dancing with the Stars</em></strong><br />
+  <sub>2026 Mathematical Contest in Modeling (MCM) &middot; Problem C &middot; Team <code>#2612205</code> &middot; 34 Seasons &middot; 280+ Elimination Weeks</sub>
 </p>
 
 <p>
-  <a href="https://github.com/orbit-nomad/2026_MCM_Problem_C/stargazers"><img src="https://img.shields.io/github/stars/orbit-nomad/2026_MCM_Problem_C?style=flat-square&logo=github&color=4F46E5&labelColor=0F172A" alt="GitHub Stars" /></a>
-  <img src="https://img.shields.io/badge/Competition-2026%20MCM%20Problem%20C-6D28D9?style=flat-square&labelColor=0F172A" alt="2026 MCM Problem C" />
-  <img src="https://img.shields.io/badge/Team-%232612205-0284C7?style=flat-square&labelColor=0F172A" alt="Team 2612205" />
-  <img src="https://img.shields.io/badge/Scope-34%20Seasons%20%C2%B7%20280%2B%20Weeks-059669?style=flat-square&labelColor=0F172A" alt="34 Seasons" />
-  <a href="./2612205.pdf"><img src="https://img.shields.io/badge/Paper-PDF%20Available-E11D48?style=flat-square&logo=adobeacrobatreader&logoColor=white&labelColor=0F172A" alt="Full Paper PDF" /></a>
-  <img src="https://img.shields.io/badge/Stack-Python%20%C2%B7%20XGBoost%20%C2%B7%20LaTeX-D97706?style=flat-square&labelColor=0F172A" alt="Python XGBoost LaTeX" />
+  <a href="https://github.com/orbit-nomad/2026_MCM_Problem_C/stargazers"><img src="https://img.shields.io/github/stars/orbit-nomad/2026_MCM_Problem_C?style=flat-square&logo=github&color=2563EB&labelColor=0F172A" alt="GitHub Stars" /></a>
+  <a href="./2612205.pdf"><img src="https://img.shields.io/badge/Paper-Full%20PDF-E11D48?style=flat-square&logo=adobeacrobatreader&logoColor=white&labelColor=0F172A" alt="Full Paper PDF" /></a>
+  <a href="https://raw.githubusercontent.com/orbit-nomad/2026_MCM_Problem_C/assets/assets/framework.pdf"><img src="https://img.shields.io/badge/Framework-LaTeX%20Vector%20PDF-7C3AED?style=flat-square&logo=latex&logoColor=white&labelColor=0F172A" alt="LaTeX Framework PDF" /></a>
+  <img src="https://img.shields.io/badge/Competition-2026%20MCM%20Problem%20C-0284C7?style=flat-square&labelColor=0F172A" alt="2026 MCM Problem C" />
+  <img src="https://img.shields.io/badge/Result-Pareto%20Optimal%20LBG--Runoff-059669?style=flat-square&labelColor=0F172A" alt="Pareto Optimal" />
+  <img src="https://img.shields.io/badge/Stack-Python%20%C2%B7%20XGBoost%20%C2%B7%20SHAP%20%C2%B7%20TikZ-D97706?style=flat-square&labelColor=0F172A" alt="Python XGBoost SHAP TikZ" />
 </p>
 
 <p>
@@ -29,17 +23,45 @@
 </p>
 
 <p>
-  <a href="#overview">Overview</a> &bull;
-  <a href="#framework">Framework</a> &bull;
-  <a href="#key-results">Key Results</a> &bull;
+  <a href="#tldr">TL;DR</a> &bull;
+  <a href="#framework">LaTeX Framework</a> &bull;
+  <a href="#benchmarks">Benchmarks</a> &bull;
   <a href="#methodology">Methodology</a> &bull;
   <a href="#visual-tour">Visual Tour</a> &bull;
   <a href="#reproduce">Reproduce</a> &bull;
-  <a href="#structure">Structure</a> &bull;
-  <a href="./2612205.pdf">Full Paper</a>
+  <a href="#structure">Repository</a> &bull;
+  <a href="#citation">BibTeX</a>
 </p>
 
+<br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/orbit-nomad/2026_MCM_Problem_C/assets/assets/hero-en-dark.png" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/orbit-nomad/2026_MCM_Problem_C/assets/assets/hero-en-light.png" />
+  <img src="https://raw.githubusercontent.com/orbit-nomad/2026_MCM_Problem_C/assets/assets/hero-en-light.png" alt="Votes Unseen — CCF-A Style Multi-Panel Research Teaser (34 Seasons of DWTS)" width="100%" />
+</picture>
+
+<br />
+<sub>
+  <em>Data-driven CCF-A publication teaser rendered directly from processed 34-season CSVs in Python (<a href="https://github.com/orbit-nomad/2026_MCM_Problem_C/blob/assets/assets/generate_hero_ccfa.py">generate_hero_ccfa.py</a>) &middot; Automatically adapts to GitHub Light &amp; Dark mode.</em>
+</sub>
+
 </div>
+
+<details>
+<summary><strong>🌗 Preview Light &amp; Dark Hero Teaser Side-by-Side</strong></summary>
+<br />
+<table>
+  <tr>
+    <th width="50%">☀️ Light Mode · Editorial White</th>
+    <th width="50%">🌙 Dark Mode · Midnight Slate</th>
+  </tr>
+  <tr>
+    <td><img src="https://raw.githubusercontent.com/orbit-nomad/2026_MCM_Problem_C/assets/assets/hero-en-light.png" alt="Hero Teaser Light Mode" width="100%" /></td>
+    <td><img src="https://raw.githubusercontent.com/orbit-nomad/2026_MCM_Problem_C/assets/assets/hero-en-dark.png" alt="Hero Teaser Dark Mode" width="100%" /></td>
+  </tr>
+</table>
+</details>
 
 <br />
 
@@ -51,23 +73,22 @@
   </picture>
 </div>
 
-<a id="overview"></a>
+<a id="tldr"></a>
 
-## Overview
+## TL;DR &amp; Core Contributions
 
-In *Dancing with the Stars* (DWTS), weekly eliminations combine expert judges' scores with millions of fan votes — yet true fan voting data has never been publicly disclosed. Across 34 seasons, switching between **Ranking** and **Percentage** aggregation sparked high-profile controversies where contestants with persistently low technical scores advanced deep into the show purely on popularity.
-
-This repository delivers an end-to-end, fully reproducible mathematical modeling pipeline that treats unseen fan votes as **constrained latent variables**, audits historical voting rules via **counterfactual replay**, disentangles judge vs. fan drivers with **SHAP-XGBoost**, and introduces a Pareto-optimal voting mechanism called **LBG-Runoff** (Log-Blended Geometric Runoff).
+> [!IMPORTANT]
+> **Scientific Problem**: Across 34 seasons of *Dancing with the Stars* (DWTS), weekly eliminations blend expert judge scores with millions of **unobserved fan votes**. We formulate hidden fan voting as a **constrained Bayesian inverse-optimization problem**, audit 34 seasons of scoring rules via **counterfactual replay**, disentangle judge vs. audience drivers with **TreeSHAP**, and introduce **LBG-Runoff** — a Pareto-optimal voting rule that cuts controversy by **14.8%** while lifting viewer excitement by **18.5%**.
 
 <table>
   <tr>
     <td width="25%" align="center">
       <h3>87.2% / 76.8%</h3>
-      <sub><strong>Elimination CV Accuracy</strong><br />Percentage / Ranking regimes<br />(95% CI avg &plusmn;8.3%)</sub>
+      <sub><strong>Elimination CV Accuracy</strong><br />Percentage / Ranking regimes<br />(95% CI avg &plusmn;8.3% &middot; Hit 0.839)</sub>
     </td>
     <td width="25%" align="center">
       <h3>26.7%</h3>
-      <sub><strong>Rule Divergence Rate</strong><br />Weekly outcomes differ across rules<br />(19.1% altered by Judges' Save)</sub>
+      <sub><strong>Cross-Rule Divergence</strong><br />Weekly eliminations differ<br />(19.1% flipped by Judges' Save)</sub>
     </td>
     <td width="25%" align="center">
       <h3>13.7&times;</h3>
@@ -80,6 +101,11 @@ This repository delivers an end-to-end, fully reproducible mathematical modeling
   </tr>
 </table>
 
+- **`[C1]` Bayesian Latent Fan-Vote Inversion (`BFE-Prior`)** — Integrates Google Trends shift, broadcast viewership power law ($T = 0.1043\,V^{3.282}$), judge scores, and regional priors in log-space, solved under weekly elimination inequalities with slack variables and bootstrap uncertainty quantification.
+- **`[C2]` Counterfactual 34-Season Rule Audit** — Proves statistically that Percentage aggregation favors fan votes significantly more than Ranking (**73.7% vs. 66.6%** fan alignment, $p < 0.05$) and quantifies Judges' Save intervention (**19.1%** of applicable weeks) alongside 1,000-run Monte Carlo risk profiles on four iconic controversies.
+- **`[C3]` Dual-System TreeSHAP Disentanglement** — Cross-validates OLS, Ridge, Random Forest, and XGBoost to expose the fundamental judge–fan asymmetry: technical scores are highly predictable ($R^2 > 0.87$) and demographically neutral, whereas fan votes exhibit strong age bias (**13.7&times;** SHAP ratio), industry divergence, and weak pro-dancer correlation ($r = 0.47$).
+- **`[C4]` Pareto-Optimal `LBG-Runoff` Mechanism &amp; Producer Memo** — Combines logarithmic vote compression ($\ln(1+V)$), dynamic geometric blending ($\alpha_t: 0.6 \to 0.4$), and a two-stage **Danger Zone ($k=3$) + Runoff** climax with zero major broadcast infrastructure overhaul.
+
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/orbit-nomad/2026_MCM_Problem_C/assets/assets/divider-dark.svg" />
@@ -90,15 +116,16 @@ This repository delivers an end-to-end, fully reproducible mathematical modeling
 
 <a id="framework"></a>
 
-## Modeling Framework
+## End-to-End Modeling Framework
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/orbit-nomad/2026_MCM_Problem_C/assets/assets/framework.png" alt="Votes Unseen — 2026 MCM Problem C LaTeX Modeling & Voting Redesign Framework" width="100%" />
   <br />
   <sub>
-    Typeset natively in LaTeX / TikZ with custom duotone icons &amp; embedded mathematical micro-widgets &middot;
-    <a href="https://raw.githubusercontent.com/orbit-nomad/2026_MCM_Problem_C/assets/assets/framework.pdf">Vector PDF</a> &bull;
-    <a href="https://github.com/orbit-nomad/2026_MCM_Problem_C/blob/assets/assets/framework.tex">TikZ Source</a>
+    Natively typeset in <strong>LaTeX / TikZ</strong> with 8 bespoke duotone vector icons &amp; embedded mathematical micro-widgets &middot;
+    <a href="https://raw.githubusercontent.com/orbit-nomad/2026_MCM_Problem_C/assets/assets/framework.pdf">Download Vector PDF</a> &bull;
+    <a href="https://github.com/orbit-nomad/2026_MCM_Problem_C/blob/assets/assets/framework.tex">Inspect TikZ Source</a> &bull;
+    <a href="https://github.com/orbit-nomad/2026_MCM_Problem_C/blob/assets/assets/generate_icons.py">Icon Generator</a>
   </sub>
 </div>
 
@@ -110,11 +137,11 @@ This repository delivers an end-to-end, fully reproducible mathematical modeling
   </picture>
 </div>
 
-<a id="key-results"></a>
+<a id="benchmarks"></a>
 
-## Key Results &amp; Voting Rule Comparison
+## Quantitative Benchmarks &amp; Historical Backtesting
 
-Historical backtesting across **34 seasons (280 valid elimination weeks)** confirms that **LBG-Runoff** dominates both legacy DWTS rules on fairness and viewer excitement simultaneously:
+### Table 1 &middot; Voting System Fairness, Excitement &amp; Controversial Case Replay (34 Seasons, 280 Weeks)
 
 | Voting Rule | Controversy Index (CI &darr;) | Extreme Result Prob. (ERP &darr;) | Excitement Score (&uarr;) | Bobby Bones (S27) | Bristol Palin (S11) | Jerry Rice (S2) |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -122,8 +149,16 @@ Historical backtesting across **34 seasons (280 valid elimination weeks)** confi
 | **Ranking Method** *(S1–2, S28–34)* | `1.38 ± 0.28` | `7.9%` | `0.473` | — | — | — |
 | **LBG-Runoff (Ours)** | **`1.21 ± 0.24`** *(−14.8%)* | **`5.3%`** *(−39.1% rel.)* | **`0.537`** *(+18.5%)* | **6th Place** | **5th Place** | **4th Place** |
 
+### Table 2 &middot; Predictive Modeling Benchmark (5-Fold Cross-Validation, Task 3)
+
+| Model | Judge Score $R^2$ | Fan Vote $R^2$ | Interpretability | Primary Role |
+| :--- | :---: | :---: | :---: | :--- |
+| **XGBoost** ($\eta=0.1,\, d=4$) | `0.951 ± 0.023` | `0.309 ± 0.029` | TreeSHAP ($O(TLD^2)$) | Exact marginal feature attribution |
+| **Random Forest** | **`0.957 ± 0.012`** | **`0.407 ± 0.096`** | Gini / Permutation | Non-linear stability cross-check |
+| **Ridge Regression** | `0.874 ± 0.038` | `0.321 ± 0.088` | Direct $\beta$ &amp; Odds Ratios | Parametric significance &amp; industry OR |
+
 > [!TIP]
-> **Actionable Producer Guidance**: Setting dynamic weight $\alpha_t$ from `0.6` (early technical weeks) down to `0.4` (late fan-driven weeks) keeps the judge–fan balance score $B(\alpha) = \sqrt{\rho_J \rho_F}$ above `0.82` across the robust band $\alpha \in [0.4, 0.6]$, while cutting high-controversy weeks ($\text{CI} > 2$) by **45%** and extending weekly suspense from 8 to 14 minutes.
+> **Executive Producer Deployment Blueprint**: Decay dynamic judge weight $\alpha_t$ from `0.6` (early technical weeks) to `0.4` (late finale weeks) inside the robust safety interval $\alpha \in [0.4, 0.6]$ ($B(\alpha) > 0.82$). Monte Carlo simulations project a **45% reduction** in high-controversy weeks ($\text{CI} > 2$, `12.3% → 6.7%`) and an extension of weekly live suspense from **8 to 14 minutes**.
 
 <div align="center">
   <picture>
@@ -142,17 +177,17 @@ Historical backtesting across **34 seasons (280 valid elimination weeks)** confi
     <td width="50%" valign="top">
       <h4>Task 1 &middot; BFE-Prior Latent Fan-Vote Inference</h4>
       <ul>
-        <li><strong>Log-Space Geometric Prior</strong>: Combines judge performance softmax $s_i^{(w)}$, Google Trends shift $\Delta p_i$, instant broadcast trend $t_i^{(w)}$, and regional index $d_i$, calibrated with viewership power law $T = 0.1043\,V^{3.282}$.</li>
-        <li><strong>Constrained Inverse Optimization</strong>: Solves weekly probability simplex &amp; elimination inequalities with slack $\varepsilon_w$ across 6 solvers (<code>PercentSmooth</code> avg hit rate <strong>0.839</strong>; CV <strong>87.2%</strong> / <strong>76.8%</strong>).</li>
-        <li><strong>Uncertainty Quantification</strong>: Bootstrap &amp; Monte Carlo bounds prove certainty varies across both contestants and competition weeks (avg 95% CI <strong>&plusmn;8.3%</strong>).</li>
+        <li><strong>Log-Space Geometric Prior</strong>: Integrates judge softmax $s_i^{(w)}$, Google Trends shift $\Delta p_i$, instant broadcast trend $t_i^{(w)}$, and regional factor $d_i$ with total-vote power law $T = 0.1043\,V^{3.282}$.</li>
+        <li><strong>Constrained QP / MILP Inversion</strong>: Solves weekly simplex &amp; elimination constraints with slack $\varepsilon_w$ across 6 solvers (<code>PercentSmooth</code> avg hit rate <strong>0.839</strong>; CV <strong>87.2%</strong> / <strong>76.8%</strong>).</li>
+        <li><strong>Uncertainty Diagnostics</strong>: Bootstrap &amp; Monte Carlo bounds demonstrate heterogeneous identifiability across contestants and weeks (avg 95% CI <strong>&plusmn;8.3%</strong>).</li>
       </ul>
     </td>
     <td width="50%" valign="top">
       <h4>Task 2 &middot; Counterfactual Rule Replay &amp; Bias Audit</h4>
       <ul>
-        <li><strong>All-Season Replay</strong>: Re-simulates all 34 seasons under both <strong>Percentage</strong> ($p_J + p_V$) and <strong>Ranking</strong> ($r_J + r_V$) rules, uncovering a <strong>26.7%</strong> weekly disagreement rate.</li>
-        <li><strong>Quantified Rule Bias</strong>: Percentage preserves absolute vote gaps and aligns significantly closer with pure fan votes (<strong>73.7%</strong> vs <strong>66.6%</strong>, $p &lt; 0.05$); Ranking compresses disparities toward judges.</li>
-        <li><strong>Judges' Save &amp; Monte Carlo Stress Test</strong>: Judges' Save flips <strong>19.1%</strong> of applicable eliminations; 1,000-run noisy simulations audit Jerry Rice, Billy Ray Cyrus, Bristol Palin, and Bobby Bones.</li>
+        <li><strong>34-Season Replay</strong>: Applies both <strong>Percentage</strong> ($p_J + p_V$) and <strong>Ranking</strong> ($r_J + r_V$) rules across every season, exposing a <strong>26.7%</strong> weekly disagreement rate.</li>
+        <li><strong>Quantified Rule Bias</strong>: Percentage preserves raw vote differentials and aligns closer with fan votes (<strong>73.7% vs. 66.6%</strong>, $p &lt; 0.05$); Ranking compresses vote surges into ordinal steps.</li>
+        <li><strong>Judges' Save &amp; Stress Tests</strong>: Judges' Save changes <strong>19.1%</strong> of eligible eliminations; 1,000-run Monte Carlo simulations ($\pm 5\%$ noise) audit Jerry Rice, Billy Ray Cyrus, Bristol Palin, and Bobby Bones.</li>
       </ul>
     </td>
   </tr>
@@ -160,16 +195,16 @@ Historical backtesting across **34 seasons (280 valid elimination weeks)** confi
     <td width="50%" valign="top">
       <h4>Task 3 &middot; Multi-Model Ensemble &amp; TreeSHAP Attribution</h4>
       <ul>
-        <li><strong>4-Model Cross-Validation</strong>: OLS, Ridge, Random Forest, and 5-fold CV XGBoost predict judge scores accurately ($R^2 = 0.951$ XGB / $0.957$ RF), whereas fan votes carry strong exogenous noise ($R^2 = 0.309$ / $0.407$).</li>
-        <li><strong>Divergent Drivers</strong>: Judges remain demographically neutral; fan votes show <strong>13.7&times;</strong> stronger age sensitivity (SHAP <code>0.165</code> vs <code>0.012</code>) favoring younger celebrities.</li>
-        <li><strong>Industry &amp; Pro-Dancer Effects</strong>: Comedians gain a fan premium (OR <code>1.218</code>) while models face a penalty (OR <code>0.607</code>); pro-dancer judge vs. fan effects correlate only weakly ($r = 0.47,\, p = 0.008$).</li>
+        <li><strong>Predictability Asymmetry</strong>: Observable performance drives judge scores ($R^2 = 0.951$–$0.957$), whereas fan voting reflects noisy exogenous popularity ($R^2 = 0.309$–$0.407$).</li>
+        <li><strong>Divergent Drivers</strong>: Judges remain demographically neutral; fans exhibit <strong>13.7&times;</strong> stronger age sensitivity (SHAP <code>0.165</code> vs <code>0.012</code>) favoring younger stars.</li>
+        <li><strong>Industry &amp; Partner Effects</strong>: Comedians enjoy a fan premium (OR <code>1.218</code>) while models face a penalty (OR <code>0.607</code>); pro-dancer judge–fan correlation is weak ($r = 0.47,\, p = 0.008$).</li>
       </ul>
     </td>
     <td width="50%" valign="top">
       <h4>Task 4 &middot; LBG-Runoff System &amp; Sensitivity</h4>
       <ul>
-        <li><strong>Log-Blended Geometric Score</strong>: Logarithmic compression $\ln(1+V_{i,t})$ dampens 5:1 vote brigading to <code>1.11:1</code>; geometric blending $J_{i,t}^{\alpha_t} \cdot F_{i,t}^{1-\alpha_t}$ penalizes single-axis skew.</li>
-        <li><strong>Two-Stage Danger Zone + Runoff</strong>: Bottom $k=3$ enter the Danger Zone; Runoff resolves elimination via $R_i = 0.6\,p_J^{(i)} + 0.4\,p_V^{(i)}$, creating a natural redemption climax.</li>
+        <li><strong>Log-Blended Geometric Score</strong>: $\ln(1+V_{i,t})$ compresses 5:1 vote brigading to <code>1.11:1</code>; geometric blending $J_{i,t}^{\alpha_t} \cdot F_{i,t}^{1-\alpha_t}$ penalizes single-axis skew.</li>
+        <li><strong>Two-Stage Danger Zone + Runoff</strong>: Bottom $k=3$ enter the Danger Zone; Runoff resolves elimination via $R_i = 0.6\,p_J^{(i)} + 0.4\,p_V^{(i)}$, creating a high-drama redemption arc.</li>
         <li><strong>Pareto Frontier &amp; Producer Memo</strong>: Achieves Pareto optimality in Fairness–Excitement space with a full executive memorandum to DWTS producers.</li>
       </ul>
     </td>
@@ -189,6 +224,10 @@ $$C_{i,t} = \left(J_{i,t}\right)^{\alpha_t} \times \left(F_{i,t}\right)^{1-\alph
 
 $$\alpha_t = 0.6 - 0.2 \cdot \frac{t}{T}, \qquad R_i = 0.6\,\frac{S_i}{\sum_j S_j} + 0.4\,\frac{V_i}{\sum_j V_j} \quad (i \in \text{Danger Zone},\; k=3)$$
 
+#### 3. Composite Excitement Metric
+
+$$\text{Excitement} = \frac{1}{3}\Big(\underbrace{\frac{1}{1+\text{CV}}}_{\text{Comp}} + \underbrace{\frac{1}{1+\Delta_{\text{gap}}}}_{\text{UP}} + \underbrace{\frac{k}{n}\Big(1 - \frac{|C_{(n-k+1)}-C_{(n-k)}|}{C_{(1)}-C_{(n)}}\Big)}_{\text{DI}}\Big)$$
+
 </details>
 
 <div align="center">
@@ -207,31 +246,31 @@ $$\alpha_t = 0.6 - 0.2 \cdot \frac{t}{T}, \qquad R_i = 0.6\,\frac{S_i}{\sum_j S_
   <tr>
     <td width="50%" align="center" valign="top">
       <img src="https://raw.githubusercontent.com/orbit-nomad/2026_MCM_Problem_C/assets/assets/figs/task2_alignment.png" alt="Voting-Rule Alignment Comparison" width="100%" /><br />
-      <strong>Task 2 &middot; Voting-Rule Alignment</strong><br />
-      <sub>Season-by-season agreement of Percentage vs. Ranking rules with pure fan voting and pure judge scoring across 34 seasons.</sub>
+      <strong>Task 2 &middot; Voting-Rule Alignment Across 34 Seasons</strong><br />
+      <sub>Season-by-season agreement of Percentage vs. Ranking rules with pure fan voting and pure judge scoring.</sub>
     </td>
     <td width="50%" align="center" valign="top">
       <img src="https://raw.githubusercontent.com/orbit-nomad/2026_MCM_Problem_C/assets/assets/figs/task3_shap_importance.png" alt="TreeSHAP Feature Attribution" width="100%" /><br />
       <strong>Task 3 &middot; TreeSHAP Feature Attribution</strong><br />
-      <sub>Global mean <code>|SHAP|</code> decomposition exposing the 13.7&times; age sensitivity divergence between judge scores and fan votes.</sub>
+      <sub>Global mean <code>|SHAP|</code> decomposition exposing the 13.7&times; age sensitivity gap between judges and fans.</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center" valign="top">
       <img src="https://raw.githubusercontent.com/orbit-nomad/2026_MCM_Problem_C/assets/assets/figs/task4_lbg_formula.png" alt="LBG Formula Balancing Skill and Popularity" width="100%" /><br />
       <strong>Task 4 &middot; LBG Log-Compression &amp; Geometric Blend</strong><br />
-      <sub>Demonstrates how $\ln(1+V)$ compression prevents extreme fan vote shares from overwhelming technical judge scores.</sub>
+      <sub>Shows how $\ln(1+V)$ compression prevents runaway vote disparities from overwhelming technical judge scores.</sub>
     </td>
     <td width="50%" align="center" valign="top">
       <img src="https://raw.githubusercontent.com/orbit-nomad/2026_MCM_Problem_C/assets/assets/figs/task4_pareto_scatter.png" alt="Fairness vs Excitement Pareto Frontier" width="100%" /><br />
       <strong>Task 4 &middot; Fairness&ndash;Excitement Pareto Frontier</strong><br />
-      <sub>LBG-Runoff (green) dominates both legacy rules by simultaneously reducing controversy and lifting weekly excitement.</sub>
+      <sub>LBG-Runoff (green) dominates both legacy rules by simultaneously reducing controversy and raising excitement.</sub>
     </td>
   </tr>
 </table>
 
 <details>
-<summary><strong>📊 Additional Figures: Alpha Sensitivity, SHAP Pipeline &amp; Task 1 Consistency</strong></summary>
+<summary><strong>📊 Extended Figures: Alpha Sensitivity, SHAP-XGBoost Pipeline &amp; Task 1 Solvers</strong></summary>
 <br />
 <p align="center">
   <img src="https://raw.githubusercontent.com/orbit-nomad/2026_MCM_Problem_C/assets/assets/figs/sensitivity_alpha.png" alt="Alpha Weight Sensitivity Analysis" width="90%" /><br />
@@ -259,15 +298,13 @@ $$\alpha_t = 0.6 - 0.2 \cdot \frac{t}{T}, \qquad R_i = 0.6\,\frac{S_i}{\sum_j S_
 
 ## Reproduce the Full Pipeline
 
-### 1. Environment Setup
 ```bash
+# 1. Clone & install Python dependencies
 git clone https://github.com/orbit-nomad/2026_MCM_Problem_C.git
 cd 2026_MCM_Problem_C
 pip install -r requirements.txt
-```
 
-### 2. Run Modeling Scripts (Tasks 1–4 &amp; Sensitivity)
-```bash
+# 2. Execute end-to-end modeling pipeline (Preprocessing → Tasks 1–4 → Sensitivity)
 python 2026_MCM_C/src/date_preprocess.py
 python 2026_MCM_C/src/task1.py --emit-fan-share-final --estimate-total-votes --emit-fan-votes
 python 2026_MCM_C/src/task2.py
@@ -277,7 +314,7 @@ python 2026_MCM_C/src/sensitivity.py
 ```
 
 <details>
-<summary><strong>Regenerate Figures &amp; Compile the LaTeX Paper (<code>2612205.pdf</code>)</strong></summary>
+<summary><strong>🎨 Regenerate Figures &amp; Compile the LaTeX Paper (<code>2612205.pdf</code>)</strong></summary>
 
 ```bash
 # Regenerate publication figures under 2026_MCM_C/figs/
@@ -296,7 +333,7 @@ xelatex report-en.tex
 <a id="structure"></a>
 
 <details>
-<summary><strong>📂 Repository Structure &amp; Quick Entry Points</strong></summary>
+<summary><strong>📂 Repository Layout &amp; Quick Entry Points</strong></summary>
 
 ```text
 2026_MCM_Problem_C/
@@ -315,13 +352,17 @@ xelatex report-en.tex
 └── 额外数据集/                         # Supplemental Google Trends, premiere dates & region data
 ```
 
-- **[`2612205.pdf`](./2612205.pdf)** — Complete final paper (*Votes Unseen*)
-- **[`report-en.tex`](./report-en.tex)** — LaTeX source of the final paper
-- **[`2026_MCM_C/Task2_Report.md`](./2026_MCM_C/Task2_Report.md)** — Detailed voting-rule comparison &amp; case-study report
-- **[`2026_MCM_C/data/processed/`](./2026_MCM_C/data/processed/)** — All exported model outputs and summary tables
-- **[`assets` branch](https://github.com/orbit-nomad/2026_MCM_Problem_C/tree/assets/assets)** — Dedicated branch hosting `framework.tex` / `framework.pdf` / `framework.png`, custom icons, adaptive SVG banners, and curated README figures
+| Entry Point | Description |
+| :--- | :--- |
+| **[`2612205.pdf`](./2612205.pdf)** | Complete final submitted paper (*Votes Unseen*) |
+| **[`report-en.tex`](./report-en.tex)** | Full LaTeX paper source |
+| **[`2026_MCM_C/Task2_Report.md`](./2026_MCM_C/Task2_Report.md)** | Detailed voting-rule comparison &amp; case-study report |
+| **[`2026_MCM_C/data/processed/`](./2026_MCM_C/data/processed/)** | All exported CSV results, bootstrap bounds &amp; SHAP tables |
+| **[`assets` branch](https://github.com/orbit-nomad/2026_MCM_Problem_C/tree/assets/assets)** | Dedicated branch hosting Python CCF-A Hero Teasers, LaTeX `framework.{tex,pdf,png}`, custom icons &amp; figures |
 
 </details>
+
+<a id="citation"></a>
 
 <details>
 <summary><strong>📖 Citation (BibTeX)</strong></summary>
@@ -350,8 +391,9 @@ xelatex report-en.tex
   <p>
     <sub>
       <strong>2026 MCM Problem C</strong> &middot; Team <code>#2612205</code> &middot;
-      <a href="./2612205.pdf">Read Full Paper (PDF)</a> &middot;
-      <a href="https://github.com/orbit-nomad/2026_MCM_Problem_C/tree/assets/assets">Browse Visual Assets</a> &middot;
+      <a href="./2612205.pdf">Full Paper (PDF)</a> &middot;
+      <a href="https://raw.githubusercontent.com/orbit-nomad/2026_MCM_Problem_C/assets/assets/framework.pdf">Framework (PDF)</a> &middot;
+      <a href="https://github.com/orbit-nomad/2026_MCM_Problem_C/tree/assets/assets">Assets Branch</a> &middot;
       <a href="#top">Back to Top &uarr;</a>
     </sub>
   </p>

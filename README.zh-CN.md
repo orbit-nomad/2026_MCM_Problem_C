@@ -119,14 +119,7 @@
 ## 端到端系统建模框架（LaTeX / TikZ）
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/orbit-nomad/2026_MCM_Problem_C/assets/assets/framework.png" alt="Votes Unseen — 2026 美赛 C 题 LaTeX 建模与赛制重构框架图" width="100%" />
-  <br />
-  <sub>
-    原生 <strong>LaTeX / TikZ</strong> 精绘，内置 8 枚定制双色矢量图标与数学微图表 &middot;
-    <a href="https://raw.githubusercontent.com/orbit-nomad/2026_MCM_Problem_C/assets/assets/framework.pdf">下载矢量 PDF</a> &bull;
-    <a href="https://github.com/orbit-nomad/2026_MCM_Problem_C/blob/assets/assets/framework.tex">查看 TikZ 源码</a> &bull;
-    <a href="https://github.com/orbit-nomad/2026_MCM_Problem_C/blob/assets/assets/generate_icons.py">图标生成脚本</a>
-  </sub>
+  <img src="https://raw.githubusercontent.com/orbit-nomad/2026_MCM_Problem_C/assets/assets/framework.png" alt="Votes Unseen — 2026 美赛 C 题建模与赛制重构框架图" width="100%" />
 </div>
 
 <div align="center">

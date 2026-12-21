@@ -119,14 +119,7 @@
 ## End-to-End Modeling Framework
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/orbit-nomad/2026_MCM_Problem_C/assets/assets/framework.png" alt="Votes Unseen — 2026 MCM Problem C LaTeX Modeling & Voting Redesign Framework" width="100%" />
-  <br />
-  <sub>
-    Natively typeset in <strong>LaTeX / TikZ</strong> with 8 bespoke duotone vector icons &amp; embedded mathematical micro-widgets &middot;
-    <a href="https://raw.githubusercontent.com/orbit-nomad/2026_MCM_Problem_C/assets/assets/framework.pdf">Download Vector PDF</a> &bull;
-    <a href="https://github.com/orbit-nomad/2026_MCM_Problem_C/blob/assets/assets/framework.tex">Inspect TikZ Source</a> &bull;
-    <a href="https://github.com/orbit-nomad/2026_MCM_Problem_C/blob/assets/assets/generate_icons.py">Icon Generator</a>
-  </sub>
+  <img src="https://raw.githubusercontent.com/orbit-nomad/2026_MCM_Problem_C/assets/assets/framework.png" alt="Votes Unseen — 2026 MCM Problem C Modeling & Voting Redesign Framework" width="100%" />
 </div>
 
 <div align="center">
